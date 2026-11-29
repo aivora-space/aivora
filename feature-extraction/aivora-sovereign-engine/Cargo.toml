@@ -1,0 +1,28 @@
+[workspace]
+resolver = "3"
+members = [
+    "creates/aivora-math",
+    "creates/aivora-lexer",
+    "creates/aivora-lexical",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+aivora-math = { path = "creates/aivora-math" }
+aivora-lexer = { path = "creates/aivora-lexer" }
+aivora-lexical = { path = "creates/aivora-lexical" }
+unicode-ident = "=1.0.27"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = "symbols"
+debug = false
+
+[profile.tiny]
+inherits = "release"
+opt-level = "z"
