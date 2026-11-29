@@ -1,0 +1,108 @@
+{
+    "status": "syntax_validation_complete",
+    "parser_version": "0.4.0",
+    "rust_binary_sha256": "74919bc467fbc7fb77cdc97d43833b7628dd0edf19464f9fa0d6ccadfe641bc7",
+    "cargo_lock_sha256": "382fd69ab9d518a1bfc528812edacd09f5edb2b0de44715cc5f2106d4ca0b203",
+    "timeout_seconds": 2.0,
+    "cache_size": 100000,
+    "virtual_memory_limit_mib": 512,
+    "normalized_hash": "sha256_u64le_length_prefixed_tokens",
+    "splits": {
+        "train": {
+            "split": "train",
+            "input_sha256": "eb63af6b95a6f6876aa24950adfe55da1fc236234bbe1a9efa485b63b091ec97",
+            "output_sha256": "f7b45dbe5b84e573a125a31371d9136b57061c58986b9a6fb85ec887cdc57365",
+            "rejections_sha256": "b67545af17a91fa416d56c122167959c03c2b80c7339e49abdd6bdffff379e0a",
+            "counts": {
+                "total_pairs": 99991,
+                "valid_pairs": 92253,
+                "rejected_pairs": 7738
+            },
+            "input_labels": {
+                "0": 49995,
+                "1": 49996
+            },
+            "valid_labels": {
+                "0": 45970,
+                "1": 46283
+            },
+            "rejected_labels": {
+                "1": 3713,
+                "0": 4025
+            },
+            "errors": {
+                "invalid_syntax": 8245
+            },
+            "retention": 0.9226130351731656,
+            "rust_requests": 25246,
+            "cache_hits": 174736,
+            "elapsed_seconds": 4.672052
+        },
+        "validation": {
+            "split": "validation",
+            "input_sha256": "5eb508dc4ce8c8d69967a1cc0e28e13a79a62c6ce4e69fc1eb3cafa700a7c8ec",
+            "output_sha256": "467e67450069630e6ec48ea5bae705a6ebb4248aca980d4b5cb0984896c96063",
+            "rejections_sha256": "dd8d74ec0b52eb98d14797631e6ad142819d22f10a70bbe4b373ca6de48ab52a",
+            "counts": {
+                "total_pairs": 10686,
+                "rejected_pairs": 1107,
+                "valid_pairs": 9579
+            },
+            "input_labels": {
+                "0": 5329,
+                "1": 5357
+            },
+            "valid_labels": {
+                "0": 4774,
+                "1": 4805
+            },
+            "rejected_labels": {
+                "0": 555,
+                "1": 552
+            },
+            "errors": {
+                "invalid_syntax": 1179
+            },
+            "retention": 0.8964065131948343,
+            "rust_requests": 4551,
+            "cache_hits": 16821,
+            "elapsed_seconds": 0.688235
+        },
+        "test": {
+            "split": "test",
+            "input_sha256": "fdc4f144c4bf01fd3e7ae4a42f69ee6eeab0cc9a4c955af726f12e01deb26cb2",
+            "output_sha256": "6dc0ad79f49104f4fd9f9dcf16ad0c06a04401aeb428d6633c457b43797092e8",
+            "rejections_sha256": "97de82cbdf0da1ff6159f5494c1ca9af953248b598df5ad925bdf459fae63f6c",
+            "counts": {
+                "total_pairs": 10870,
+                "valid_pairs": 9497,
+                "rejected_pairs": 1373
+            },
+            "input_labels": {
+                "1": 5421,
+                "0": 5449
+            },
+            "valid_labels": {
+                "1": 4803,
+                "0": 4694
+            },
+            "rejected_labels": {
+                "0": 755,
+                "1": 618
+            },
+            "errors": {
+                "invalid_syntax": 1473
+            },
+            "retention": 0.8736890524379025,
+            "rust_requests": 4544,
+            "cache_hits": 17196,
+            "elapsed_seconds": 0.753078
+        }
+    },
+    "total_input_pairs": 121547,
+    "total_valid_pairs": 111329,
+    "total_rejected_pairs": 10218,
+    "rust_requests": 34341,
+    "cache_hits": 208753,
+    "elapsed_seconds": 6.126588
+}

@@ -1,0 +1,12 @@
+{
+    "status": "prepared_pending_human_review",
+    "split": "train",
+    "seed": 42,
+    "total_pairs": 100,
+    "samples_per_class": 50,
+    "required_reviewers": 2,
+    "completed_reviewers": 0,
+    "labels_modified": false,
+    "review_sha256": "6a2a736b6abe7c73cf2f3c4437ad5fc9b4c4e2f4af1289e79b2dcea7ab8c2482",
+    "answer_key_sha256": "a3e695cdc2f6d5dd93924ff147fcf407e13fa137f2bb213c3836185820f9aa24"
+}

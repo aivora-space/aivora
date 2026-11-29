@@ -17,3 +17,5 @@ __pycache__/
 # Dataset files
 *.parquet
 *.zip
+
+/data-cleaning/data/

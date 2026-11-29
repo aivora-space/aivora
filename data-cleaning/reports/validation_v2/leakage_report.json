@@ -1,0 +1,108 @@
+{
+    "status": "passed",
+    "total_pairs": 111329,
+    "statistics": {
+        "train": {
+            "pairs": 92253,
+            "negative_pairs": 45970,
+            "positive_pairs": 46283,
+            "unique_groups": 168,
+            "unique_exact_fragments": 24194,
+            "unique_normalized_fragments": 22668,
+            "token_percentiles": {
+                "p50": 88.0,
+                "p95": 342.0,
+                "p99": 571.0,
+                "p100": 1456.0
+            },
+            "byte_percentiles": {
+                "p50": 241.0,
+                "p95": 1173.0,
+                "p99": 2202.0,
+                "p100": 24495.0
+            },
+            "cnn_truncated_fragments": 162,
+            "cnn_truncated_fragment_rate": 0.0008780202269844884,
+            "cnn_truncated_pairs": 160,
+            "cnn_truncated_pair_rate": 0.0017343609421915818,
+            "cnn_fragments_without_valid_window": 0
+        },
+        "validation": {
+            "pairs": 9579,
+            "negative_pairs": 4774,
+            "positive_pairs": 4805,
+            "unique_groups": 36,
+            "unique_exact_fragments": 4291,
+            "unique_normalized_fragments": 4085,
+            "token_percentiles": {
+                "p50": 95.0,
+                "p95": 334.29999999999563,
+                "p99": 520.0,
+                "p100": 828.0
+            },
+            "byte_percentiles": {
+                "p50": 267.0,
+                "p95": 1212.0,
+                "p99": 2045.4300000000003,
+                "p100": 8989.0
+            },
+            "cnn_truncated_fragments": 0,
+            "cnn_truncated_fragment_rate": 0.0,
+            "cnn_truncated_pairs": 0,
+            "cnn_truncated_pair_rate": 0.0,
+            "cnn_fragments_without_valid_window": 0
+        },
+        "test": {
+            "pairs": 9497,
+            "negative_pairs": 4694,
+            "positive_pairs": 4803,
+            "unique_groups": 36,
+            "unique_exact_fragments": 4207,
+            "unique_normalized_fragments": 3998,
+            "token_percentiles": {
+                "p50": 104.0,
+                "p95": 314.0,
+                "p99": 458.0,
+                "p100": 1247.0
+            },
+            "byte_percentiles": {
+                "p50": 285.0,
+                "p95": 1092.0,
+                "p99": 1690.5599999999977,
+                "p100": 7145.0
+            },
+            "cnn_truncated_fragments": 5,
+            "cnn_truncated_fragment_rate": 0.0002632410234810993,
+            "cnn_truncated_pairs": 5,
+            "cnn_truncated_pair_rate": 0.0005264820469621986,
+            "cnn_fragments_without_valid_window": 0
+        }
+    },
+    "intersections": {
+        "train_vs_validation": {
+            "shared_groups": 0,
+            "shared_exact_hashes": 0,
+            "shared_pair_hashes": 0,
+            "shared_normalized_hashes": 9,
+            "affected_pairs_in_first_split": 137,
+            "affected_pairs_in_second_split": 63
+        },
+        "train_vs_test": {
+            "shared_groups": 0,
+            "shared_exact_hashes": 0,
+            "shared_pair_hashes": 0,
+            "shared_normalized_hashes": 7,
+            "affected_pairs_in_first_split": 93,
+            "affected_pairs_in_second_split": 30
+        },
+        "validation_vs_test": {
+            "shared_groups": 0,
+            "shared_exact_hashes": 0,
+            "shared_pair_hashes": 0,
+            "shared_normalized_hashes": 1,
+            "affected_pairs_in_first_split": 6,
+            "affected_pairs_in_second_split": 5
+        }
+    },
+    "normalized_overlap_policy": "report_and_sensitivity"
+}
