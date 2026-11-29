@@ -622,7 +622,6 @@ impl LexicalFeature {
     /// bidirectional traversal.
     ///
     /// No dynamic collection is constructed.
-    #[must_use]
     pub fn iter() -> impl ExactSizeIterator<Item = Self> + DoubleEndedIterator {
         Self::ALL.into_iter()
     }

@@ -7,4 +7,4 @@ readme = "README.md"
 publish = false
 
 [dependencies]
-unicode-ident = "1.0.27"
+unicode-ident.workspace = true
