@@ -1,0 +1,6 @@
+72683c188f39fd98a7f85c93d1d4e906fe66c638d89cea278d3cfbbe680a5b2e  Cargo.lock
+d7a295d9bf857ec014b70fff40fb11ec0a7a661e2a98299e6e20a6cd5bb0c8c5  docs/AST-01.md
+e4ec0318304df5d2a57c48528dd6f60465c9ed8ccf0273b4341641a8204a089b  docs/AST-01-UPSTREAM-INVENTORY.md
+eae513605d7d4a9ae77e4ceaa77ba7d244dc008e32c137da2c603ca1dea59f06  docs/AST-01-PROJECTION-CATALOG.md
+97a55222355ebc2a25affd626c4baf9c82fc85489b774d4a04d310c56d7860c1  creates/aivora-ast/src/traversal.rs
+44f599f1a9504f93c127d0012c267d6e3008e540f5b6ba08ba06dc0f73942ba4  creates/aivora-ast/tests/fixtures/analytical.tsv

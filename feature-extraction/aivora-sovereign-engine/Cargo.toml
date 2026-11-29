@@ -4,6 +4,7 @@ members = [
     "creates/aivora-math",
     "creates/aivora-lexer",
     "creates/aivora-lexical",
+    "creates/aivora-ast",
 ]
 
 [workspace.package]
@@ -15,6 +16,9 @@ aivora-math = { path = "creates/aivora-math" }
 aivora-lexer = { path = "creates/aivora-lexer" }
 aivora-lexical = { path = "creates/aivora-lexical" }
 unicode-ident = "=1.0.27"
+aivora-ast = { path = "creates/aivora-ast" }
+rustpython-parser = "=0.4.0"
+sha2 = "=0.10.9"
 
 [profile.release]
 opt-level = 3

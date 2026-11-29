@@ -1,0 +1,118 @@
+aivora-ast v0.1.0 (<workspace>/creates/aivora-ast)
+├── aivora-lexer v0.1.0 (<workspace>/creates/aivora-lexer)
+│   └── unicode-ident v1.0.27
+├── aivora-math v0.1.0 (<workspace>/creates/aivora-math)
+├── rustpython-parser v0.4.0
+│   ├── is-macro v0.3.8 (proc-macro)
+│   │   ├── heck v0.5.0
+│   │   ├── proc-macro2 v1.0.107
+│   │   │   └── unicode-ident v1.0.27
+│   │   ├── quote v1.0.47
+│   │   │   └── proc-macro2 v1.0.107 (*)
+│   │   └── syn v2.0.119
+│   │       ├── proc-macro2 v1.0.107 (*)
+│   │       ├── quote v1.0.47 (*)
+│   │       └── unicode-ident v1.0.27
+│   ├── itertools v0.11.0
+│   │   └── either v1.19.0
+│   ├── lalrpop-util v0.20.2
+│   ├── log v0.4.35
+│   ├── malachite-bigint v0.2.3
+│   │   ├── derive_more v1.0.0
+│   │   │   └── derive_more-impl v1.0.0 (proc-macro)
+│   │   │       ├── proc-macro2 v1.0.107 (*)
+│   │   │       ├── quote v1.0.47 (*)
+│   │   │       ├── syn v2.0.119 (*)
+│   │   │       └── unicode-xid v0.2.6
+│   │   ├── malachite v0.4.22
+│   │   │   ├── malachite-base v0.4.22
+│   │   │   │   ├── hashbrown v0.14.5
+│   │   │   │   │   └── ahash v0.8.15
+│   │   │   │   │       ├── cfg-if v1.0.5
+│   │   │   │   │       ├── once_cell v1.21.4
+│   │   │   │   │       └── zerocopy v0.8.66
+│   │   │   │   │       [build-dependencies]
+│   │   │   │   │       └── version_check v0.9.5
+│   │   │   │   ├── itertools v0.11.0 (*)
+│   │   │   │   ├── libm v0.2.16
+│   │   │   │   └── ryu v1.0.23
+│   │   │   ├── malachite-nz v0.4.22
+│   │   │   │   ├── itertools v0.11.0 (*)
+│   │   │   │   ├── libm v0.2.16
+│   │   │   │   └── malachite-base v0.4.22 (*)
+│   │   │   └── malachite-q v0.4.22
+│   │   │       ├── itertools v0.11.0 (*)
+│   │   │       ├── malachite-base v0.4.22 (*)
+│   │   │       └── malachite-nz v0.4.22 (*)
+│   │   ├── num-integer v0.1.47
+│   │   │   └── num-traits v0.2.19
+│   │   │       [build-dependencies]
+│   │   │       └── autocfg v1.5.1
+│   │   ├── num-traits v0.2.19 (*)
+│   │   └── paste v1.0.15 (proc-macro)
+│   ├── num-traits v0.2.19 (*)
+│   ├── phf v0.11.3
+│   │   └── phf_shared v0.11.3
+│   │       └── siphasher v1.0.4
+│   ├── rustc-hash v1.1.0
+│   ├── rustpython-ast v0.4.0
+│   │   ├── is-macro v0.3.8 (proc-macro) (*)
+│   │   ├── malachite-bigint v0.2.3 (*)
+│   │   ├── rustpython-parser-core v0.4.0
+│   │   │   ├── is-macro v0.3.8 (proc-macro) (*)
+│   │   │   ├── memchr v2.8.3
+│   │   │   └── rustpython-parser-vendored v0.4.0
+│   │   │       ├── memchr v2.8.3
+│   │   │       └── once_cell v1.21.4
+│   │   └── static_assertions v1.1.0
+│   ├── rustpython-parser-core v0.4.0 (*)
+│   ├── unic-emoji-char v0.9.0
+│   │   ├── unic-char-property v0.9.0
+│   │   │   └── unic-char-range v0.9.0
+│   │   ├── unic-char-range v0.9.0
+│   │   └── unic-ucd-version v0.9.0
+│   │       └── unic-common v0.9.0
+│   ├── unic-ucd-ident v0.9.0
+│   │   ├── unic-char-property v0.9.0 (*)
+│   │   ├── unic-char-range v0.9.0
+│   │   └── unic-ucd-version v0.9.0 (*)
+│   └── unicode_names2 v1.3.0
+│       └── phf v0.11.3 (*)
+│       [build-dependencies]
+│       └── unicode_names2_generator v1.3.0
+│           ├── getopts v0.2.24
+│           │   └── unicode-width v0.2.3
+│           ├── log v0.4.35
+│           ├── phf_codegen v0.11.3
+│           │   ├── phf_generator v0.11.3
+│           │   │   ├── phf_shared v0.11.3
+│           │   │   │   └── siphasher v1.0.4
+│           │   │   └── rand v0.8.8
+│           │   │       ├── libc v0.2.191
+│           │   │       ├── rand_chacha v0.3.1
+│           │   │       │   ├── ppv-lite86 v0.2.21
+│           │   │       │   │   └── zerocopy v0.8.66
+│           │   │       │   └── rand_core v0.6.4
+│           │   │       │       └── getrandom v0.2.17
+│           │   │       │           ├── cfg-if v1.0.5
+│           │   │       │           └── libc v0.2.191
+│           │   │       └── rand_core v0.6.4 (*)
+│           │   └── phf_shared v0.11.3 (*)
+│           └── rand v0.8.8 (*)
+│   [build-dependencies]
+│   ├── anyhow v1.0.105
+│   ├── phf_codegen v0.11.3 (*)
+│   └── tiny-keccak v2.0.2
+│       └── crunchy v0.2.4
+└── sha2 v0.10.9
+    ├── cfg-if v1.0.5
+    ├── cpufeatures v0.2.17
+    └── digest v0.10.7
+        ├── block-buffer v0.10.4
+        │   └── generic-array v0.14.7
+        │       └── typenum v1.20.1
+        │       [build-dependencies]
+        │       └── version_check v0.9.5
+        └── crypto-common v0.1.7
+            ├── generic-array v0.14.7 (*)
+            └── typenum v1.20.1
