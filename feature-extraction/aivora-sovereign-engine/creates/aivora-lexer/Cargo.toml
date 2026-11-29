@@ -1,0 +1,10 @@
+[package]
+name = "aivora-lexer"
+version.workspace = true
+edition.workspace = true
+description = "Canonical lexical representations for Aivora Sovereign Engine"
+readme = "README.md"
+publish = false
+
+[dependencies]
+unicode-ident.workspace = true

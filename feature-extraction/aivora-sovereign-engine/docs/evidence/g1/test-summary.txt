@@ -1,0 +1,15 @@
+03-debug.log
+  Test groups: 19
+  Passed: 1136
+  Failed: 0
+  Ignored: 2
+  Total: 1138
+  Expected counts: True
+
+05-release.log
+  Test groups: 19
+  Passed: 1136
+  Failed: 0
+  Ignored: 2
+  Total: 1138
+  Expected counts: True

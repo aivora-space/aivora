@@ -1,0 +1,13 @@
+[package]
+name = "aivora-math"
+version.workspace = true
+edition.workspace = true
+description = "Dependency-free mathematical primitives for Aivora Sovereign Engine"
+readme = "README.md"
+publish = false
+
+[lib]
+name = "aivora_math"
+path = "src/lib.rs"
+
+[dependencies]

@@ -1,0 +1,17 @@
+[package]
+name = "aivora-ast"
+version.workspace = true
+edition.workspace = true
+description = "Canonical structural feature extraction for Aivora Sovereign Engine"
+readme = "README.md"
+publish = false
+
+[lib]
+name = "aivora_ast"
+path = "src/lib.rs"
+
+[dependencies]
+aivora-math.workspace = true
+aivora-lexer.workspace = true
+rustpython-parser.workspace = true
+sha2.workspace = true
