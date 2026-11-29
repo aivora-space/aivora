@@ -46,3 +46,7 @@ pub fn compare(a:&str,b:&str)->Result<Comparison,String>{let start=std::time::In
  Ok(Comparison{similarity:(sum/n).clamp(0.0,1.0),confidence,predicted_similar:confidence>=THRESHOLD,feature_us,inference_us,total_us:start.elapsed().as_micros()})}
 pub fn predict(x:&[f64;11])->f64{model::predict(x)}
 #[cfg(test)] mod tests{use super::*;#[test]fn symmetric(){let a="def x(n):\n return n+1";let b="def y(z):\n return z*2";assert_eq!(features(a,b).unwrap(),features(b,a).unwrap());}#[test]fn identical(){assert!((compare("x=1","x=1").unwrap().similarity-1.0).abs()<1e-10);}#[test]fn empty(){assert!(compare("# a","x").is_err());}#[test]fn short(){assert_eq!(compare("x","x").unwrap().similarity,1.0);}}
+
+pub mod syntax;
+
+pub mod lexical_audit;

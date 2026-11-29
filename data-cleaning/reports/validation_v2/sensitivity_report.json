@@ -1,0 +1,75 @@
+{
+    "status": "passed",
+    "policy": "train_then_validation_then_test",
+    "primary_cohort_modified": false,
+    "splits": {
+        "train": {
+            "input_pairs": 92253,
+            "retained_pairs": 92253,
+            "excluded_pairs": 0,
+            "input_labels": {
+                "0": 45970,
+                "1": 46283
+            },
+            "retained_labels": {
+                "0": 45970,
+                "1": 46283
+            },
+            "excluded_labels": {},
+            "input_sha256": "f7b45dbe5b84e573a125a31371d9136b57061c58986b9a6fb85ec887cdc57365",
+            "output_sha256": "01108bb895467885c511f897671996fbc3ff4274d471e62c57e5ba7ec59530a6",
+            "exclusions_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "unique_normalized_hashes": 22668
+        },
+        "validation": {
+            "input_pairs": 9579,
+            "retained_pairs": 9516,
+            "excluded_pairs": 63,
+            "input_labels": {
+                "0": 4774,
+                "1": 4805
+            },
+            "retained_labels": {
+                "0": 4733,
+                "1": 4783
+            },
+            "excluded_labels": {
+                "0": 41,
+                "1": 22
+            },
+            "input_sha256": "467e67450069630e6ec48ea5bae705a6ebb4248aca980d4b5cb0984896c96063",
+            "output_sha256": "8f6684bff4b3dd7a11b16fe36a0f2cee69b294a7e91618d9613fa03887e560e5",
+            "exclusions_sha256": "756bf1081fd932ec59671847a931e58434282f074415a0c7a2262724772d86b7",
+            "unique_normalized_hashes": 4075
+        },
+        "test": {
+            "input_pairs": 9497,
+            "retained_pairs": 9467,
+            "excluded_pairs": 30,
+            "input_labels": {
+                "1": 4803,
+                "0": 4694
+            },
+            "retained_labels": {
+                "1": 4787,
+                "0": 4680
+            },
+            "excluded_labels": {
+                "0": 14,
+                "1": 16
+            },
+            "input_sha256": "6dc0ad79f49104f4fd9f9dcf16ad0c06a04401aeb428d6633c457b43797092e8",
+            "output_sha256": "ee5e01b0c2cfc04eae6edcc15b35ae75fdb39d89fd5c2aaaa8ba2cfc838870c1",
+            "exclusions_sha256": "3586984d2e984038128c705ca86f014c168a8d935ff5ebbd5c85ef81d583fa2d",
+            "unique_normalized_hashes": 3989
+        }
+    },
+    "intersections": {
+        "train_vs_validation": 0,
+        "train_vs_test": 0,
+        "validation_vs_test": 0
+    },
+    "total_input_pairs": 111329,
+    "total_retained_pairs": 111236,
+    "total_excluded_pairs": 93
+}

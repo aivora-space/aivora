@@ -1,0 +1,89 @@
+{
+    "project": "Aivora Sovereign Engine V2",
+    "phase": 4,
+    "status": "provisional_validated",
+    "created_at": "2026-11-29T12:55:07.191704+00:00",
+    "dataset_revision": "c90e5302f9a4d306bacf278c08c043d5d7fa3e81",
+    "rust_version": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "parser_version": "0.4.0",
+    "cohorts": {
+        "primary": {
+            "splits": {
+                "train": {
+                    "path": "data-cleaning/data/interim/poolc_syntax_v2/validated_train.parquet",
+                    "pairs": 92253,
+                    "columns": 18,
+                    "sha256": "f7b45dbe5b84e573a125a31371d9136b57061c58986b9a6fb85ec887cdc57365"
+                },
+                "validation": {
+                    "path": "data-cleaning/data/interim/poolc_syntax_v2/validated_validation.parquet",
+                    "pairs": 9579,
+                    "columns": 18,
+                    "sha256": "467e67450069630e6ec48ea5bae705a6ebb4248aca980d4b5cb0984896c96063"
+                },
+                "test": {
+                    "path": "data-cleaning/data/interim/poolc_syntax_v2/validated_test.parquet",
+                    "pairs": 9497,
+                    "columns": 18,
+                    "sha256": "6dc0ad79f49104f4fd9f9dcf16ad0c06a04401aeb428d6633c457b43797092e8"
+                }
+            },
+            "total_pairs": 111329
+        },
+        "sensitivity": {
+            "splits": {
+                "train": {
+                    "path": "data-cleaning/data/interim/poolc_sensitivity_v2/sensitivity_train.parquet",
+                    "pairs": 92253,
+                    "columns": 18,
+                    "sha256": "01108bb895467885c511f897671996fbc3ff4274d471e62c57e5ba7ec59530a6"
+                },
+                "validation": {
+                    "path": "data-cleaning/data/interim/poolc_sensitivity_v2/sensitivity_validation.parquet",
+                    "pairs": 9516,
+                    "columns": 18,
+                    "sha256": "8f6684bff4b3dd7a11b16fe36a0f2cee69b294a7e91618d9613fa03887e560e5"
+                },
+                "test": {
+                    "path": "data-cleaning/data/interim/poolc_sensitivity_v2/sensitivity_test.parquet",
+                    "pairs": 9467,
+                    "columns": 18,
+                    "sha256": "ee5e01b0c2cfc04eae6edcc15b35ae75fdb39d89fd5c2aaaa8ba2cfc838870c1"
+                }
+            },
+            "total_pairs": 111236
+        }
+    },
+    "reports": {
+        "validation_manifest.json": {
+            "path": "data-cleaning/reports/validation_v2/validation_manifest.json",
+            "sha256": "ee15df78be4a50e92c8a46b09eb8c0127643aff56943de093ad253b8682fc583"
+        },
+        "leakage_report.json": {
+            "path": "data-cleaning/reports/validation_v2/leakage_report.json",
+            "sha256": "c2f5b9f58bff479cceb872a5fbe8201d54d75b9b5b671ab2b8cfac03676ab2f7"
+        },
+        "sensitivity_report.json": {
+            "path": "data-cleaning/reports/validation_v2/sensitivity_report.json",
+            "sha256": "b02f52e977610c8c089a57e807cacee5cb19be6932beba73d83e410a7c36bcbd"
+        },
+        "dataset_statistics.json": {
+            "path": "data-cleaning/reports/validation_v2/dataset_statistics.json",
+            "sha256": "faa641f234935835d1a805fa1e099c8b70e599f5f96341623c3f105a0da73a54"
+        },
+        "label_audit_manifest.json": {
+            "path": "data-cleaning/reports/validation_v2/label_audit_manifest.json",
+            "sha256": "7303d30abb7d9a9518f43fb92c0d4a2eb02450eae4320c87e84368586e8232f1"
+        }
+    },
+    "dataset_frozen": false,
+    "training_started": false,
+    "pending": [
+        "canonical_ast_projection",
+        "ast_depth_and_node_limits",
+        "structural_extractor_coverage",
+        "human_label_review",
+        "dataset_permissions_verification",
+        "final_cohort_freeze"
+    ]
+}
