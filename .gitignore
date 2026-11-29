@@ -1,0 +1,19 @@
+
+# Original V1 repository
+/AivoraStudio-main/
+/AivoraStudio-main.zip
+
+# Rust build artifacts
+target/
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+
+# Dataset files
+*.parquet
+*.zip
