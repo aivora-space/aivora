@@ -1,0 +1,45 @@
+{
+  "before": {
+    "between_splits": {
+      "train__validation": {
+        "exact_snippets": 0,
+        "groups": 0
+      },
+      "train__test": {
+        "exact_snippets": 1,
+        "groups": 0
+      },
+      "validation__test": {
+        "exact_snippets": 0,
+        "groups": 0
+      }
+    },
+    "historical_exact_snippets": {
+      "train": 3877,
+      "validation": 830,
+      "test": 818
+    }
+  },
+  "after": {
+    "between_splits": {
+      "train__validation": {
+        "exact_snippets": 0,
+        "groups": 0
+      },
+      "train__test": {
+        "exact_snippets": 0,
+        "groups": 0
+      },
+      "validation__test": {
+        "exact_snippets": 0,
+        "groups": 0
+      }
+    },
+    "historical_exact_snippets": {
+      "train": 3877,
+      "validation": 0,
+      "test": 0
+    }
+  },
+  "scope": "exact UTF-8 snippet hashes and group identifiers; normalized overlap pending"
+}
