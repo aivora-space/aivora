@@ -1,0 +1,7 @@
+{
+  "repo_id": "PoolC/1-fold-clone-detection-600k-5fold",
+  "revision": "c90e5302f9a4d306bacf278c08c043d5d7fa3e81",
+  "resolved_at_utc": "2026-11-29T08:56:36.370466+00:00",
+  "primary_source_split": "train",
+  "reserved_official_split": "val"
+}

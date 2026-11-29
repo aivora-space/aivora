@@ -1,0 +1,12 @@
+
+# Datos locales: se reconstruyen mediante los scripts
+/data/
+
+# Entorno y archivos temporales de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Credenciales locales
+.env
+.env.*
