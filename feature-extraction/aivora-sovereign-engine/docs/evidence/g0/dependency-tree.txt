@@ -1,0 +1,8 @@
+aivora-lexer v0.1.0 (creates/aivora-lexer)
+└── unicode-ident v1.0.27
+
+aivora-lexical v0.1.0 (creates/aivora-lexical)
+├── aivora-lexer v0.1.0 (creates/aivora-lexer) (*)
+└── aivora-math v0.1.0 (creates/aivora-math)
+
+aivora-math v0.1.0 (creates/aivora-math)

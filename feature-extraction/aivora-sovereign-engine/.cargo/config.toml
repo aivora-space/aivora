@@ -1,0 +1,5 @@
+[alias]
+docs = "doc --workspace --no-deps --document-private-items --open"
+docs-public = "doc --workspace --no-deps --open"
+verify = "test --workspace"
+lint = "clippy --workspace --all-targets -- -D warnings"

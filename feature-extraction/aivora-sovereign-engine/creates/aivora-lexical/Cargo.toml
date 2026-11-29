@@ -1,0 +1,15 @@
+[package]
+name = "aivora-lexical"
+version.workspace = true
+edition.workspace = true
+description = "Canonical lexical feature extraction for Aivora Sovereign Engine"
+readme = "README.md"
+publish = false
+
+[lib]
+name = "aivora_lexical"
+path = "src/lib.rs"
+
+[dependencies]
+aivora-math.workspace = true
+aivora-lexer.workspace = true
