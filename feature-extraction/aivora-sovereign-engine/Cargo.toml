@@ -5,6 +5,7 @@ members = [
     "creates/aivora-lexer",
     "creates/aivora-lexical",
     "creates/aivora-ast",
+    "apps/aivora-extractor",
 ]
 
 [workspace.package]
@@ -19,6 +20,8 @@ unicode-ident = "=1.0.27"
 aivora-ast = { path = "creates/aivora-ast" }
 rustpython-parser = "=0.4.0"
 sha2 = "=0.10.9"
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = "=1.0.145"
 
 [profile.release]
 opt-level = 3

@@ -1,0 +1,23 @@
+[package]
+name = "aivora-extractor"
+version.workspace = true
+edition.workspace = true
+publish = false
+description = "Canonical dataset extraction and auditing application"
+readme = "README.md"
+
+[lib]
+name = "aivora_extractor"
+path = "src/lib.rs"
+
+[[bin]]
+name = "aivora-extractor"
+path = "src/main.rs"
+
+[dependencies]
+aivora-lexer.workspace = true
+aivora-lexical.workspace = true
+aivora-ast.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
