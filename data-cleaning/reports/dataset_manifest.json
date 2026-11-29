@@ -1,0 +1,99 @@
+{
+  "stage": "acquisition_only_not_cleaned",
+  "source": {
+    "repo_id": "PoolC/1-fold-clone-detection-600k-5fold",
+    "revision": "c90e5302f9a4d306bacf278c08c043d5d7fa3e81",
+    "resolved_at_utc": "2026-11-29T08:56:36.370466+00:00",
+    "primary_source_split": "train",
+    "reserved_official_split": "val"
+  },
+  "created_at_utc": "2026-11-29T08:57:52.340727+00:00",
+  "python": "3.12.3",
+  "packages": {
+    "huggingface_hub": "2.5.0",
+    "pyarrow": "26.0.1",
+    "numpy": "2.5.5"
+  },
+  "train_file_count": 9,
+  "train_rows_from_metadata": 5388622,
+  "files": [
+    {
+      "source_path": "data/train-00000-of-00009.parquet",
+      "local_path": "data/raw/poolc/c90e5302f9a4d306bacf278c08c043d5d7fa3e81/data/train-00000-of-00009.parquet",
+      "bytes": 228306945,
+      "sha256": "5e82fd545861ae213c81f180974d8e5202c2a8192627afdd63cef41c1eb609d9",
+      "rows": 598736,
+      "schema": "code1: string\ncode2: string\nsimilar: int64\npair_id: int64\nquestion_pair_id: double\ncode1_group: int64\ncode2_group: int64"
+    },
+    {
+      "source_path": "data/train-00001-of-00009.parquet",
+      "local_path": "data/raw/poolc/c90e5302f9a4d306bacf278c08c043d5d7fa3e81/data/train-00001-of-00009.parquet",
+      "bytes": 228256552,
+      "sha256": "dcb54807f7d2f0b47282dc403f73558dac0230c15f0d0c11a16c157aa25318f7",
+      "rows": 598736,
+      "schema": "code1: string\ncode2: string\nsimilar: int64\npair_id: int64\nquestion_pair_id: double\ncode1_group: int64\ncode2_group: int64"
+    },
+    {
+      "source_path": "data/train-00002-of-00009.parquet",
+      "local_path": "data/raw/poolc/c90e5302f9a4d306bacf278c08c043d5d7fa3e81/data/train-00002-of-00009.parquet",
+      "bytes": 229297171,
+      "sha256": "54169ab0aab1a717dad8c9cb6611621425da2ac351980e83d87a7bdfc2aaeb32",
+      "rows": 598736,
+      "schema": "code1: string\ncode2: string\nsimilar: int64\npair_id: int64\nquestion_pair_id: double\ncode1_group: int64\ncode2_group: int64"
+    },
+    {
+      "source_path": "data/train-00003-of-00009.parquet",
+      "local_path": "data/raw/poolc/c90e5302f9a4d306bacf278c08c043d5d7fa3e81/data/train-00003-of-00009.parquet",
+      "bytes": 228488169,
+      "sha256": "443cb9aed3697b5c5d4d4bac5a2bc3c5950f1b48d2847178600b687724854267",
+      "rows": 598736,
+      "schema": "code1: string\ncode2: string\nsimilar: int64\npair_id: int64\nquestion_pair_id: double\ncode1_group: int64\ncode2_group: int64"
+    },
+    {
+      "source_path": "data/train-00004-of-00009.parquet",
+      "local_path": "data/raw/poolc/c90e5302f9a4d306bacf278c08c043d5d7fa3e81/data/train-00004-of-00009.parquet",
+      "bytes": 229080248,
+      "sha256": "5e9b8204d733389f46821c8b39b76c0a4d28d27c9b1ab9876b468221b3daa06e",
+      "rows": 598736,
+      "schema": "code1: string\ncode2: string\nsimilar: int64\npair_id: int64\nquestion_pair_id: double\ncode1_group: int64\ncode2_group: int64"
+    },
+    {
+      "source_path": "data/train-00005-of-00009.parquet",
+      "local_path": "data/raw/poolc/c90e5302f9a4d306bacf278c08c043d5d7fa3e81/data/train-00005-of-00009.parquet",
+      "bytes": 228383608,
+      "sha256": "7af2b11061310c37909c8f503156bfe172b3c461f56c1825eccf832d738848e7",
+      "rows": 598736,
+      "schema": "code1: string\ncode2: string\nsimilar: int64\npair_id: int64\nquestion_pair_id: double\ncode1_group: int64\ncode2_group: int64"
+    },
+    {
+      "source_path": "data/train-00006-of-00009.parquet",
+      "local_path": "data/raw/poolc/c90e5302f9a4d306bacf278c08c043d5d7fa3e81/data/train-00006-of-00009.parquet",
+      "bytes": 228115523,
+      "sha256": "b20cbee1ce072a68d1a95dc9c37b7cf8c0fdd26ee97537c1761f30231ff37cbf",
+      "rows": 598736,
+      "schema": "code1: string\ncode2: string\nsimilar: int64\npair_id: int64\nquestion_pair_id: double\ncode1_group: int64\ncode2_group: int64"
+    },
+    {
+      "source_path": "data/train-00007-of-00009.parquet",
+      "local_path": "data/raw/poolc/c90e5302f9a4d306bacf278c08c043d5d7fa3e81/data/train-00007-of-00009.parquet",
+      "bytes": 229107857,
+      "sha256": "ddbe62367998279d8acf0fd169c6723ddd3b61389db6703355dee4fb81a0db65",
+      "rows": 598735,
+      "schema": "code1: string\ncode2: string\nsimilar: int64\npair_id: int64\nquestion_pair_id: double\ncode1_group: int64\ncode2_group: int64"
+    },
+    {
+      "source_path": "data/train-00008-of-00009.parquet",
+      "local_path": "data/raw/poolc/c90e5302f9a4d306bacf278c08c043d5d7fa3e81/data/train-00008-of-00009.parquet",
+      "bytes": 228975347,
+      "sha256": "94da4e9ef51c0657e58faba480a21797f772edb702bb388d63fb026fde92abb8",
+      "rows": 598735,
+      "schema": "code1: string\ncode2: string\nsimilar: int64\npair_id: int64\nquestion_pair_id: double\ncode1_group: int64\ncode2_group: int64"
+    },
+    {
+      "source_path": "dataset_infos.json",
+      "local_path": "data/raw/poolc/c90e5302f9a4d306bacf278c08c043d5d7fa3e81/dataset_infos.json",
+      "bytes": 1122,
+      "sha256": "c616f159ec2662e669f06e02acefdd378d1b503fb276d1f83774c1d2e014606a"
+    }
+  ]
+}
