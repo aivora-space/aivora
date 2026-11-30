@@ -74,6 +74,14 @@ class AuditTransportError(RuntimeError):
     pass
 
 
+class AuditTimeoutError(AuditTransportError):
+    pass
+
+
+class AuditWorkerExitError(AuditTransportError):
+    pass
+
+
 class AuditOperationalError(RuntimeError):
     pass
 
@@ -81,6 +89,26 @@ class AuditOperationalError(RuntimeError):
 def require(condition, detail):
     if not condition:
         raise AuditProtocolError(detail)
+
+
+def unique_json_object(pairs):
+    result = {}
+
+    for key, value in pairs:
+        if key in result:
+            raise AuditProtocolError(
+                "Duplicate JSON response field"
+            )
+
+        result[key] = value
+
+    return result
+
+
+def reject_json_constant(value):
+    raise AuditProtocolError(
+        "Non-finite JSON response constant"
+    )
 
 
 def is_digest(value):
@@ -298,6 +326,9 @@ class CanonicalAuditClient:
         self.requests = 0
         self.cache_hits = 0
 
+    def _worker_command(self):
+        return [str(self.binary)]
+
     def __enter__(self):
         if self.process is not None:
             raise RuntimeError("Audit client is already active")
@@ -312,7 +343,7 @@ class CanonicalAuditClient:
         self.cache_hits = 0
 
         self.process = subprocess.Popen(
-            [str(self.binary)],
+            self._worker_command(),
             stdin=subprocess.PIPE,
             stdout=subprocess.PIPE,
             bufsize=0,
@@ -374,7 +405,7 @@ class CanonicalAuditClient:
             remaining = deadline - time.monotonic()
 
             if remaining <= 0:
-                raise AuditTransportError(
+                raise AuditTimeoutError(
                     "Audit communication timeout"
                 )
 
@@ -406,7 +437,7 @@ class CanonicalAuditClient:
                     continue
 
                 if not chunk:
-                    raise AuditTransportError(
+                    raise AuditWorkerExitError(
                         "Extractor closed its output stream"
                     )
 
@@ -429,7 +460,9 @@ class CanonicalAuditClient:
 
                     try:
                         return json.loads(
-                            line.decode("utf-8")
+                            line.decode("utf-8"),
+                            object_pairs_hook=unique_json_object,
+                            parse_constant=reject_json_constant,
                         )
                     except (ValueError, UnicodeError) as error:
                         raise AuditProtocolError(
