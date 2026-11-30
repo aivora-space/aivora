@@ -1,0 +1,370 @@
+{
+    "status": "passed",
+    "base_git_revision": "762efee729649291b95287d11f9b4b9719d4f600",
+    "implementation_sha256": "85630d8477c8d342be27fddf1dd1f4e76d01ed3fcbc2ea9ff0944fab1a4e2043",
+    "coverage_report_sha256": "b80b1b54143f09518ac0ec7e50f9f9c96b436f7fd13853a0cdbab659585e3ff7",
+    "historical_sensitivity_report_sha256": "b02f52e977610c8c089a57e807cacee5cb19be6932beba73d83e410a7c36bcbd",
+    "protocol": "EXTRACTOR-01",
+    "row_identity": [
+        "source_file",
+        "source_row"
+    ],
+    "primary_policy": "canonical_compatible_exact_clean",
+    "normalized_overlap_policy": "report_and_sensitivity",
+    "sensitivity_policy": "train_then_validation_then_test",
+    "primary_cohort_modified_by_sensitivity": false,
+    "total_exact_clean_pairs": 121547,
+    "total_primary_pairs": 111329,
+    "total_compatibility_rejections": 10218,
+    "total_sensitivity_pairs": 111230,
+    "total_sensitivity_exclusions": 99,
+    "primary": {
+        "train": {
+            "input_pairs": 99991,
+            "retained_pairs": 92253,
+            "rejected_pairs": 7738,
+            "rejection_counts": {
+                "incompatible": 7738
+            },
+            "exact_input_sha256": "eb63af6b95a6f6876aa24950adfe55da1fc236234bbe1a9efa485b63b091ec97",
+            "coverage_input_sha256": "2d0bf3540a6ead7b1d597ff225fa0e1b736149ccd7fa1e882ec28b8da014b8a1",
+            "output_sha256": "932ead83fb8a454557b1ab8862bfdb1219130876a2b7e95ab4a2f37f8780cb79",
+            "rejections_sha256": "6f7b191a83bb13d4400e452798de61b0b66e1c09a5d47655414576be9a9b1a48",
+            "statistics": {
+                "pairs": 92253,
+                "labels": {
+                    "0": 45970,
+                    "1": 46283
+                },
+                "unique_groups": 168,
+                "unique_exact_fragments": 24194,
+                "unique_normalized_fragments": 22665,
+                "token_percentiles": {
+                    "p50": 88.0,
+                    "p95": 342.0,
+                    "p99": 571.0,
+                    "p100": 1456.0
+                },
+                "byte_percentiles": {
+                    "p50": 241.0,
+                    "p95": 1173.0,
+                    "p99": 2202.0,
+                    "p100": 24495.0
+                },
+                "cnn_truncated_fragments": 162,
+                "cnn_truncated_fragment_rate": 0.0008780202269844884,
+                "cnn_truncated_pairs": 160,
+                "cnn_truncated_pair_rate": 0.0017343609421915818,
+                "cnn_fragments_without_valid_window": 0
+            }
+        },
+        "validation": {
+            "input_pairs": 10686,
+            "retained_pairs": 9579,
+            "rejected_pairs": 1107,
+            "rejection_counts": {
+                "incompatible": 1107
+            },
+            "exact_input_sha256": "5eb508dc4ce8c8d69967a1cc0e28e13a79a62c6ce4e69fc1eb3cafa700a7c8ec",
+            "coverage_input_sha256": "caf3e02ebeae836359e66f9e6355a179ba990ab9a1fe60904cb81a613c0e3468",
+            "output_sha256": "38594b6758c3db79a0d1d0dbdc23794714dde4037fa74e28bb9b73b57899c388",
+            "rejections_sha256": "7703f1365d66f6b45424b17ecefa2dae84c54ad7835920a0e2f3d811b4364e8a",
+            "statistics": {
+                "pairs": 9579,
+                "labels": {
+                    "0": 4774,
+                    "1": 4805
+                },
+                "unique_groups": 36,
+                "unique_exact_fragments": 4291,
+                "unique_normalized_fragments": 4085,
+                "token_percentiles": {
+                    "p50": 95.0,
+                    "p95": 334.29999999999563,
+                    "p99": 520.0,
+                    "p100": 828.0
+                },
+                "byte_percentiles": {
+                    "p50": 267.0,
+                    "p95": 1212.0,
+                    "p99": 2045.4300000000003,
+                    "p100": 8989.0
+                },
+                "cnn_truncated_fragments": 0,
+                "cnn_truncated_fragment_rate": 0.0,
+                "cnn_truncated_pairs": 0,
+                "cnn_truncated_pair_rate": 0.0,
+                "cnn_fragments_without_valid_window": 0
+            }
+        },
+        "test": {
+            "input_pairs": 10870,
+            "retained_pairs": 9497,
+            "rejected_pairs": 1373,
+            "rejection_counts": {
+                "incompatible": 1373
+            },
+            "exact_input_sha256": "fdc4f144c4bf01fd3e7ae4a42f69ee6eeab0cc9a4c955af726f12e01deb26cb2",
+            "coverage_input_sha256": "745e0f9a003d733826741b7c1958f2e35e3f47f32f644a41e30a2abc18b1bf31",
+            "output_sha256": "1112553d4554e9154f9b1929f6ccc7d997f5cbf09d91991dceb77b05f5116246",
+            "rejections_sha256": "386dadc0e4e6311f40c4a59be0f664a50aaa603b8d93f31416f10b36404d745e",
+            "statistics": {
+                "pairs": 9497,
+                "labels": {
+                    "0": 4694,
+                    "1": 4803
+                },
+                "unique_groups": 36,
+                "unique_exact_fragments": 4207,
+                "unique_normalized_fragments": 3998,
+                "token_percentiles": {
+                    "p50": 104.0,
+                    "p95": 314.0,
+                    "p99": 458.0,
+                    "p100": 1247.0
+                },
+                "byte_percentiles": {
+                    "p50": 285.0,
+                    "p95": 1092.0,
+                    "p99": 1690.5599999999977,
+                    "p100": 7145.0
+                },
+                "cnn_truncated_fragments": 5,
+                "cnn_truncated_fragment_rate": 0.0002632410234810993,
+                "cnn_truncated_pairs": 5,
+                "cnn_truncated_pair_rate": 0.0005264820469621986,
+                "cnn_fragments_without_valid_window": 0
+            }
+        }
+    },
+    "sensitivity": {
+        "train": {
+            "input_pairs": 92253,
+            "retained_pairs": 92253,
+            "excluded_pairs": 0,
+            "input_labels": {
+                "0": 45970,
+                "1": 46283
+            },
+            "retained_labels": {
+                "0": 45970,
+                "1": 46283
+            },
+            "excluded_labels": {},
+            "output_sha256": "932ead83fb8a454557b1ab8862bfdb1219130876a2b7e95ab4a2f37f8780cb79",
+            "exclusions_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "statistics": {
+                "pairs": 92253,
+                "labels": {
+                    "0": 45970,
+                    "1": 46283
+                },
+                "unique_groups": 168,
+                "unique_exact_fragments": 24194,
+                "unique_normalized_fragments": 22665,
+                "token_percentiles": {
+                    "p50": 88.0,
+                    "p95": 342.0,
+                    "p99": 571.0,
+                    "p100": 1456.0
+                },
+                "byte_percentiles": {
+                    "p50": 241.0,
+                    "p95": 1173.0,
+                    "p99": 2202.0,
+                    "p100": 24495.0
+                },
+                "cnn_truncated_fragments": 162,
+                "cnn_truncated_fragment_rate": 0.0008780202269844884,
+                "cnn_truncated_pairs": 160,
+                "cnn_truncated_pair_rate": 0.0017343609421915818,
+                "cnn_fragments_without_valid_window": 0
+            }
+        },
+        "validation": {
+            "input_pairs": 9579,
+            "retained_pairs": 9510,
+            "excluded_pairs": 69,
+            "input_labels": {
+                "0": 4774,
+                "1": 4805
+            },
+            "retained_labels": {
+                "0": 4731,
+                "1": 4779
+            },
+            "excluded_labels": {
+                "0": 43,
+                "1": 26
+            },
+            "output_sha256": "715028150ae290a9b6415aeaa92f182af732b3a99febaf7f9140ff149326e494",
+            "exclusions_sha256": "47c99caa35850e8ff8afa1ef54b39fef6cb78d32f597576556434411defe1211",
+            "statistics": {
+                "pairs": 9510,
+                "labels": {
+                    "0": 4731,
+                    "1": 4779
+                },
+                "unique_groups": 36,
+                "unique_exact_fragments": 4274,
+                "unique_normalized_fragments": 4074,
+                "token_percentiles": {
+                    "p50": 95.0,
+                    "p95": 338.0499999999993,
+                    "p99": 520.0,
+                    "p100": 828.0
+                },
+                "byte_percentiles": {
+                    "p50": 269.0,
+                    "p95": 1212.0,
+                    "p99": 2042.7200000000157,
+                    "p100": 8989.0
+                },
+                "cnn_truncated_fragments": 0,
+                "cnn_truncated_fragment_rate": 0.0,
+                "cnn_truncated_pairs": 0,
+                "cnn_truncated_pair_rate": 0.0,
+                "cnn_fragments_without_valid_window": 0
+            }
+        },
+        "test": {
+            "input_pairs": 9497,
+            "retained_pairs": 9467,
+            "excluded_pairs": 30,
+            "input_labels": {
+                "0": 4694,
+                "1": 4803
+            },
+            "retained_labels": {
+                "0": 4680,
+                "1": 4787
+            },
+            "excluded_labels": {
+                "0": 14,
+                "1": 16
+            },
+            "output_sha256": "91d1a8a434e6f5f9bb27070efbc9f08747fa444e864a045d91d8489531a62fdb",
+            "exclusions_sha256": "b4375fa9b860101932c52ca6535781094b87fab0242d375a9b3047538163f1d7",
+            "statistics": {
+                "pairs": 9467,
+                "labels": {
+                    "0": 4680,
+                    "1": 4787
+                },
+                "unique_groups": 36,
+                "unique_exact_fragments": 4197,
+                "unique_normalized_fragments": 3989,
+                "token_percentiles": {
+                    "p50": 104.5,
+                    "p95": 314.34999999999854,
+                    "p99": 458.0,
+                    "p100": 1247.0
+                },
+                "byte_percentiles": {
+                    "p50": 286.0,
+                    "p95": 1091.0,
+                    "p99": 1690.0,
+                    "p100": 7145.0
+                },
+                "cnn_truncated_fragments": 5,
+                "cnn_truncated_fragment_rate": 0.00026407520861941483,
+                "cnn_truncated_pairs": 5,
+                "cnn_truncated_pair_rate": 0.0005281504172388297,
+                "cnn_fragments_without_valid_window": 0
+            }
+        }
+    },
+    "primary_leakage": {
+        "train_vs_validation": {
+            "shared_groups": 0,
+            "shared_exact_hashes": 0,
+            "shared_pair_hashes": 0,
+            "shared_normalized_hashes": 10,
+            "shared_source_identities": 0,
+            "affected_pairs_in_first_split": 141,
+            "affected_pairs_in_second_split": 69
+        },
+        "train_vs_test": {
+            "shared_groups": 0,
+            "shared_exact_hashes": 0,
+            "shared_pair_hashes": 0,
+            "shared_normalized_hashes": 7,
+            "shared_source_identities": 0,
+            "affected_pairs_in_first_split": 93,
+            "affected_pairs_in_second_split": 30
+        },
+        "validation_vs_test": {
+            "shared_groups": 0,
+            "shared_exact_hashes": 0,
+            "shared_pair_hashes": 0,
+            "shared_normalized_hashes": 1,
+            "shared_source_identities": 0,
+            "affected_pairs_in_first_split": 6,
+            "affected_pairs_in_second_split": 5
+        }
+    },
+    "sensitivity_leakage": {
+        "train_vs_validation": {
+            "shared_groups": 0,
+            "shared_exact_hashes": 0,
+            "shared_pair_hashes": 0,
+            "shared_normalized_hashes": 0,
+            "shared_source_identities": 0,
+            "affected_pairs_in_first_split": 0,
+            "affected_pairs_in_second_split": 0
+        },
+        "train_vs_test": {
+            "shared_groups": 0,
+            "shared_exact_hashes": 0,
+            "shared_pair_hashes": 0,
+            "shared_normalized_hashes": 0,
+            "shared_source_identities": 0,
+            "affected_pairs_in_first_split": 0,
+            "affected_pairs_in_second_split": 0
+        },
+        "validation_vs_test": {
+            "shared_groups": 0,
+            "shared_exact_hashes": 0,
+            "shared_pair_hashes": 0,
+            "shared_normalized_hashes": 0,
+            "shared_source_identities": 0,
+            "affected_pairs_in_first_split": 0,
+            "affected_pairs_in_second_split": 0
+        }
+    },
+    "historical_comparison": {
+        "train": {
+            "historical_pairs": 92253,
+            "canonical_pairs": 92253,
+            "shared_records": 92253,
+            "historical_only_records": 0,
+            "canonical_only_records": 0,
+            "changed_token_count_occurrences": 2046,
+            "changed_normalized_hash_occurrences": 2071,
+            "shared_pairs_with_measurement_changes": 2043
+        },
+        "validation": {
+            "historical_pairs": 9579,
+            "canonical_pairs": 9579,
+            "shared_records": 9579,
+            "historical_only_records": 0,
+            "canonical_only_records": 0,
+            "changed_token_count_occurrences": 167,
+            "changed_normalized_hash_occurrences": 167,
+            "shared_pairs_with_measurement_changes": 167
+        },
+        "test": {
+            "historical_pairs": 9497,
+            "canonical_pairs": 9497,
+            "shared_records": 9497,
+            "historical_only_records": 0,
+            "canonical_only_records": 0,
+            "changed_token_count_occurrences": 102,
+            "changed_normalized_hash_occurrences": 102,
+            "shared_pairs_with_measurement_changes": 101
+        }
+    },
+    "dataset_frozen": false,
+    "training_started": false,
+    "elapsed_seconds": 3.820366
+}
