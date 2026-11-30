@@ -1,0 +1,146 @@
+{
+    "status": "passed",
+    "g2_encoder_validated": true,
+    "dataset_frozen": false,
+    "training_started": false,
+    "sequence_manifest_sha256": "c9b83deea41b63b75f1e41123c5a1b5acb3ed1013489bf3c99b75ec2adc81833",
+    "native_vocabulary_manifest_sha256": "4f92845f0f1972ef305006c5e29adc534aff5e7e6297e6e2a18000e277f1905c",
+    "splits": {
+        "train": {
+            "primary": {
+                "sha256": "529cda781edd647649e6b4a856c13e70a21914044ffd7fe2109d4a117ae52cdd",
+                "statistics": {
+                    "pairs": 92253,
+                    "fragments": 184506,
+                    "original_tokens": 23238754,
+                    "retained_tokens": 23204581,
+                    "discarded_tokens": 34173,
+                    "padding_tokens": 165729563,
+                    "unknown_tokens": 0,
+                    "truncated_fragments": 162,
+                    "truncated_pairs": 160,
+                    "valid_windows": 22835245,
+                    "invalid_windows": 165729887,
+                    "fragments_without_valid_windows": 0,
+                    "positive_pairs": 46283,
+                    "negative_pairs": 45970
+                },
+                "historical_statistics_parity": true,
+                "numerical_identity_parity": true
+            },
+            "sensitivity": {
+                "sha256": "529cda781edd647649e6b4a856c13e70a21914044ffd7fe2109d4a117ae52cdd",
+                "statistics": {
+                    "pairs": 92253,
+                    "fragments": 184506,
+                    "original_tokens": 23238754,
+                    "retained_tokens": 23204581,
+                    "discarded_tokens": 34173,
+                    "padding_tokens": 165729563,
+                    "unknown_tokens": 0,
+                    "truncated_fragments": 162,
+                    "truncated_pairs": 160,
+                    "valid_windows": 22835245,
+                    "invalid_windows": 165729887,
+                    "fragments_without_valid_windows": 0,
+                    "positive_pairs": 46283,
+                    "negative_pairs": 45970
+                },
+                "historical_statistics_parity": true,
+                "numerical_identity_parity": true
+            }
+        },
+        "validation": {
+            "primary": {
+                "sha256": "bbadca952afbaa9275a83cf7ece9e1b790c63c2fd30e0af30254b422c3bc2f73",
+                "statistics": {
+                    "pairs": 9579,
+                    "fragments": 19158,
+                    "original_tokens": 2399003,
+                    "retained_tokens": 2399003,
+                    "discarded_tokens": 0,
+                    "padding_tokens": 17218789,
+                    "unknown_tokens": 0,
+                    "truncated_fragments": 0,
+                    "truncated_pairs": 0,
+                    "valid_windows": 2360687,
+                    "invalid_windows": 17218789,
+                    "fragments_without_valid_windows": 0,
+                    "positive_pairs": 4805,
+                    "negative_pairs": 4774
+                },
+                "historical_statistics_parity": true,
+                "numerical_identity_parity": true
+            },
+            "sensitivity": {
+                "sha256": "c50873deb97780f911d2c36cd9107e3702f33183da0e0eefa4966b35d0d329d4",
+                "statistics": {
+                    "pairs": 9510,
+                    "fragments": 19020,
+                    "original_tokens": 2387822,
+                    "retained_tokens": 2387822,
+                    "discarded_tokens": 0,
+                    "padding_tokens": 17088658,
+                    "unknown_tokens": 0,
+                    "truncated_fragments": 0,
+                    "truncated_pairs": 0,
+                    "valid_windows": 2349782,
+                    "invalid_windows": 17088658,
+                    "fragments_without_valid_windows": 0,
+                    "positive_pairs": 4779,
+                    "negative_pairs": 4731
+                },
+                "historical_statistics_parity": true,
+                "numerical_identity_parity": true
+            }
+        },
+        "test": {
+            "primary": {
+                "sha256": "4d0110482467b7886c239dc6bdb4ba384bf1db6f82728e10a40e0bf8a05c0761",
+                "statistics": {
+                    "pairs": 9497,
+                    "fragments": 18994,
+                    "original_tokens": 2501066,
+                    "retained_tokens": 2499951,
+                    "discarded_tokens": 1115,
+                    "padding_tokens": 16949905,
+                    "unknown_tokens": 0,
+                    "truncated_fragments": 5,
+                    "truncated_pairs": 5,
+                    "valid_windows": 2461953,
+                    "invalid_windows": 16949915,
+                    "fragments_without_valid_windows": 0,
+                    "positive_pairs": 4803,
+                    "negative_pairs": 4694
+                },
+                "historical_statistics_parity": true,
+                "numerical_identity_parity": true
+            },
+            "sensitivity": {
+                "sha256": "e7b8379f29a0d18f1d4010ee92cfaaf7775fd3b9f019099d5c6286118495353d",
+                "statistics": {
+                    "pairs": 9467,
+                    "fragments": 18934,
+                    "original_tokens": 2497188,
+                    "retained_tokens": 2496073,
+                    "discarded_tokens": 1115,
+                    "padding_tokens": 16892343,
+                    "unknown_tokens": 0,
+                    "truncated_fragments": 5,
+                    "truncated_pairs": 5,
+                    "valid_windows": 2458195,
+                    "invalid_windows": 16892353,
+                    "fragments_without_valid_windows": 0,
+                    "positive_pairs": 4787,
+                    "negative_pairs": 4680
+                },
+                "historical_statistics_parity": true,
+                "numerical_identity_parity": true
+            }
+        }
+    },
+    "primary_pairs": 111329,
+    "sensitivity_pairs": 111230,
+    "sequence_artifacts_verified": 6,
+    "elapsed_seconds": 72.240486
+}

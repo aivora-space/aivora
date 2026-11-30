@@ -1,0 +1,23 @@
+{
+    "status": "passed",
+    "schema_version": 1,
+    "lexical_spec": "aivora-lexical-2026-11-29",
+    "vocabulary_digest": "60d68c2a01c2f1f57ba5ca937af0d13a1ff445d19732688de964798d4e3852cc",
+    "vocabulary_sha256": "0aa71aa95d3ddeae44ad5ea83f36c2a52aab93b25f0acb7d01a70bf9a2b021f1",
+    "builder_sha256": "b5b6277a30f808095c68e329e2cea054dcf292d7bb830edf372639af06994d2e",
+    "cargo_lock_sha256": "d7300dbfd535a124a314dcc8f58f444116e4cf3a8aa832211ae9d2b70dc32064",
+    "historical_manifest_sha256": "cec13f8c59798d9b17848cbae6413d99e274c5d1f1f101c16713664c60a4f4ad",
+    "historical_vocabulary_sha256": "2f940cf74891584d375b0c55d73f4b4e8fb5fa246fa573bdc8290b048f2d3f43",
+    "historical_frequencies_sha256": "7f45c3d5d129fe39dfda05c61f1af80e0fa1ca84fb8fb875d8ec3d7e93b54ce1",
+    "training_input_sha256": "932ead83fb8a454557b1ab8862bfdb1219130876a2b7e95ab4a2f37f8780cb79",
+    "source_partition": "train",
+    "source_cohort": "primary",
+    "training_token_occurrences": 23238754,
+    "learned_tokens": 81,
+    "unused_slots": 45,
+    "identifier_parity": true,
+    "frequency_parity": true,
+    "deterministic_serialization": true,
+    "dataset_frozen": false,
+    "training_started": false
+}
