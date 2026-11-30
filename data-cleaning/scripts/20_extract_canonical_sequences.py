@@ -83,9 +83,12 @@ def read_json(path):
 
 
 def identity(record):
-    return tuple(
-        record[name]
-        for name in IDENTITY
+    return (
+        record["pair_hash"],
+        record["source_file"],
+        record["source_row"],
+        record["split"],
+        int(record["y"] if "y" in record else record["similar"]),
     )
 
 
@@ -233,7 +236,13 @@ def cohort_identities(path):
 
     for batch in pq.ParquetFile(path).iter_batches(
         batch_size=1000,
-        columns=list(IDENTITY),
+        columns=[
+            "pair_hash",
+            "source_file",
+            "source_row",
+            "split",
+            "similar",
+        ],
     ):
         for record in batch.to_pylist():
             key = identity(record)
@@ -260,7 +269,14 @@ def record_from_pair(
     record = {
         name: row[name]
         for name in IDENTITY
+        if name != "y"
     }
+
+    label = row["y"] if "y" in row else row["similar"]
+
+    require(label in (0, 1), "Invalid cohort label")
+
+    record["y"] = int(label)
 
     for side in SIDES:
         result = encode_fragment(
@@ -330,7 +346,13 @@ def verify_identity_order(source, output):
 
     left = pq.read_table(
         source,
-        columns=list(IDENTITY),
+        columns=[
+            "pair_hash",
+            "source_file",
+            "source_row",
+            "split",
+            "similar",
+        ],
     )
 
     right = pq.read_table(
@@ -339,7 +361,8 @@ def verify_identity_order(source, output):
     )
 
     require(
-        left.equals(right, check_metadata=False),
+        [identity(row) for row in left.to_pylist()]
+        == [identity(row) for row in right.to_pylist()],
         "Persisted cohort identity or order mismatch",
     )
 
