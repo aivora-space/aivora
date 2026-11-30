@@ -14,6 +14,7 @@
 // ================================================================
 
 pub mod error;
+pub mod representation;
 pub mod schema;
 
 #[cfg(feature = "hybrid")]
@@ -24,6 +25,9 @@ pub mod lexical;
 
 #[cfg(feature = "sequence")]
 pub mod mask;
+
+#[cfg(feature = "sequence")]
+pub mod sequence;
 
 #[cfg(feature = "structural")]
 pub mod structural;
@@ -207,4 +211,60 @@ pub use mask::{
 pub use mask::{
     build_binary_token_mask, build_binary_window_mask, build_segment_mask,
     build_sequence_layout, build_token_mask, build_window_mask,
+};
+
+// ================================================================
+// Public API / Canonical Neural Sequence Types
+// ================================================================
+
+#[cfg(feature = "sequence")]
+pub use sequence::{
+    ConvolutionTokenWindow, EncodedPair, EncodedSequence, PairSide,
+};
+
+// ================================================================
+// Public API / Neural Sequence Constants
+// ================================================================
+
+#[cfg(feature = "sequence")]
+pub use sequence::{
+    CONVOLUTION_TOKEN_WINDOW_BYTES, ENCODED_PAIR_NATIVE_BYTES,
+    ENCODED_PAIR_SEQUENCE_COUNT, ENCODED_SEQUENCE_NATIVE_BYTES,
+};
+
+// ================================================================
+// Public API / Canonical Neural Sequence Encoding
+// ================================================================
+
+#[cfg(feature = "sequence")]
+pub use sequence::{
+    encode_normalized_tokens, encode_sequence, encode_sequence_bytes,
+    encode_sequence_from_representation, represent_sequence_pair,
+    represent_sequence_pair_bytes,
+    represent_sequence_pair_from_representations,
+};
+
+// ================================================================
+// Public API / Unified Model Representation
+// ================================================================
+
+pub use representation::{ModelInput, RepresentationContext};
+
+// ================================================================
+// Public API / Native Representation Metadata
+// ================================================================
+
+pub use representation::{
+    MODEL_INPUT_NATIVE_ALIGNMENT, MODEL_INPUT_NATIVE_BYTES,
+};
+
+// ================================================================
+// Public API / Unified Representation Dispatch
+// ================================================================
+
+pub use representation::{
+    represent_experiment, represent_experiment_bytes,
+    represent_experiment_features, represent_experiment_id,
+    represent_experiment_id_bytes, represent_experiment_id_features,
+    represent_features, represent_pair, represent_pair_bytes,
 };

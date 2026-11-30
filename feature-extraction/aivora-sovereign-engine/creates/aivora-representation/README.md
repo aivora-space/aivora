@@ -1,12 +1,12 @@
 # Aivora Representation
 
-![Status](https://img.shields.io/badge/status-in_development-FE0A62)
+![Status](https://img.shields.io/badge/status-implemented-FE0A62)
 ![Language](https://img.shields.io/badge/language-Rust-FE0A62)
 ![Edition](https://img.shields.io/badge/edition-2024-FE0A62)
 ![Representations](https://img.shields.io/badge/representations-4-FE0A62)
 ![Experiments](https://img.shields.io/badge/experiments-10-FE0A62)
 ![Safety](https://img.shields.io/badge/unsafe-forbidden-FE0A62)
-![Inference](https://img.shields.io/badge/inference-local-FE0A62)
+![Execution](https://img.shields.io/badge/execution-offline-FE0A62)
 
 **Aivora AI — Sovereign Engine / Research Division**
 
@@ -114,7 +114,7 @@ The library is not responsible for:
 - Dataset acquisition.
 - Dataset partitioning.
 - Dataset eligibility selection.
-- Vocabulary fitting over a research corpus.
+- Selecting research observations or collecting corpus frequencies.
 - Predictive model training.
 - Model parameter optimization.
 - Predictive inference.
@@ -362,8 +362,40 @@ The serialized vocabulary must preserve exact token bytes,
 identifier assignments, specification revisions, and integrity
 metadata.
 
-The final serialization and hashing contract must be jointly
-approved before integration with the research pipeline.
+The implemented JSON artifact contains `schema_version`,
+`lexical_spec`, `vocabulary_size`, `pad_id`, `unk_id`, `entries`,
+and `sha256`. Each assigned entry contains `id`, `token_hex`,
+and `frequency`. Unassigned slots are implicit. Hexadecimal
+encoding is lowercase. Schema version is 1; lexical specification
+is `aivora-lexical-2026-11-29`.
+
+The SHA-256 digest is computed over a canonical binary stream,
+independent of JSON formatting:
+
+| Field | Encoding |
+|-------|----------|
+| Domain | ASCII `AIVORA-VOCAB-01` followed by NUL |
+| Schema version | u32 little-endian |
+| Lexical specification length | u32 little-endian |
+| Lexical specification | Exact UTF-8 bytes |
+| Vocabulary capacity | u32 little-endian |
+| PAD and UNK IDs | One u8 each |
+| Assigned entry count | u32 little-endian |
+| Each entry in ID order | u8 ID, u64 LE frequency, u32 LE token byte length, token bytes |
+
+The digest is represented as 64 lowercase hexadecimal characters.
+An external trusted expected digest is required to establish
+artifact identity; a self-contained checksum is not authentication.
+The implemented loader supports verified loading. The artifact
+input limit is 32 MiB and the individual token limit is 65536 bytes.
+These are input bounds, not guarantees of total memory consumption.
+
+The library also exposes `Vocabulary::from_frequencies` as a
+deterministic construction helper. Corpus selection and frequency
+collection remain the responsibility of the training-only research
+pipeline. Inference must load the frozen vocabulary, not fit one.
+The artifact contract and weighting policy remain subject to joint
+G2/G3 approval and cross-language verification.
 
 Unknown token bytes map to UNK.
 
@@ -416,8 +448,21 @@ Sequence metadata must preserve:
 - Segment boundaries.
 - Unknown-token count.
 
-The scope of the unknown-token count must be explicitly
-defined in the shared representation specification.
+Unknown-token counts include retained tokens only. Discarded
+middle tokens and artificial padding do not contribute to
+coverage. Coverage is undefined for an empty retained sequence.
+
+`EncodedSequence` owns the fixed identifier array, compact
+`SequenceLayout`, retained unknown count and vocabulary digest.
+`EncodedPair` owns two sequences with matching vocabulary
+identities. Masks are derived from layout rather than stored
+permanently. Raw payloads occupy 1024 and 2048 bytes respectively;
+native memory sizes include metadata and alignment.
+
+Imported identifiers are validated against the supplied vocabulary
+and positional metadata. This validates consistency, not source
+provenance. The model must independently verify the expected
+vocabulary digest.
 
 ---
 
@@ -503,7 +548,7 @@ Production inference must not compute unused representations.
 Conditional compilation is used to isolate representation
 pipelines and their corresponding dependencies.
 
-The planned Cargo features are:
+The supported Cargo features are:
 
 | Feature    | Responsibility                  |
 |------------|---------------------------------|
@@ -519,7 +564,7 @@ for convenient development and research integration.
 Model-specific executable builds must disable default
 features and explicitly select the required routes.
 
-Examples of intended build configurations:
+Examples of supported build configurations:
 
 ```bash
 cargo check -p aivora-representation \
@@ -544,6 +589,72 @@ exclude `aivora-ast` and RustPython Parser.
 
 The complete workspace may contain additional dependencies
 that are not included in a selected executable build.
+
+The `hybrid` feature enables both `lexical` and `structural`.
+The default feature set enables `all`. With no default features
+and no explicit route, schema and configuration APIs remain
+available, but `ModelInput` has no constructible variants.
+
+---
+
+## Public API
+
+`ModelInput` is an immutable, feature-gated enum containing
+`LexicalInput`, `StructuralInput`, `HybridInput`, or `EncodedPair`.
+It exposes representation identity, feature access, model-family
+compatibility, typed conversions and raw/native size metadata.
+The inline enum avoids mandatory heap allocation; its native size
+is determined by its largest enabled variant and alignment.
+
+`RepresentationContext` optionally borrows a validated vocabulary.
+Handcrafted routes do not require it. Disabled routes and missing
+vocabularies are rejected before source processing.
+
+```rust
+# #[cfg(feature = "lexical")]
+# {
+use aivora_representation::{
+    ExperimentId, RepresentationContext, represent_experiment,
+};
+
+let input = represent_experiment(
+    ExperimentId::E01,
+    "x = 1",
+    "y = 2",
+    &RepresentationContext::new(),
+).unwrap();
+
+assert_eq!(input.feature_count(), Some(11));
+assert_eq!(input.payload_bytes(), 88);
+# }
+```
+
+```rust
+# #[cfg(feature = "sequence")]
+# {
+use aivora_representation::{
+    ExperimentId, RepresentationContext, Vocabulary,
+    represent_experiment,
+};
+
+// Synthetic fixture only. Load a verified training vocabulary
+// for real experiments or deployed inference.
+let vocabulary = Vocabulary::empty();
+let context = RepresentationContext::with_vocabulary(&vocabulary);
+let input = represent_experiment(
+    ExperimentId::E10, "x = 1", "y = 2", &context,
+).unwrap();
+let pair = input.into_sequence_pair().unwrap();
+assert_eq!(pair.payload_bytes(), 2048);
+assert_eq!(pair.first().valid_window_count(), 1);
+# }
+```
+
+The dispatcher also exposes `represent_pair`, byte-slice variants,
+string experiment-ID variants and `represent_features` for validated
+precomputed numerical vectors. E10 requires a typed encoded pair,
+not a floating-point feature vector. Equal dimensions do not make
+lexical and structural inputs interchangeable.
 
 ---
 
@@ -595,8 +706,17 @@ representation features.
 Any additional external dependency must be documented,
 versioned, and included in the reproducibility evidence.
 
-Vocabulary serialization and integrity dependencies will be
-selected after agreement on the artifact contract.
+The `sequence` feature additionally enables:
+
+| Dependency | Responsibility |
+|------------|----------------|
+| `serde` | Typed serialization and deserialization |
+| `serde_json` | JSON vocabulary interchange |
+| `sha2` (0.10.9) | SHA-256 vocabulary identity |
+
+Resolved dependency versions are recorded in the workspace
+`Cargo.lock`. The representation crate forbids unsafe code in
+its own source; this is not a claim about every dependency.
 
 The native inference boundary does not require:
 
@@ -611,7 +731,10 @@ The native inference boundary does not require:
 
 ## Error Handling
 
-Operational errors must use explicit typed results.
+Operational errors use `RepresentationResult<T>` and
+`RepresentationError`. Vocabulary construction and loading expose
+`VocabularyResult<T>` and `VocabularyError`. The latter remains a
+separate error boundary for artifact loading.
 
 The representation layer must distinguish:
 
@@ -730,27 +853,86 @@ RUSTDOCFLAGS="-D warnings" \
 Model-specific feature configurations must additionally be
 checked independently.
 
-No verification results are claimed until the corresponding
-commands and independent fixtures have been executed.
+### Recorded verification evidence
+
+The development terminal logs record these successful runs:
+
+| Configuration | Unit tests | Doctests |
+|---------------|-----------:|---------:|
+| Full representation before unified dispatch (debug) | 1083 | 34 |
+| Full representation before unified dispatch (release) | 1083 | 34 |
+| Full representation before unified dispatch (locked offline) | 1083 | 34 |
+| Sequence-only before unified dispatch | 772 | 23 |
+| Unified dispatch, targeted default-feature tests | 119 | Not run |
+| Latest schema-only run | 259 | 18 |
+
+All listed runs reported zero failures. The default-feature
+unit-test inventory before the final conditional-compilation
+correction was 1202 (1083 existing plus 119 dispatch tests).
+This is not a fresh post-correction full-suite result.
+
+The sequence-only dependency tree excluded the AST parser and
+handcrafted feature extractors. The latest schema-only check and
+strict Clippy completed successfully. The reduction from 327 to
+259 schema-only tests indicates that the logged build did not
+exercise all earlier schema-only dispatch tests. Recheck with the
+corrected per-test feature gates before final release qualification.
+
+### Final regression matrix
+
+```bash
+cargo fmt --all -- --check
+cargo check -p aivora-representation --all-targets
+cargo clippy -p aivora-representation --all-targets -- -D warnings
+cargo test -p aivora-representation
+cargo test --release -p aivora-representation
+cargo test --locked --offline -p aivora-representation
+
+cargo test -p aivora-representation --no-default-features
+cargo clippy -p aivora-representation --no-default-features \
+    --all-targets -- -D warnings
+
+for route in lexical structural hybrid sequence; do
+    cargo test -p aivora-representation --no-default-features \
+        --features "$route" || exit 1
+    cargo clippy -p aivora-representation --no-default-features \
+        --features "$route" --all-targets -- -D warnings || exit 1
+done
+
+RUSTDOCFLAGS="-D warnings" cargo doc -p aivora-representation \
+    --no-deps --document-private-items
+```
+
+Independent Rust/Python artifact parity, the final regression on
+the exact committed revision, and the research cohort freeze are
+not established by these historical test results.
 
 ---
 
 ## Implementation Status
 
-| Component       | Status  |
-|-----------------|---------|
-| Crate manifest  | Planned |
-| Public API      | Planned |
-| Schema          | Pending |
-| Error contract  | Pending |
-| Lexical adapter | Pending |
-| AST adapter     | Pending |
-| Hybrid vector   | Pending |
-| Vocabulary      | Pending |
-| Window mask     | Pending |
-| Sequence encoder| Pending |
-| Route dispatch  | Pending |
-| Integration     | Pending |
+| Component | Status |
+|-----------|--------|
+| Crate manifest | Implemented |
+| Public API | Implemented |
+| Schema | Implemented |
+| Error contract | Implemented |
+| Lexical adapter | Implemented |
+| AST adapter | Implemented |
+| Hybrid vector | Implemented |
+| Vocabulary | Implemented |
+| Window mask | Implemented |
+| Sequence encoder | Implemented |
+| Route dispatch | Implemented |
+| Final regression on corrected revision | Pending evidence |
+| G3 artifact integration and cross-language parity | Pending |
+
+Representation schema: `aivora-representation-2026-11-29`,
+version 1. Implementation completion does not imply that the
+scientific artifact contract or trained models have been frozen.
+The dataset's usage permission, common eligible cohort, training-only
+vocabulary and artifact manifests require independent approval
+before research training proceeds.
 
 ---
 
