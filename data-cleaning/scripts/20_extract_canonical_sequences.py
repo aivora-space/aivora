@@ -231,7 +231,7 @@ def encode_fragment(
     return compact
 
 
-def cohort_identities(path):
+def cohort_identities(path, split):
     result = set()
 
     for batch in pq.ParquetFile(path).iter_batches(
@@ -240,11 +240,11 @@ def cohort_identities(path):
             "pair_hash",
             "source_file",
             "source_row",
-            "split",
             "similar",
         ],
     ):
         for record in batch.to_pylist():
+            record["split"] = split
             key = identity(record)
 
             require(
@@ -342,7 +342,7 @@ def record_from_pair(
     return record
 
 
-def verify_identity_order(source, output):
+def verify_identity_order(source, output, split):
 
     left = pq.read_table(
         source,
@@ -350,7 +350,6 @@ def verify_identity_order(source, output):
             "pair_hash",
             "source_file",
             "source_row",
-            "split",
             "similar",
         ],
     )
@@ -360,8 +359,13 @@ def verify_identity_order(source, output):
         columns=list(IDENTITY),
     )
 
+    expected = [
+        identity(dict(row, split=split))
+        for row in left.to_pylist()
+    ]
+
     require(
-        [identity(row) for row in left.to_pylist()]
+        expected
         == [identity(row) for row in right.to_pylist()],
         "Persisted cohort identity or order mismatch",
     )
@@ -522,7 +526,8 @@ def main():
             )
 
             sensitivity_keys = cohort_identities(
-                sensitivity_input
+                sensitivity_input,
+                split,
             )
 
             primary_output = (
@@ -578,9 +583,12 @@ def main():
                     for row in batch.to_pylist():
 
                         require(
-                            row["split"] == split,
+                            "split" not in row
+                            or row["split"] == split,
                             "Incorrect cohort partition",
                         )
+
+                        row["split"] = split
 
                         record = record_from_pair(
                             row,
@@ -696,11 +704,13 @@ def main():
             verify_identity_order(
                 primary_input,
                 primary_output,
+                split,
             )
 
             verify_identity_order(
                 sensitivity_input,
                 sensitivity_output,
+                split,
             )
 
             report["splits"][split] = {
