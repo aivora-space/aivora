@@ -1,6 +1,7 @@
 [workspace]
 resolver = "3"
 members = [
+    "creates/aivora-representation",
     "creates/aivora-math",
     "creates/aivora-lexer",
     "creates/aivora-lexical",
@@ -13,6 +14,7 @@ version = "0.1.0"
 edition = "2024"
 
 [workspace.dependencies]
+aivora-representation = { path = "creates/aivora-representation", default-features = false }
 aivora-math = { path = "creates/aivora-math" }
 aivora-lexer = { path = "creates/aivora-lexer" }
 aivora-lexical = { path = "creates/aivora-lexical" }

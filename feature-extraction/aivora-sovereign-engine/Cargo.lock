@@ -57,6 +57,18 @@ name = "aivora-math"
 version = "0.1.0"
 
 [[package]]
+name = "aivora-representation"
+version = "0.1.0"
+dependencies = [
+ "aivora-ast",
+ "aivora-lexer",
+ "aivora-lexical",
+ "serde",
+ "serde_json",
+ "sha2",
+]
+
+[[package]]
 name = "anyhow"
 version = "1.0.105"
 source = "registry+https://github.com/rust-lang/crates.io-index"
