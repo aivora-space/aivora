@@ -4,7 +4,7 @@ members = [
     "creates/aivora-math",
     "creates/aivora-lexer",
     "creates/aivora-lexical",
-    "creates/aivora-ast",
+    "creates/aivora-ast", "creates/aivora-representation",
 ]
 
 [workspace.package]
@@ -19,6 +19,7 @@ unicode-ident = "=1.0.27"
 aivora-ast = { path = "creates/aivora-ast" }
 rustpython-parser = "=0.4.0"
 sha2 = "=0.10.9"
+aivora-representation = { path = "creates/aivora-representation", default-features = false }
 
 [profile.release]
 opt-level = 3

@@ -1,0 +1,54 @@
+[package]
+name = "aivora-representation"
+version.workspace = true
+edition.workspace = true
+description = "Canonical typed model representations for Aivora Sovereign Engine"
+readme = "README.md"
+publish = false
+
+[lib]
+name = "aivora_representation"
+path = "src/lib.rs"
+
+# ================================================================
+# Representation-specific compilation
+# ================================================================
+
+[features]
+default = ["all"]
+
+all = [
+    "lexical",
+    "structural",
+    "hybrid",
+    "sequence",
+]
+
+lexical = [
+    "dep:aivora-lexical",
+]
+
+structural = [
+    "dep:aivora-ast",
+]
+
+hybrid = [
+    "lexical",
+    "structural",
+]
+
+sequence = [
+    "dep:aivora-lexer",
+]
+
+# ================================================================
+# Optional canonical extraction dependencies
+# ================================================================
+
+[dependencies]
+aivora-lexer = { workspace = true, optional = true }
+aivora-lexical = { workspace = true, optional = true }
+aivora-ast = { workspace = true, optional = true }
+serde = { version = "1.0.229", features = ["derive"] }
+sha2 = "0.10.9"
+serde_json = "1.0.154"
