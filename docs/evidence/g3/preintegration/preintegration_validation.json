@@ -1,0 +1,20 @@
+{
+    "status": "preintegration_validated",
+    "primary_pairs": 111329,
+    "sensitivity_pairs": 111230,
+    "numerical_features": 22,
+    "numerical_artifacts_verified": 6,
+    "vocabulary_capacity": 128,
+    "learned_token_types": 81,
+    "vocabulary_coverage": 1.0,
+    "g2_encoder_validated": false,
+    "sequence_artifacts_verified": 0,
+    "dataset_frozen": false,
+    "training_started": false,
+    "manifest_sha256": {
+        "cohorts": "260cd8e20575c82a7745a0a4fca06280ccc82b06b19533cf4d16f01380ae7512",
+        "features": "0c67e24b8882cd5d5c97d3952592d4236283b6e82226cb30b3f24c71644c6e20",
+        "vocabulary": "cec13f8c59798d9b17848cbae6413d99e274c5d1f1f101c16713664c60a4f4ad",
+        "vocabulary_coverage": "56103e2497f0c45af2b9c940ec93227f829b092c18303b9105275a0115978c4e"
+    }
+}
