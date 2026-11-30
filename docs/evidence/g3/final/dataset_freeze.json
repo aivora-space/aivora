@@ -1,0 +1,140 @@
+{
+    "schema_version": 1,
+    "dataset": "Aivora Canonical Dataset V2",
+    "status": "frozen",
+    "frozen_at_utc": "2026-11-30T05:06:32.586299+00:00",
+    "base_git_revision": "c910c59bd2e24a3e55cef4c0a164f3a530991388",
+    "dataset_frozen": true,
+    "training_started": false,
+    "project_owner_confirmation": {
+        "dataset_use_authorized": true,
+        "human_label_review_completed": true,
+        "confirmation_source": "project owner declaration",
+        "independent_license_verification": false,
+        "reviewer_agreement_metrics_verified": false
+    },
+    "primary_pairs": 111329,
+    "sensitivity_pairs": 111230,
+    "numerical_features": 22,
+    "numerical_values_verified": 2449238,
+    "maximum_numerical_error": 0.0,
+    "sequence_length": 1024,
+    "window_mask_length": 1022,
+    "vocabulary_capacity": 128,
+    "learned_token_types": 81,
+    "vocabulary_digest": "60d68c2a01c2f1f57ba5ca937af0d13a1ff445d19732688de964798d4e3852cc",
+    "vocabulary_fitted_on": "primary_train",
+    "model_selection_partition": "validation",
+    "test_partition_reserved_for_final_evaluation": true,
+    "operational_failures": 0,
+    "artifacts": {
+        "cohorts/primary_train.parquet": {
+            "sha256": "932ead83fb8a454557b1ab8862bfdb1219130876a2b7e95ab4a2f37f8780cb79",
+            "bytes": 40504136
+        },
+        "features/features_primary_train.parquet": {
+            "sha256": "dc49d35e78b2c18e9fa65cce809eae7ade2dd5cefff7fb6188b8dc103dc04019",
+            "bytes": 15995191
+        },
+        "sequences/sequences_primary_train.parquet": {
+            "sha256": "529cda781edd647649e6b4a856c13e70a21914044ffd7fe2109d4a117ae52cdd",
+            "bytes": 18392543
+        },
+        "cohorts/sensitivity_train.parquet": {
+            "sha256": "932ead83fb8a454557b1ab8862bfdb1219130876a2b7e95ab4a2f37f8780cb79",
+            "bytes": 40504136
+        },
+        "features/features_sensitivity_train.parquet": {
+            "sha256": "8cfc894e342ec71e7543cd679a2a584de37afeeb81206fde5dc1dbdacbcc19c5",
+            "bytes": 13266261
+        },
+        "sequences/sequences_sensitivity_train.parquet": {
+            "sha256": "529cda781edd647649e6b4a856c13e70a21914044ffd7fe2109d4a117ae52cdd",
+            "bytes": 18392543
+        },
+        "cohorts/primary_validation.parquet": {
+            "sha256": "38594b6758c3db79a0d1d0dbdc23794714dde4037fa74e28bb9b73b57899c388",
+            "bytes": 2903717
+        },
+        "features/features_primary_validation.parquet": {
+            "sha256": "a7325d2f8b34fb775bb8423064865ad13296a1c070cf791f50b769e9b8f39e09",
+            "bytes": 1668950
+        },
+        "sequences/sequences_primary_validation.parquet": {
+            "sha256": "bbadca952afbaa9275a83cf7ece9e1b790c63c2fd30e0af30254b422c3bc2f73",
+            "bytes": 1800880
+        },
+        "cohorts/sensitivity_validation.parquet": {
+            "sha256": "715028150ae290a9b6415aeaa92f182af732b3a99febaf7f9140ff149326e494",
+            "bytes": 2870728
+        },
+        "features/features_sensitivity_validation.parquet": {
+            "sha256": "1f2e81e75770f9a858d7de9ddd97af5a82edffc7ab07eeed5a23befc675a959a",
+            "bytes": 1496498
+        },
+        "sequences/sequences_sensitivity_validation.parquet": {
+            "sha256": "c50873deb97780f911d2c36cd9107e3702f33183da0e0eefa4966b35d0d329d4",
+            "bytes": 1792527
+        },
+        "cohorts/primary_test.parquet": {
+            "sha256": "1112553d4554e9154f9b1929f6ccc7d997f5cbf09d91991dceb77b05f5116246",
+            "bytes": 2900052
+        },
+        "features/features_primary_test.parquet": {
+            "sha256": "75e926aca474eee53c5710287b15a78606cd10eb3dd1253f73e5e1fe3a69de80",
+            "bytes": 1654923
+        },
+        "sequences/sequences_primary_test.parquet": {
+            "sha256": "4d0110482467b7886c239dc6bdb4ba384bf1db6f82728e10a40e0bf8a05c0761",
+            "bytes": 1801601
+        },
+        "cohorts/sensitivity_test.parquet": {
+            "sha256": "91d1a8a434e6f5f9bb27070efbc9f08747fa444e864a045d91d8489531a62fdb",
+            "bytes": 2869083
+        },
+        "features/features_sensitivity_test.parquet": {
+            "sha256": "84d0ac87615dc7080a0b4dd24687173687d7535ae1abbf51b7a7854370cb0ce8",
+            "bytes": 1502995
+        },
+        "sequences/sequences_sensitivity_test.parquet": {
+            "sha256": "e7b8379f29a0d18f1d4010ee92cfaaf7775fd3b9f019099d5c6286118495353d",
+            "bytes": 1797832
+        },
+        "native_vocabulary/vocabulary.json": {
+            "sha256": "0aa71aa95d3ddeae44ad5ea83f36c2a52aab93b25f0acb7d01a70bf9a2b021f1",
+            "bytes": 4107
+        },
+        "cohorts/cohort_manifest.json": {
+            "sha256": "260cd8e20575c82a7745a0a4fca06280ccc82b06b19533cf4d16f01380ae7512",
+            "bytes": 14023
+        },
+        "features/feature_manifest.json": {
+            "sha256": "0c67e24b8882cd5d5c97d3952592d4236283b6e82226cb30b3f24c71644c6e20",
+            "bytes": 42737
+        },
+        "vocabulary/vocabulary_manifest.json": {
+            "sha256": "cec13f8c59798d9b17848cbae6413d99e274c5d1f1f101c16713664c60a4f4ad",
+            "bytes": 2397
+        },
+        "vocabulary_coverage/vocabulary_coverage_report.json": {
+            "sha256": "56103e2497f0c45af2b9c940ec93227f829b092c18303b9105275a0115978c4e",
+            "bytes": 8310
+        },
+        "native_vocabulary/native_vocabulary_manifest.json": {
+            "sha256": "4f92845f0f1972ef305006c5e29adc534aff5e7e6297e6e2a18000e277f1905c",
+            "bytes": 1199
+        },
+        "sequences/sequence_manifest.json": {
+            "sha256": "c9b83deea41b63b75f1e41123c5a1b5acb3ed1013489bf3c99b75ec2adc81833",
+            "bytes": 4866
+        },
+        "final_sequence_validation.json": {
+            "sha256": "dacbb8b56582101949cfa662866787528e8bbfe775077158a372e6f8e29ae8b5",
+            "bytes": 6149
+        },
+        "numerical_parity_report.json": {
+            "sha256": "688bae1116e47652ba305934abffc73844777c1f5fb752447fb586aaf0ca4bb8",
+            "bytes": 4283
+        }
+    }
+}

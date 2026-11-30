@@ -1,0 +1,415 @@
+{
+    "status": "completed",
+    "scope": "original_sampled_candidates",
+    "protocol": "EXTRACTOR-01",
+    "protocol_version": 1,
+    "isolation_policy": "ISOLATION-01",
+    "coverage_type": "canonical_lexical_and_structural",
+    "base_git_revision": "db4314ae544004c12d3c0b6f201b36608b9eff40",
+    "rust_binary_sha256": "36f1561aab56d1f10b9e21e1f5f2313fba8861e481ed10afc11bc8e1444a713f",
+    "historical_report_sha256": "13dfa1d8d3ade46ebf1c8d5f1bfc7c30e042e080a3e52320621cc80bf4e09ecf",
+    "implementation_sha256": {
+        "13_canonical_operational_coverage.py": "8f17e153cb80cc7a8302a7cb892d38ed11fea44fca020b01fba56b3d9c59cbf8",
+        "canonical_audit_client.py": "53c92f5d0ae10b360b90a9deb9476438283a045d72efd7590fa37538665b3cf4",
+        "supervised_audit_client.py": "6865028fdcaee1cf575f90dddf791b7bae095c63333367870374812c8f0bde3b"
+    },
+    "python_version": "3.12.3",
+    "pyarrow_version": "26.0.1",
+    "resource_policy": {
+        "memory_bytes": 536870912,
+        "stack_bytes": 8388608,
+        "timeout": 2.0,
+        "cache_size": 4096
+    },
+    "parallel_workers": 3,
+    "batch_size": 2000,
+    "max_consecutive_failures": 10,
+    "pair_operational_failure_precedence": true,
+    "historical_exclusions_applied": false,
+    "deduplication_applied": false,
+    "cohorts_modified": false,
+    "row_identity_fields": [
+        "source_file",
+        "source_row"
+    ],
+    "original_pair_id_nullable": true,
+    "dataset_frozen": false,
+    "training_started": false,
+    "overall_pairs": {
+        "total": 130000,
+        "supported": 118856,
+        "incompatible": 11144,
+        "operational_failures": 0,
+        "unsupported": 11144,
+        "coverage": 0.9142769230769231
+    },
+    "overall_fragment_occurrences": {
+        "total": 260000,
+        "supported": 248108,
+        "incompatible": 11892,
+        "operational_failures": 0,
+        "unsupported": 11892,
+        "coverage": 0.9542615384615385
+    },
+    "overall_fragment_errors": {
+        "invalid_syntax": 11883,
+        "source_too_large": 9
+    },
+    "overall_operational_failure_codes": {},
+    "overall_worker_signals": {},
+    "historical_comparison": {
+        "historical_supported_pairs": 118856,
+        "canonical_supported_pairs": 118856,
+        "pair_coverage_change_percentage_points": 0.0
+    },
+    "splits": {
+        "train": {
+            "input_sha256": "d5e18ada518a5ea52a0d5fe29f9bfa3fd9d91c293c358a0e0adfcf966ee4f422",
+            "output_file": "coverage_train.parquet",
+            "output_sha256": "2d0bf3540a6ead7b1d597ff225fa0e1b736149ccd7fa1e882ec28b8da014b8a1",
+            "pairs": {
+                "total": 100000,
+                "supported": 92253,
+                "incompatible": 7747,
+                "operational_failures": 0,
+                "unsupported": 7747,
+                "coverage": 0.92253
+            },
+            "fragment_occurrences": {
+                "total": 200000,
+                "supported": 191746,
+                "incompatible": 8254,
+                "operational_failures": 0,
+                "unsupported": 8254,
+                "coverage": 0.95873
+            },
+            "coverage_by_class": {
+                "0": {
+                    "total": 50000,
+                    "supported": 45970,
+                    "incompatible": 4030,
+                    "operational_failures": 0,
+                    "unsupported": 4030,
+                    "coverage": 0.9194
+                },
+                "1": {
+                    "total": 50000,
+                    "supported": 46283,
+                    "incompatible": 3717,
+                    "operational_failures": 0,
+                    "unsupported": 3717,
+                    "coverage": 0.92566
+                }
+            },
+            "coverage_by_max_fragment_bytes": {
+                "le_1024": {
+                    "total": 23299,
+                    "supported": 21865,
+                    "incompatible": 1434,
+                    "operational_failures": 0,
+                    "unsupported": 1434,
+                    "coverage": 0.9384522940898751
+                },
+                "le_16384": {
+                    "total": 14,
+                    "supported": 14,
+                    "incompatible": 0,
+                    "operational_failures": 0,
+                    "unsupported": 0,
+                    "coverage": 1.0
+                },
+                "le_2048": {
+                    "total": 9516,
+                    "supported": 9082,
+                    "incompatible": 434,
+                    "operational_failures": 0,
+                    "unsupported": 434,
+                    "coverage": 0.9543926019335855
+                },
+                "le_256": {
+                    "total": 34942,
+                    "supported": 31936,
+                    "incompatible": 3006,
+                    "operational_failures": 0,
+                    "unsupported": 3006,
+                    "coverage": 0.9139717245721481
+                },
+                "le_4096": {
+                    "total": 2014,
+                    "supported": 1939,
+                    "incompatible": 75,
+                    "operational_failures": 0,
+                    "unsupported": 75,
+                    "coverage": 0.9627606752730884
+                },
+                "le_512": {
+                    "total": 29957,
+                    "supported": 27173,
+                    "incompatible": 2784,
+                    "operational_failures": 0,
+                    "unsupported": 2784,
+                    "coverage": 0.9070667957405615
+                },
+                "le_65536": {
+                    "total": 9,
+                    "supported": 8,
+                    "incompatible": 1,
+                    "operational_failures": 0,
+                    "unsupported": 1,
+                    "coverage": 0.8888888888888888
+                },
+                "le_8192": {
+                    "total": 240,
+                    "supported": 236,
+                    "incompatible": 4,
+                    "operational_failures": 0,
+                    "unsupported": 4,
+                    "coverage": 0.9833333333333333
+                },
+                "over_65536": {
+                    "total": 9,
+                    "supported": 0,
+                    "incompatible": 9,
+                    "operational_failures": 0,
+                    "unsupported": 9,
+                    "coverage": 0.0
+                }
+            },
+            "fragment_errors": {
+                "invalid_syntax": 8245,
+                "source_too_large": 9
+            },
+            "operational_failure_codes": {},
+            "worker_signals": {},
+            "supervisor_statistics": {
+                "audit_calls": 200000,
+                "cache_hits": 31902,
+                "compatibility_rejections": 8254,
+                "compatible": 191746,
+                "local_size_rejections": 9,
+                "rejection:invalid_syntax": 8245,
+                "rejection:source_too_large": 9,
+                "rust_requests": 168089,
+                "workers_started": 1
+            },
+            "elapsed_seconds": 22.531623
+        },
+        "validation": {
+            "input_sha256": "00c9547d66a4bc0c6e92c73343da003098e9de6c123d4fec4e49aa883a5fcf55",
+            "output_file": "coverage_validation.parquet",
+            "output_sha256": "caf3e02ebeae836359e66f9e6355a179ba990ab9a1fe60904cb81a613c0e3468",
+            "pairs": {
+                "total": 15000,
+                "supported": 13474,
+                "incompatible": 1526,
+                "operational_failures": 0,
+                "unsupported": 1526,
+                "coverage": 0.8982666666666667
+            },
+            "fragment_occurrences": {
+                "total": 30000,
+                "supported": 28375,
+                "incompatible": 1625,
+                "operational_failures": 0,
+                "unsupported": 1625,
+                "coverage": 0.9458333333333333
+            },
+            "coverage_by_class": {
+                "0": {
+                    "total": 7500,
+                    "supported": 6730,
+                    "incompatible": 770,
+                    "operational_failures": 0,
+                    "unsupported": 770,
+                    "coverage": 0.8973333333333333
+                },
+                "1": {
+                    "total": 7500,
+                    "supported": 6744,
+                    "incompatible": 756,
+                    "operational_failures": 0,
+                    "unsupported": 756,
+                    "coverage": 0.8992
+                }
+            },
+            "coverage_by_max_fragment_bytes": {
+                "le_1024": {
+                    "total": 3751,
+                    "supported": 3423,
+                    "incompatible": 328,
+                    "operational_failures": 0,
+                    "unsupported": 328,
+                    "coverage": 0.9125566515595841
+                },
+                "le_16384": {
+                    "total": 11,
+                    "supported": 11,
+                    "incompatible": 0,
+                    "operational_failures": 0,
+                    "unsupported": 0,
+                    "coverage": 1.0
+                },
+                "le_2048": {
+                    "total": 1616,
+                    "supported": 1444,
+                    "incompatible": 172,
+                    "operational_failures": 0,
+                    "unsupported": 172,
+                    "coverage": 0.8935643564356436
+                },
+                "le_256": {
+                    "total": 4588,
+                    "supported": 4092,
+                    "incompatible": 496,
+                    "operational_failures": 0,
+                    "unsupported": 496,
+                    "coverage": 0.8918918918918919
+                },
+                "le_4096": {
+                    "total": 240,
+                    "supported": 227,
+                    "incompatible": 13,
+                    "operational_failures": 0,
+                    "unsupported": 13,
+                    "coverage": 0.9458333333333333
+                },
+                "le_512": {
+                    "total": 4782,
+                    "supported": 4265,
+                    "incompatible": 517,
+                    "operational_failures": 0,
+                    "unsupported": 517,
+                    "coverage": 0.8918862400669176
+                },
+                "le_8192": {
+                    "total": 12,
+                    "supported": 12,
+                    "incompatible": 0,
+                    "operational_failures": 0,
+                    "unsupported": 0,
+                    "coverage": 1.0
+                }
+            },
+            "fragment_errors": {
+                "invalid_syntax": 1625
+            },
+            "operational_failure_codes": {},
+            "worker_signals": {},
+            "supervisor_statistics": {
+                "audit_calls": 30000,
+                "cache_hits": 20437,
+                "compatibility_rejections": 1625,
+                "compatible": 28375,
+                "rejection:invalid_syntax": 1625,
+                "rust_requests": 9563,
+                "workers_started": 1
+            },
+            "elapsed_seconds": 1.883317
+        },
+        "test": {
+            "input_sha256": "76da5a14ca2467c3253fe0c7ce87b23cf2d6fa7a825f9f60a580628a305fd999",
+            "output_file": "coverage_test.parquet",
+            "output_sha256": "745e0f9a003d733826741b7c1958f2e35e3f47f32f644a41e30a2abc18b1bf31",
+            "pairs": {
+                "total": 15000,
+                "supported": 13129,
+                "incompatible": 1871,
+                "operational_failures": 0,
+                "unsupported": 1871,
+                "coverage": 0.8752666666666666
+            },
+            "fragment_occurrences": {
+                "total": 30000,
+                "supported": 27987,
+                "incompatible": 2013,
+                "operational_failures": 0,
+                "unsupported": 2013,
+                "coverage": 0.9329
+            },
+            "coverage_by_class": {
+                "0": {
+                    "total": 7500,
+                    "supported": 6471,
+                    "incompatible": 1029,
+                    "operational_failures": 0,
+                    "unsupported": 1029,
+                    "coverage": 0.8628
+                },
+                "1": {
+                    "total": 7500,
+                    "supported": 6658,
+                    "incompatible": 842,
+                    "operational_failures": 0,
+                    "unsupported": 842,
+                    "coverage": 0.8877333333333334
+                }
+            },
+            "coverage_by_max_fragment_bytes": {
+                "le_1024": {
+                    "total": 4151,
+                    "supported": 3792,
+                    "incompatible": 359,
+                    "operational_failures": 0,
+                    "unsupported": 359,
+                    "coverage": 0.9135148157070585
+                },
+                "le_2048": {
+                    "total": 1457,
+                    "supported": 1299,
+                    "incompatible": 158,
+                    "operational_failures": 0,
+                    "unsupported": 158,
+                    "coverage": 0.8915579958819492
+                },
+                "le_256": {
+                    "total": 4693,
+                    "supported": 3886,
+                    "incompatible": 807,
+                    "operational_failures": 0,
+                    "unsupported": 807,
+                    "coverage": 0.828041764329853
+                },
+                "le_4096": {
+                    "total": 145,
+                    "supported": 140,
+                    "incompatible": 5,
+                    "operational_failures": 0,
+                    "unsupported": 5,
+                    "coverage": 0.9655172413793104
+                },
+                "le_512": {
+                    "total": 4518,
+                    "supported": 3978,
+                    "incompatible": 540,
+                    "operational_failures": 0,
+                    "unsupported": 540,
+                    "coverage": 0.8804780876494024
+                },
+                "le_8192": {
+                    "total": 36,
+                    "supported": 34,
+                    "incompatible": 2,
+                    "operational_failures": 0,
+                    "unsupported": 2,
+                    "coverage": 0.9444444444444444
+                }
+            },
+            "fragment_errors": {
+                "invalid_syntax": 2013
+            },
+            "operational_failure_codes": {},
+            "worker_signals": {},
+            "supervisor_statistics": {
+                "audit_calls": 30000,
+                "cache_hits": 20393,
+                "compatibility_rejections": 2013,
+                "compatible": 27987,
+                "rejection:invalid_syntax": 2013,
+                "rust_requests": 9607,
+                "workers_started": 1
+            },
+            "elapsed_seconds": 1.880281
+        }
+    },
+    "elapsed_seconds": 22.68087
+}

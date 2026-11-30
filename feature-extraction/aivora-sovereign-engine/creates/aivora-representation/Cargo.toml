@@ -49,6 +49,6 @@ sequence = [
 aivora-lexer = { workspace = true, optional = true }
 aivora-lexical = { workspace = true, optional = true }
 aivora-ast = { workspace = true, optional = true }
-serde = { version = "1.0.229", features = ["derive"] }
-sha2 = "0.10.9"
-serde_json = "1.0.154"
+serde.workspace = true
+sha2.workspace = true
+serde_json.workspace = true

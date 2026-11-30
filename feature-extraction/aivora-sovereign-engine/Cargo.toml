@@ -1,10 +1,12 @@
 [workspace]
 resolver = "3"
 members = [
+    "creates/aivora-representation",
     "creates/aivora-math",
     "creates/aivora-lexer",
     "creates/aivora-lexical",
-    "creates/aivora-ast", "creates/aivora-representation",
+    "creates/aivora-ast",
+    "apps/aivora-extractor",
 ]
 
 [workspace.package]
@@ -12,6 +14,7 @@ version = "0.1.0"
 edition = "2024"
 
 [workspace.dependencies]
+aivora-representation = { path = "creates/aivora-representation", default-features = false }
 aivora-math = { path = "creates/aivora-math" }
 aivora-lexer = { path = "creates/aivora-lexer" }
 aivora-lexical = { path = "creates/aivora-lexical" }
@@ -19,7 +22,8 @@ unicode-ident = "=1.0.27"
 aivora-ast = { path = "creates/aivora-ast" }
 rustpython-parser = "=0.4.0"
 sha2 = "=0.10.9"
-aivora-representation = { path = "creates/aivora-representation", default-features = false }
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = "=1.0.145"
 
 [profile.release]
 opt-level = 3

@@ -1,0 +1,5 @@
+Linux x86_64
+Python 3.12.3
+prlimit from util-linux 2.39.3
+rustc 1.100.1 (20ddd0171 2026-11-25)
+cargo 1.100.1 (3acc79c0c 2026-11-05)

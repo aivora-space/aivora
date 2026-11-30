@@ -1,0 +1,19 @@
+use aivora_ast::{MAX_CANONICAL_DEPTH, MAX_CANONICAL_NODES};
+
+use aivora_extractor::{
+    MAX_ERROR_DETAIL_BYTES, MAX_REQUEST_BYTES, MAX_RESPONSE_BYTES,
+    PROTOCOL_VERSION,
+};
+
+use aivora_lexer::MAX_SOURCE_BYTES;
+
+#[test]
+fn export_contract_constants() {
+    println!("PROTOCOL_VERSION={PROTOCOL_VERSION}");
+    println!("MAX_REQUEST_BYTES={MAX_REQUEST_BYTES}");
+    println!("MAX_RESPONSE_BYTES={MAX_RESPONSE_BYTES}");
+    println!("MAX_ERROR_DETAIL_BYTES={MAX_ERROR_DETAIL_BYTES}");
+    println!("MAX_SOURCE_BYTES={MAX_SOURCE_BYTES}");
+    println!("MAX_CANONICAL_NODES={MAX_CANONICAL_NODES}");
+    println!("MAX_CANONICAL_DEPTH={MAX_CANONICAL_DEPTH}");
+}

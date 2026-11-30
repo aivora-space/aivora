@@ -1,0 +1,5 @@
+dataset	train	validation	test	total
+candidates	100000	15000	15000	130000
+exact_clean	99991	10686	10870	121547
+syntax_validated_provisional	92253	9579	9497	111329
+sensitivity_provisional	92253	9516	9467	111236

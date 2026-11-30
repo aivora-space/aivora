@@ -1,0 +1,2 @@
+2d5ceb8d0be01e96a984d21571a713ed3e1df06b04de55171ec676fa669cee45  Cargo.lock
+36f1561aab56d1f10b9e21e1f5f2313fba8861e481ed10afc11bc8e1444a713f  target/release/aivora-extractor

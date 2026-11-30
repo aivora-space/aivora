@@ -1,0 +1,21 @@
+{
+    "format": "AIVORA-VOCAB-01",
+    "version": 1,
+    "capacity": 128,
+    "pad_id": 0,
+    "unk_id": 1,
+    "entries": [
+        {
+            "id": 2,
+            "token_hex": "4944454e54"
+        },
+        {
+            "id": 3,
+            "token_hex": "4e554d424552"
+        },
+        {
+            "id": 4,
+            "token_hex": "3d"
+        }
+    ]
+}
