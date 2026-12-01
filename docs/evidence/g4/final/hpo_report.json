@@ -1,0 +1,726 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "grid_sha256": "7ce34997f0ca0c283e7df6728952536e0ec92c2f174a6900f148723781efe1c2",
+  "models": {
+    "E01": {
+      "exploration": [
+        {
+          "configuration_id": "lr04",
+          "average_precision": 0.9270258293405227,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "lr03",
+          "average_precision": 0.9270173420051856,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "baseline",
+          "average_precision": 0.9269242352010515,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "lr02",
+          "average_precision": 0.9259967333553795,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "lr01",
+          "average_precision": 0.9188403374052085,
+          "complexity_proxy": 0
+        }
+      ],
+      "confirmation": [
+        {
+          "configuration_id": "lr04",
+          "configuration": {
+            "C": 100.0
+          },
+          "seeds": [
+            42
+          ],
+          "validation_ap": [
+            0.9270258293405227
+          ],
+          "mean_ap": 0.9270258293405227,
+          "std_ap": 0.0,
+          "complexity_proxy": 0
+        }
+      ]
+    },
+    "E02": {
+      "exploration": [
+        {
+          "configuration_id": "gb06",
+          "average_precision": 0.931440377739761,
+          "complexity_proxy": 3968
+        },
+        {
+          "configuration_id": "gb05",
+          "average_precision": 0.9285967012989014,
+          "complexity_proxy": 1984
+        },
+        {
+          "configuration_id": "baseline",
+          "average_precision": 0.9266799999190062,
+          "complexity_proxy": 960
+        },
+        {
+          "configuration_id": "gb04",
+          "average_precision": 0.9264818850113721,
+          "complexity_proxy": 1920
+        },
+        {
+          "configuration_id": "gb03",
+          "average_precision": 0.9227011018611087,
+          "complexity_proxy": 896
+        },
+        {
+          "configuration_id": "gb02",
+          "average_precision": 0.9225957519063565,
+          "complexity_proxy": 448
+        },
+        {
+          "configuration_id": "gb01",
+          "average_precision": 0.9155363247858961,
+          "complexity_proxy": 224
+        }
+      ],
+      "confirmation": [
+        {
+          "configuration_id": "gb06",
+          "configuration": {
+            "n_estimators": 128,
+            "max_depth": 4,
+            "learning_rate": 0.1,
+            "min_samples_leaf": 20
+          },
+          "seeds": [
+            42,
+            43,
+            44
+          ],
+          "validation_ap": [
+            0.931440377739761,
+            0.931440377739761,
+            0.931440377739761
+          ],
+          "mean_ap": 0.931440377739761,
+          "std_ap": 0.0,
+          "complexity_proxy": 3968
+        },
+        {
+          "configuration_id": "gb05",
+          "configuration": {
+            "n_estimators": 64,
+            "max_depth": 4,
+            "learning_rate": 0.1,
+            "min_samples_leaf": 20
+          },
+          "seeds": [
+            42,
+            43,
+            44
+          ],
+          "validation_ap": [
+            0.9285967012989014,
+            0.9285967012989014,
+            0.9285967012989014
+          ],
+          "mean_ap": 0.9285967012989014,
+          "std_ap": 0.0,
+          "complexity_proxy": 1984
+        }
+      ]
+    },
+    "E03": {
+      "exploration": [
+        {
+          "configuration_id": "baseline",
+          "average_precision": 0.9300834606229392,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp05",
+          "average_precision": 0.9288319030309393,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp04",
+          "average_precision": 0.9285846688201786,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp06",
+          "average_precision": 0.9283795353377621,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp01",
+          "average_precision": 0.9272146622780955,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp03",
+          "average_precision": 0.9271300205921722,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp02",
+          "average_precision": 0.9267391444015917,
+          "complexity_proxy": 0
+        }
+      ],
+      "confirmation": [
+        {
+          "configuration_id": "baseline",
+          "configuration": {
+            "learning_rate": 0.001,
+            "weight_decay": 0.0
+          },
+          "seeds": [
+            42,
+            43,
+            44
+          ],
+          "validation_ap": [
+            0.9300834606229392,
+            0.9291476011264733,
+            0.9299246069212167
+          ],
+          "mean_ap": 0.929718556223543,
+          "std_ap": 0.0005008002763479606,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp05",
+          "configuration": {
+            "learning_rate": 0.003,
+            "weight_decay": 0.001
+          },
+          "seeds": [
+            42,
+            43,
+            44
+          ],
+          "validation_ap": [
+            0.9288319030309393,
+            0.9295104629218712,
+            0.928610843428049
+          ],
+          "mean_ap": 0.9289844031269532,
+          "std_ap": 0.0004687974166731474,
+          "complexity_proxy": 0
+        }
+      ]
+    },
+    "E04": {
+      "exploration": [
+        {
+          "configuration_id": "lr04",
+          "average_precision": 0.9274398450646126,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "lr03",
+          "average_precision": 0.9274383183366643,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "baseline",
+          "average_precision": 0.9273992256674329,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "lr02",
+          "average_precision": 0.9262033059937114,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "lr01",
+          "average_precision": 0.9158318071386862,
+          "complexity_proxy": 0
+        }
+      ],
+      "confirmation": [
+        {
+          "configuration_id": "lr04",
+          "configuration": {
+            "C": 100.0
+          },
+          "seeds": [
+            42
+          ],
+          "validation_ap": [
+            0.9274398450646126
+          ],
+          "mean_ap": 0.9274398450646126,
+          "std_ap": 0.0,
+          "complexity_proxy": 0
+        }
+      ]
+    },
+    "E05": {
+      "exploration": [
+        {
+          "configuration_id": "gb06",
+          "average_precision": 0.9378197541888776,
+          "complexity_proxy": 3968
+        },
+        {
+          "configuration_id": "gb05",
+          "average_precision": 0.9356786947401098,
+          "complexity_proxy": 1984
+        },
+        {
+          "configuration_id": "gb04",
+          "average_precision": 0.9339409033423641,
+          "complexity_proxy": 1920
+        },
+        {
+          "configuration_id": "baseline",
+          "average_precision": 0.9338162057390876,
+          "complexity_proxy": 960
+        },
+        {
+          "configuration_id": "gb03",
+          "average_precision": 0.9313167464750792,
+          "complexity_proxy": 896
+        },
+        {
+          "configuration_id": "gb02",
+          "average_precision": 0.9312822209305804,
+          "complexity_proxy": 448
+        },
+        {
+          "configuration_id": "gb01",
+          "average_precision": 0.9263669027128694,
+          "complexity_proxy": 224
+        }
+      ],
+      "confirmation": [
+        {
+          "configuration_id": "gb06",
+          "configuration": {
+            "n_estimators": 128,
+            "max_depth": 4,
+            "learning_rate": 0.1,
+            "min_samples_leaf": 20
+          },
+          "seeds": [
+            42,
+            43,
+            44
+          ],
+          "validation_ap": [
+            0.9378197541888776,
+            0.9378197541888776,
+            0.9378197541888776
+          ],
+          "mean_ap": 0.9378197541888776,
+          "std_ap": 0.0,
+          "complexity_proxy": 3968
+        },
+        {
+          "configuration_id": "gb05",
+          "configuration": {
+            "n_estimators": 64,
+            "max_depth": 4,
+            "learning_rate": 0.1,
+            "min_samples_leaf": 20
+          },
+          "seeds": [
+            42,
+            43,
+            44
+          ],
+          "validation_ap": [
+            0.9356786947401098,
+            0.9356786947401098,
+            0.9356786947401098
+          ],
+          "mean_ap": 0.9356786947401098,
+          "std_ap": 0.0,
+          "complexity_proxy": 1984
+        }
+      ]
+    },
+    "E06": {
+      "exploration": [
+        {
+          "configuration_id": "baseline",
+          "average_precision": 0.9338535537524426,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp01",
+          "average_precision": 0.9338440566883718,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp04",
+          "average_precision": 0.93376344634813,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp03",
+          "average_precision": 0.93346398798006,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp02",
+          "average_precision": 0.932514191706063,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp06",
+          "average_precision": 0.932429294674884,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp05",
+          "average_precision": 0.9314868371586693,
+          "complexity_proxy": 0
+        }
+      ],
+      "confirmation": [
+        {
+          "configuration_id": "baseline",
+          "configuration": {
+            "learning_rate": 0.001,
+            "weight_decay": 0.0
+          },
+          "seeds": [
+            42,
+            43,
+            44
+          ],
+          "validation_ap": [
+            0.9338535537524426,
+            0.932928711469825,
+            0.9325649903128634
+          ],
+          "mean_ap": 0.9331157518450437,
+          "std_ap": 0.0006643320035392539,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp01",
+          "configuration": {
+            "learning_rate": 0.001,
+            "weight_decay": 0.0001
+          },
+          "seeds": [
+            42,
+            43,
+            44
+          ],
+          "validation_ap": [
+            0.9338440566883718,
+            0.9325806956416951,
+            0.9323933946461632
+          ],
+          "mean_ap": 0.9329393823254101,
+          "std_ap": 0.0007890482830486301,
+          "complexity_proxy": 0
+        }
+      ]
+    },
+    "E07": {
+      "exploration": [
+        {
+          "configuration_id": "baseline",
+          "average_precision": 0.93895272055814,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "lr03",
+          "average_precision": 0.9389289590176525,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "lr04",
+          "average_precision": 0.9389208469766771,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "lr02",
+          "average_precision": 0.9381940338552911,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "lr01",
+          "average_precision": 0.9306430896373457,
+          "complexity_proxy": 0
+        }
+      ],
+      "confirmation": [
+        {
+          "configuration_id": "baseline",
+          "configuration": {
+            "C": 1.0
+          },
+          "seeds": [
+            42
+          ],
+          "validation_ap": [
+            0.93895272055814
+          ],
+          "mean_ap": 0.93895272055814,
+          "std_ap": 0.0,
+          "complexity_proxy": 0
+        }
+      ]
+    },
+    "E08": {
+      "exploration": [
+        {
+          "configuration_id": "gb06",
+          "average_precision": 0.9470959638852663,
+          "complexity_proxy": 3968
+        },
+        {
+          "configuration_id": "gb05",
+          "average_precision": 0.9429954920314514,
+          "complexity_proxy": 1984
+        },
+        {
+          "configuration_id": "baseline",
+          "average_precision": 0.9401729368359611,
+          "complexity_proxy": 960
+        },
+        {
+          "configuration_id": "gb04",
+          "average_precision": 0.9401527916079171,
+          "complexity_proxy": 1920
+        },
+        {
+          "configuration_id": "gb03",
+          "average_precision": 0.9368927227191963,
+          "complexity_proxy": 896
+        },
+        {
+          "configuration_id": "gb02",
+          "average_precision": 0.9368910176770198,
+          "complexity_proxy": 448
+        },
+        {
+          "configuration_id": "gb01",
+          "average_precision": 0.9318924263512597,
+          "complexity_proxy": 224
+        }
+      ],
+      "confirmation": [
+        {
+          "configuration_id": "gb06",
+          "configuration": {
+            "n_estimators": 128,
+            "max_depth": 4,
+            "learning_rate": 0.1,
+            "min_samples_leaf": 20
+          },
+          "seeds": [
+            42,
+            43,
+            44
+          ],
+          "validation_ap": [
+            0.9470959638852663,
+            0.9470959638852663,
+            0.9470959638852663
+          ],
+          "mean_ap": 0.9470959638852663,
+          "std_ap": 0.0,
+          "complexity_proxy": 3968
+        },
+        {
+          "configuration_id": "gb05",
+          "configuration": {
+            "n_estimators": 64,
+            "max_depth": 4,
+            "learning_rate": 0.1,
+            "min_samples_leaf": 20
+          },
+          "seeds": [
+            42,
+            43,
+            44
+          ],
+          "validation_ap": [
+            0.9429954920314514,
+            0.9429954920314514,
+            0.9429954920314514
+          ],
+          "mean_ap": 0.9429954920314514,
+          "std_ap": 0.0,
+          "complexity_proxy": 1984
+        }
+      ]
+    },
+    "E09": {
+      "exploration": [
+        {
+          "configuration_id": "mlp04",
+          "average_precision": 0.9428858389890497,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp03",
+          "average_precision": 0.9423156273352281,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp05",
+          "average_precision": 0.9420024714617963,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp06",
+          "average_precision": 0.9418898144916451,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp01",
+          "average_precision": 0.9417433183376529,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "baseline",
+          "average_precision": 0.941632110304957,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp02",
+          "average_precision": 0.9388655740709636,
+          "complexity_proxy": 0
+        }
+      ],
+      "confirmation": [
+        {
+          "configuration_id": "mlp04",
+          "configuration": {
+            "learning_rate": 0.003,
+            "weight_decay": 0.0001
+          },
+          "seeds": [
+            42,
+            43,
+            44
+          ],
+          "validation_ap": [
+            0.9428858389890497,
+            0.9447993964074979,
+            0.9454138612640307
+          ],
+          "mean_ap": 0.944366365553526,
+          "std_ap": 0.0013184691676595096,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "mlp03",
+          "configuration": {
+            "learning_rate": 0.003,
+            "weight_decay": 0.0
+          },
+          "seeds": [
+            42,
+            43,
+            44
+          ],
+          "validation_ap": [
+            0.9423156273352281,
+            0.9450137135978502,
+            0.9450252439436044
+          ],
+          "mean_ap": 0.9441181949588943,
+          "std_ap": 0.001561079999755099,
+          "complexity_proxy": 0
+        }
+      ]
+    },
+    "E10": {
+      "exploration": [
+        {
+          "configuration_id": "cnn05",
+          "average_precision": 0.9622042087627993,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "cnn02",
+          "average_precision": 0.9514385237474752,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "cnn04",
+          "average_precision": 0.9490264214029128,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "cnn03",
+          "average_precision": 0.9404648205304671,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "cnn06",
+          "average_precision": 0.9390084314863143,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "baseline",
+          "average_precision": 0.9381785730752685,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "cnn01",
+          "average_precision": 0.9370760479498259,
+          "complexity_proxy": 0
+        }
+      ],
+      "confirmation": [
+        {
+          "configuration_id": "cnn05",
+          "configuration": {
+            "learning_rate": 0.003,
+            "weight_decay": 0.001
+          },
+          "seeds": [
+            42,
+            43,
+            44
+          ],
+          "validation_ap": [
+            0.9622042087627993,
+            0.9573434438451459,
+            0.9595268188478185
+          ],
+          "mean_ap": 0.9596914904852546,
+          "std_ap": 0.002434562888344529,
+          "complexity_proxy": 0
+        },
+        {
+          "configuration_id": "cnn02",
+          "configuration": {
+            "learning_rate": 0.001,
+            "weight_decay": 0.001
+          },
+          "seeds": [
+            42,
+            43,
+            44
+          ],
+          "validation_ap": [
+            0.9514385237474752,
+            0.9453578357975597,
+            0.9474891558037934
+          ],
+          "mean_ap": 0.9480951717829428,
+          "std_ap": 0.0030853092245834925,
+          "complexity_proxy": 0
+        }
+      ]
+    }
+  },
+  "completed_fits": 92,
+  "charged_compute_seconds": 2723.279735991
+}

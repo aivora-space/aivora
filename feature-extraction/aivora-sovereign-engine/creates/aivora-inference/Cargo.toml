@@ -1,0 +1,20 @@
+[package]
+name = "aivora-inference"
+version.workspace = true
+edition.workspace = true
+
+[features]
+default = ["all"]
+all = ["lexical", "structural", "hybrid", "sequence"]
+lexical = ["dep:aivora-representation", "aivora-representation/lexical"]
+structural = ["dep:aivora-representation", "aivora-representation/structural"]
+hybrid = ["lexical", "structural", "aivora-representation/hybrid"]
+sequence = ["dep:aivora-representation", "aivora-representation/sequence"]
+
+[dependencies]
+aivora-representation = { workspace = true, optional = true }
+sha2.workspace = true
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "deny"

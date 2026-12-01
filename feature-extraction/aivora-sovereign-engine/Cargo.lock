@@ -39,6 +39,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "aivora-inference"
+version = "0.1.0"
+dependencies = [
+ "aivora-representation",
+ "sha2",
+]
+
+[[package]]
 name = "aivora-lexer"
 version = "0.1.0"
 dependencies = [

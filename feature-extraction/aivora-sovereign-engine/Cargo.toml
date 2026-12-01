@@ -2,6 +2,7 @@
 resolver = "3"
 members = [
     "creates/aivora-representation",
+    "creates/aivora-inference",
     "creates/aivora-math",
     "creates/aivora-lexer",
     "creates/aivora-lexical",

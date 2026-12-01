@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "model": "E10",
+  "reason": "Cross-runtime decision boundary stabilization",
+  "partition": "primary_validation",
+  "test_used": false,
+  "original_threshold": 0.4819321930408478,
+  "stabilized_threshold": 0.48151377759127,
+  "lower_bound_exclusive": 0.4810953893451605,
+  "upper_bound_inclusive": 0.4819321658373796,
+  "original_artifact_sha256": "a290fc05b339a7263ddbe5038c1b00a291077c34cd1fb6a853ff4f0d9ac89dc4",
+  "stabilized_artifact_sha256": "e5bab2e0513adaed051ded51e7722faf4283082dfd0d17dbedbf2d0b32a9a238",
+  "original_parity_report_sha256": "d9709dd34c546f5fe4b981a30bac6cc17fd37497020ff4875ae973a125ebc592",
+  "weights_modified": false,
+  "python_classification_changes": 0,
+  "expected_native_classification_mismatches": 0,
+  "validation_rows": 9579,
+  "metrics_before": {
+    "threshold": 0.4819321930408478,
+    "precision": 0.8777620109466856,
+    "recall": 0.9011446409989594,
+    "f1": 0.8892996508523311,
+    "accuracy": 0.8874621568013362,
+    "tp": 4330,
+    "fp": 603,
+    "tn": 4171,
+    "fn": 475
+  },
+  "metrics_after": {
+    "threshold": 0.48151377759127,
+    "precision": 0.8777620109466856,
+    "recall": 0.9011446409989594,
+    "f1": 0.8892996508523311,
+    "accuracy": 0.8874621568013362,
+    "tp": 4330,
+    "fp": 603,
+    "tn": 4171,
+    "fn": 475
+  }
+}

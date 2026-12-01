@@ -1,0 +1,22 @@
+[
+  {
+    "stage": "selection",
+    "status": "completed",
+    "charged_seconds": 2.2696830810000392
+  },
+  {
+    "stage": "parity",
+    "status": "failed",
+    "charged_seconds": 3.772734658000445
+  },
+  {
+    "stage": "threshold_stabilization",
+    "status": "completed",
+    "charged_seconds": 3.925381238999762
+  },
+  {
+    "stage": "parity_revalidation",
+    "status": "completed",
+    "charged_seconds": 4.074478571999862
+  }
+]

@@ -1,0 +1,76 @@
+{
+    "schema_version": 1,
+    "exploration_seed": 42,
+    "confirmation_seeds": [42, 43, 44],
+    "maximum_finalists": 2,
+    "ranking_metric": "average_precision",
+    "lr": {
+        "baseline": {"C": 1.0},
+        "lr01": {"C": 0.01},
+        "lr02": {"C": 0.1},
+        "lr03": {"C": 10.0},
+        "lr04": {"C": 100.0}
+    },
+    "gb": {
+        "baseline": {
+            "n_estimators": 64,
+            "max_depth": 3,
+            "learning_rate": 0.1,
+            "min_samples_leaf": 20
+        },
+        "gb01": {
+            "n_estimators": 32,
+            "max_depth": 2,
+            "learning_rate": 0.1,
+            "min_samples_leaf": 20
+        },
+        "gb02": {
+            "n_estimators": 64,
+            "max_depth": 2,
+            "learning_rate": 0.1,
+            "min_samples_leaf": 20
+        },
+        "gb03": {
+            "n_estimators": 128,
+            "max_depth": 2,
+            "learning_rate": 0.05,
+            "min_samples_leaf": 20
+        },
+        "gb04": {
+            "n_estimators": 128,
+            "max_depth": 3,
+            "learning_rate": 0.05,
+            "min_samples_leaf": 20
+        },
+        "gb05": {
+            "n_estimators": 64,
+            "max_depth": 4,
+            "learning_rate": 0.1,
+            "min_samples_leaf": 20
+        },
+        "gb06": {
+            "n_estimators": 128,
+            "max_depth": 4,
+            "learning_rate": 0.1,
+            "min_samples_leaf": 20
+        }
+    },
+    "mlp": {
+        "baseline": {"learning_rate": 0.001, "weight_decay": 0.0},
+        "mlp01": {"learning_rate": 0.001, "weight_decay": 0.0001},
+        "mlp02": {"learning_rate": 0.001, "weight_decay": 0.001},
+        "mlp03": {"learning_rate": 0.003, "weight_decay": 0.0},
+        "mlp04": {"learning_rate": 0.003, "weight_decay": 0.0001},
+        "mlp05": {"learning_rate": 0.003, "weight_decay": 0.001},
+        "mlp06": {"learning_rate": 0.0003, "weight_decay": 0.0001}
+    },
+    "cnn": {
+        "baseline": {"learning_rate": 0.001, "weight_decay": 0.0},
+        "cnn01": {"learning_rate": 0.001, "weight_decay": 0.0001},
+        "cnn02": {"learning_rate": 0.001, "weight_decay": 0.001},
+        "cnn03": {"learning_rate": 0.003, "weight_decay": 0.0},
+        "cnn04": {"learning_rate": 0.003, "weight_decay": 0.0001},
+        "cnn05": {"learning_rate": 0.003, "weight_decay": 0.001},
+        "cnn06": {"learning_rate": 0.0003, "weight_decay": 0.0001}
+    }
+}

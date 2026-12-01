@@ -1,0 +1,497 @@
+{
+  "schema_version": 1,
+  "format": "AIVORA-MODEL-01",
+  "selection_partition": "primary_validation",
+  "validation_rows": 9579,
+  "test_used": false,
+  "hpo_report_sha256": "dc9dc8680aefab6986bc678a3420e35d3d4b2c2b9c5fc69798948b88876a9b29",
+  "models": {
+    "E01": {
+      "model": "E01",
+      "filename": "E01.bin",
+      "bytes": 152,
+      "sha256": "a2671f9942493991cccddbc68c5b8523f3d6b6d826079507fb3b6d8de7ddd183",
+      "threshold": 0.5125852218844525,
+      "format": "AIVORA-MODEL-01",
+      "family": "lr",
+      "run_id": "E01-lr04-seed42",
+      "configuration_id": "lr04",
+      "configuration": {
+        "C": 100.0
+      },
+      "seed": 42,
+      "confirmation_seeds": [
+        42
+      ],
+      "confirmation_mean_ap": 0.9270258293405227,
+      "confirmation_std_ap": 0.0,
+      "validation_metrics": {
+        "average_precision": 0.9270258293405227,
+        "roc_auc": 0.9181511281843597,
+        "accuracy": 0.8368305668650172,
+        "precision": 0.8257636655948553,
+        "recall": 0.8551508844953174,
+        "f1": 0.8402003885083325,
+        "log_loss": 0.3640489068972374,
+        "evaluation_threshold": 0.5
+      },
+      "optimized_metrics": {
+        "threshold": 0.5125852218844525,
+        "precision": 0.8330615572768039,
+        "recall": 0.8505723204994797,
+        "f1": 0.8417258778704562,
+        "accuracy": 0.8395448376657271,
+        "tp": 4087,
+        "fp": 819,
+        "tn": 3955,
+        "fn": 718
+      },
+      "training_artifact_sha256": "bd2548a6f1ec2f9a0518c8df4cf57a34fb25aa69cbcb3cf0285d7dd06a3b258f"
+    },
+    "E02": {
+      "model": "E02",
+      "filename": "E02.bin",
+      "bytes": 91098,
+      "sha256": "7853a425d0c1892e06b76430e70cb21b7716b486284d230fb6705b5007216ba8",
+      "threshold": 0.44874695434646633,
+      "format": "AIVORA-MODEL-01",
+      "family": "gb",
+      "run_id": "E02-gb06-seed42",
+      "configuration_id": "gb06",
+      "configuration": {
+        "n_estimators": 128,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "confirmation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "confirmation_mean_ap": 0.931440377739761,
+      "confirmation_std_ap": 0.0,
+      "validation_metrics": {
+        "average_precision": 0.931440377739761,
+        "roc_auc": 0.9242214265879131,
+        "accuracy": 0.8446601941747572,
+        "precision": 0.841044622660909,
+        "recall": 0.8511966701352758,
+        "f1": 0.8460901944559371,
+        "log_loss": 0.35115703857836167,
+        "evaluation_threshold": 0.5
+      },
+      "optimized_metrics": {
+        "threshold": 0.44874695434646633,
+        "precision": 0.8248275862068966,
+        "recall": 0.8711758584807492,
+        "f1": 0.8473684210526315,
+        "accuracy": 0.8425722935588266,
+        "tp": 4186,
+        "fp": 889,
+        "tn": 3885,
+        "fn": 619
+      },
+      "training_artifact_sha256": "f1d8d686d762431c51b275cd3de8fc1260cd23d8b3a30df4f49281ad4063ef4e"
+    },
+    "E03": {
+      "model": "E03",
+      "filename": "E03.bin",
+      "bytes": 1404,
+      "sha256": "246a60135290f23919c7277f233e49939097b49e4d5ec4d423280579191ec49b",
+      "threshold": 0.419029176235199,
+      "format": "AIVORA-MODEL-01",
+      "family": "mlp",
+      "run_id": "E03-baseline-seed44",
+      "configuration_id": "baseline",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.0
+      },
+      "seed": 44,
+      "confirmation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "confirmation_mean_ap": 0.929718556223543,
+      "confirmation_std_ap": 0.0005008002763479606,
+      "validation_metrics": {
+        "average_precision": 0.9299246069212167,
+        "roc_auc": 0.9215624260268616,
+        "accuracy": 0.842259108466437,
+        "precision": 0.843125,
+        "recall": 0.8422476586888658,
+        "f1": 0.8426861009890682,
+        "log_loss": 0.3541396750939002,
+        "evaluation_threshold": 0.5
+      },
+      "optimized_metrics": {
+        "threshold": 0.419029176235199,
+        "precision": 0.8134645061728395,
+        "recall": 0.877627471383975,
+        "f1": 0.8443287616378016,
+        "accuracy": 0.8376657271113895,
+        "tp": 4217,
+        "fp": 967,
+        "tn": 3807,
+        "fn": 588
+      },
+      "training_artifact_sha256": "8fa2bcf1819f6f77c9bbf45a0ad0232f11ca12df380e2380ce066c36ab60aa84"
+    },
+    "E04": {
+      "model": "E04",
+      "filename": "E04.bin",
+      "bytes": 152,
+      "sha256": "a5022380bcf6ffb680792e42200bd47d6a8a5589e621aa595cb9b2eb6bdd8f4b",
+      "threshold": 0.504782728248901,
+      "format": "AIVORA-MODEL-01",
+      "family": "lr",
+      "run_id": "E04-lr04-seed42",
+      "configuration_id": "lr04",
+      "configuration": {
+        "C": 100.0
+      },
+      "seed": 42,
+      "confirmation_seeds": [
+        42
+      ],
+      "confirmation_mean_ap": 0.9274398450646126,
+      "confirmation_std_ap": 0.0,
+      "validation_metrics": {
+        "average_precision": 0.9274398450646126,
+        "roc_auc": 0.9160311207036729,
+        "accuracy": 0.840901973066082,
+        "precision": 0.8485234756745273,
+        "recall": 0.8312174817898023,
+        "f1": 0.8397813288477712,
+        "log_loss": 0.3633824277542807,
+        "evaluation_threshold": 0.5
+      },
+      "optimized_metrics": {
+        "threshold": 0.504782728248901,
+        "precision": 0.8512273212379936,
+        "recall": 0.8299687825182102,
+        "f1": 0.840463645943098,
+        "accuracy": 0.8419459233740474,
+        "tp": 3988,
+        "fp": 697,
+        "tn": 4077,
+        "fn": 817
+      },
+      "training_artifact_sha256": "e74be185b0bb71912a0886cd41dde159dd457fff4527ab022a6a2b1b201902d2"
+    },
+    "E05": {
+      "model": "E05",
+      "filename": "E05.bin",
+      "bytes": 89418,
+      "sha256": "a57f7981fd80e97bc06305612351f5544cc9f811245d09e82ad6eaa173ba8b1d",
+      "threshold": 0.40556916628933143,
+      "format": "AIVORA-MODEL-01",
+      "family": "gb",
+      "run_id": "E05-gb06-seed42",
+      "configuration_id": "gb06",
+      "configuration": {
+        "n_estimators": 128,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "confirmation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "confirmation_mean_ap": 0.9378197541888776,
+      "confirmation_std_ap": 0.0,
+      "validation_metrics": {
+        "average_precision": 0.9378197541888776,
+        "roc_auc": 0.9309342532195071,
+        "accuracy": 0.8533249817308696,
+        "precision": 0.8612409689757756,
+        "recall": 0.8434963579604579,
+        "f1": 0.8522763116391546,
+        "log_loss": 0.3346877880975772,
+        "evaluation_threshold": 0.5
+      },
+      "optimized_metrics": {
+        "threshold": 0.40556916628933143,
+        "precision": 0.8305517376791675,
+        "recall": 0.8803329864724245,
+        "f1": 0.8547181248737119,
+        "accuracy": 0.849879945714584,
+        "tp": 4230,
+        "fp": 863,
+        "tn": 3911,
+        "fn": 575
+      },
+      "training_artifact_sha256": "8727e54a0b230c9161819ddc951c70a7e71c12d8eddba47154444df5bd1d030c"
+    },
+    "E06": {
+      "model": "E06",
+      "filename": "E06.bin",
+      "bytes": 1404,
+      "sha256": "e79f0e0a814b3971ee2d9613436bb7724e362585ab0b7ce534374198880c16e0",
+      "threshold": 0.4065881073474884,
+      "format": "AIVORA-MODEL-01",
+      "family": "mlp",
+      "run_id": "E06-baseline-seed43",
+      "configuration_id": "baseline",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.0
+      },
+      "seed": 43,
+      "confirmation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "confirmation_mean_ap": 0.9331157518450437,
+      "confirmation_std_ap": 0.0006643320035392539,
+      "validation_metrics": {
+        "average_precision": 0.932928711469825,
+        "roc_auc": 0.9245620245284574,
+        "accuracy": 0.8446601941747572,
+        "precision": 0.8665193370165746,
+        "recall": 0.8160249739854318,
+        "f1": 0.8405144694533762,
+        "log_loss": 0.3475349426245434,
+        "evaluation_threshold": 0.5
+      },
+      "optimized_metrics": {
+        "threshold": 0.4065881073474884,
+        "precision": 0.8340399757722592,
+        "recall": 0.8597294484911551,
+        "f1": 0.8466898954703833,
+        "accuracy": 0.843825033928385,
+        "tp": 4131,
+        "fp": 822,
+        "tn": 3952,
+        "fn": 674
+      },
+      "training_artifact_sha256": "a7bee9f53be4e0ae3fb3d39fa09ef8294e29f3c22f1b97a27dd4254a7be11363"
+    },
+    "E07": {
+      "model": "E07",
+      "filename": "E07.bin",
+      "bytes": 240,
+      "sha256": "407f2c5d8abc2421e2bfe0f216d82c8c9df116f9bdc6be5116c83513a73c1a10",
+      "threshold": 0.478221832352516,
+      "format": "AIVORA-MODEL-01",
+      "family": "lr",
+      "run_id": "E07-baseline-seed42",
+      "configuration_id": "baseline",
+      "configuration": {
+        "C": 1.0
+      },
+      "seed": 42,
+      "confirmation_seeds": [
+        42
+      ],
+      "confirmation_mean_ap": 0.93895272055814,
+      "confirmation_std_ap": 0.0,
+      "validation_metrics": {
+        "average_precision": 0.93895272055814,
+        "roc_auc": 0.929825751436305,
+        "accuracy": 0.8554128823468002,
+        "precision": 0.8534518396031417,
+        "recall": 0.8593132154006243,
+        "f1": 0.8563724981852121,
+        "log_loss": 0.3355391803166749,
+        "evaluation_threshold": 0.5
+      },
+      "optimized_metrics": {
+        "threshold": 0.478221832352516,
+        "precision": 0.8486387647297846,
+        "recall": 0.869302809573361,
+        "f1": 0.8588465097152257,
+        "accuracy": 0.8566656227163587,
+        "tp": 4177,
+        "fp": 745,
+        "tn": 4029,
+        "fn": 628
+      },
+      "training_artifact_sha256": "150a17e893063f072c6bc1e3675b9abb9820b4e2a3f51679b3c4557e39c9d83c"
+    },
+    "E08": {
+      "model": "E08",
+      "filename": "E08.bin",
+      "bytes": 92250,
+      "sha256": "d8ac2e28329bcdfe58f4b687c418240ac88601bf4a41483f970ff97282a07b4a",
+      "threshold": 0.4725056800692824,
+      "format": "AIVORA-MODEL-01",
+      "family": "gb",
+      "run_id": "E08-gb06-seed42",
+      "configuration_id": "gb06",
+      "configuration": {
+        "n_estimators": 128,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "confirmation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "confirmation_mean_ap": 0.9470959638852663,
+      "confirmation_std_ap": 0.0,
+      "validation_metrics": {
+        "average_precision": 0.9470959638852663,
+        "roc_auc": 0.94147417484667,
+        "accuracy": 0.8676271009499947,
+        "precision": 0.8672897196261682,
+        "recall": 0.8690946930280957,
+        "f1": 0.8681912681912682,
+        "log_loss": 0.3100049038205854,
+        "evaluation_threshold": 0.5
+      },
+      "optimized_metrics": {
+        "threshold": 0.4725056800692824,
+        "precision": 0.8605407603171377,
+        "recall": 0.8809573361082206,
+        "f1": 0.8706293706293706,
+        "accuracy": 0.8686710512579601,
+        "tp": 4233,
+        "fp": 686,
+        "tn": 4088,
+        "fn": 572
+      },
+      "training_artifact_sha256": "9d4494ee0bd6c6a3b7c717ba0f04ae25f1c9a9d338bc2f39a7f4dbc51a31fba8"
+    },
+    "E09": {
+      "model": "E09",
+      "filename": "E09.bin",
+      "bytes": 2108,
+      "sha256": "8bcfa6fbd79d329c4e0e3973b4f30351d4785cbe129ba9f4d8609feab88b76c8",
+      "threshold": 0.458985298871994,
+      "format": "AIVORA-MODEL-01",
+      "family": "mlp",
+      "run_id": "E09-mlp04-seed43",
+      "configuration_id": "mlp04",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001
+      },
+      "seed": 43,
+      "confirmation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "confirmation_mean_ap": 0.944366365553526,
+      "confirmation_std_ap": 0.0013184691676595096,
+      "validation_metrics": {
+        "average_precision": 0.9447993964074979,
+        "roc_auc": 0.9374500361174187,
+        "accuracy": 0.865121620210878,
+        "precision": 0.876043673731535,
+        "recall": 0.8516129032258064,
+        "f1": 0.8636555508653441,
+        "log_loss": 0.3163310954996093,
+        "evaluation_threshold": 0.5
+      },
+      "optimized_metrics": {
+        "threshold": 0.458985298871994,
+        "precision": 0.862453531598513,
+        "recall": 0.8690946930280957,
+        "f1": 0.8657613765937597,
+        "accuracy": 0.8648084351184884,
+        "tp": 4176,
+        "fp": 666,
+        "tn": 4108,
+        "fn": 629
+      },
+      "training_artifact_sha256": "57791a9335d67e9cf1647371c88de2f01aaf03b5f2b16f1549d7958fb3ac492e"
+    },
+    "E10": {
+      "model": "E10",
+      "filename": "E10.bin",
+      "bytes": 14652,
+      "sha256": "e5bab2e0513adaed051ded51e7722faf4283082dfd0d17dbedbf2d0b32a9a238",
+      "threshold": 0.48151377759127,
+      "format": "AIVORA-MODEL-01",
+      "family": "cnn",
+      "run_id": "E10-cnn05-seed44",
+      "configuration_id": "cnn05",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.001
+      },
+      "seed": 44,
+      "confirmation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "confirmation_mean_ap": 0.9596914904852546,
+      "confirmation_std_ap": 0.002434562888344529,
+      "validation_metrics": {
+        "average_precision": 0.9595268188478185,
+        "roc_auc": 0.9574073404022045,
+        "accuracy": 0.8863138114625744,
+        "precision": 0.8829348722176422,
+        "recall": 0.8915712799167533,
+        "f1": 0.8872320596458527,
+        "log_loss": 0.2701300879084812,
+        "evaluation_threshold": 0.5
+      },
+      "optimized_metrics": {
+        "threshold": 0.48151377759127,
+        "precision": 0.8777620109466856,
+        "recall": 0.9011446409989594,
+        "f1": 0.8892996508523311,
+        "accuracy": 0.8874621568013362,
+        "tp": 4330,
+        "fp": 603,
+        "tn": 4171,
+        "fn": 475
+      },
+      "training_artifact_sha256": "89eeb7d133cfd90b40895cfe96dc0baa569428faafb0e4999d9d0b6351562bf5",
+      "threshold_stabilization": {
+        "schema_version": 1,
+        "model": "E10",
+        "reason": "Cross-runtime decision boundary stabilization",
+        "partition": "primary_validation",
+        "test_used": false,
+        "original_threshold": 0.4819321930408478,
+        "stabilized_threshold": 0.48151377759127,
+        "lower_bound_exclusive": 0.4810953893451605,
+        "upper_bound_inclusive": 0.4819321658373796,
+        "original_artifact_sha256": "a290fc05b339a7263ddbe5038c1b00a291077c34cd1fb6a853ff4f0d9ac89dc4",
+        "stabilized_artifact_sha256": "e5bab2e0513adaed051ded51e7722faf4283082dfd0d17dbedbf2d0b32a9a238",
+        "original_parity_report_sha256": "d9709dd34c546f5fe4b981a30bac6cc17fd37497020ff4875ae973a125ebc592",
+        "weights_modified": false,
+        "python_classification_changes": 0,
+        "expected_native_classification_mismatches": 0,
+        "validation_rows": 9579,
+        "metrics_before": {
+          "threshold": 0.4819321930408478,
+          "precision": 0.8777620109466856,
+          "recall": 0.9011446409989594,
+          "f1": 0.8892996508523311,
+          "accuracy": 0.8874621568013362,
+          "tp": 4330,
+          "fp": 603,
+          "tn": 4171,
+          "fn": 475
+        },
+        "metrics_after": {
+          "threshold": 0.48151377759127,
+          "precision": 0.8777620109466856,
+          "recall": 0.9011446409989594,
+          "f1": 0.8892996508523311,
+          "accuracy": 0.8874621568013362,
+          "tp": 4330,
+          "fp": 603,
+          "tn": 4171,
+          "fn": 475
+        }
+      }
+    }
+  }
+}
