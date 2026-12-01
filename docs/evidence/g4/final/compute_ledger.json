@@ -1,0 +1,1529 @@
+{
+  "schema_version": 1,
+  "initial_setup_compute_seconds": 60.0,
+  "runs": [
+    {
+      "run_id": "E01-baseline-seed42",
+      "model": "E01",
+      "family": "lr",
+      "configuration": {
+        "C": 1.0
+      },
+      "seed": 42,
+      "timeout_seconds": 60,
+      "status": "completed",
+      "charged_seconds": 2.611459531000037,
+      "pid": 1604,
+      "peak_sampled_rss_bytes": 831549440,
+      "returncode": 0
+    },
+    {
+      "run_id": "E02-baseline-seed42",
+      "model": "E02",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 64,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 13.042296851000174,
+      "pid": 1626,
+      "peak_sampled_rss_bytes": 838717440,
+      "returncode": 0
+    },
+    {
+      "run_id": "E03-baseline-seed42",
+      "model": "E03",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.0
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 10.434706788000085,
+      "pid": 1648,
+      "peak_sampled_rss_bytes": 954548224,
+      "returncode": 0
+    },
+    {
+      "run_id": "E10-baseline-seed42",
+      "model": "E10",
+      "family": "cnn",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.0
+      },
+      "seed": 42,
+      "timeout_seconds": 1800,
+      "status": "completed",
+      "charged_seconds": 127.05647988099986,
+      "pid": 1677,
+      "peak_sampled_rss_bytes": 2700201984,
+      "returncode": 0
+    },
+    {
+      "run_id": "E04-baseline-seed42",
+      "model": "E04",
+      "family": "lr",
+      "configuration": {
+        "C": 1.0
+      },
+      "seed": 42,
+      "timeout_seconds": 60,
+      "status": "completed",
+      "charged_seconds": 2.41077679,
+      "pid": 2471,
+      "peak_sampled_rss_bytes": 839766016,
+      "returncode": 0
+    },
+    {
+      "run_id": "E05-baseline-seed42",
+      "model": "E05",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 64,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 10.83663310199995,
+      "pid": 2501,
+      "peak_sampled_rss_bytes": 851275776,
+      "returncode": 0
+    },
+    {
+      "run_id": "E06-baseline-seed42",
+      "model": "E06",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.0
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 11.036294052999892,
+      "pid": 2567,
+      "peak_sampled_rss_bytes": 971800576,
+      "returncode": 0
+    },
+    {
+      "run_id": "E07-baseline-seed42",
+      "model": "E07",
+      "family": "lr",
+      "configuration": {
+        "C": 1.0
+      },
+      "seed": 42,
+      "timeout_seconds": 60,
+      "status": "completed",
+      "charged_seconds": 3.0119218930001352,
+      "pid": 2636,
+      "peak_sampled_rss_bytes": 858300416,
+      "returncode": 0
+    },
+    {
+      "run_id": "E08-baseline-seed42",
+      "model": "E08",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 64,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 23.88495454300005,
+      "pid": 2663,
+      "peak_sampled_rss_bytes": 849305600,
+      "returncode": 0
+    },
+    {
+      "run_id": "E09-baseline-seed42",
+      "model": "E09",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.0
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 11.858670870999958,
+      "pid": 2770,
+      "peak_sampled_rss_bytes": 974950400,
+      "returncode": 0
+    },
+    {
+      "run_id": "E01-lr01-seed42",
+      "model": "E01",
+      "family": "lr",
+      "configuration": {
+        "C": 0.01
+      },
+      "seed": 42,
+      "timeout_seconds": 60,
+      "status": "completed",
+      "charged_seconds": 2.408589505000009,
+      "pid": 2836,
+      "peak_sampled_rss_bytes": 831569920,
+      "returncode": 0
+    },
+    {
+      "run_id": "E01-lr02-seed42",
+      "model": "E01",
+      "family": "lr",
+      "configuration": {
+        "C": 0.1
+      },
+      "seed": 42,
+      "timeout_seconds": 60,
+      "status": "completed",
+      "charged_seconds": 2.4089476699998613,
+      "pid": 2866,
+      "peak_sampled_rss_bytes": 827383808,
+      "returncode": 0
+    },
+    {
+      "run_id": "E01-lr03-seed42",
+      "model": "E01",
+      "family": "lr",
+      "configuration": {
+        "C": 10.0
+      },
+      "seed": 42,
+      "timeout_seconds": 60,
+      "status": "completed",
+      "charged_seconds": 2.408285585000158,
+      "pid": 2896,
+      "peak_sampled_rss_bytes": 827219968,
+      "returncode": 0
+    },
+    {
+      "run_id": "E01-lr04-seed42",
+      "model": "E01",
+      "family": "lr",
+      "configuration": {
+        "C": 100.0
+      },
+      "seed": 42,
+      "timeout_seconds": 60,
+      "status": "completed",
+      "charged_seconds": 2.4085218019999957,
+      "pid": 2931,
+      "peak_sampled_rss_bytes": 823410688,
+      "returncode": 0
+    },
+    {
+      "run_id": "E02-gb01-seed42",
+      "model": "E02",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 32,
+        "max_depth": 2,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 6.0206017420000535,
+      "pid": 2961,
+      "peak_sampled_rss_bytes": 831213568,
+      "returncode": 0
+    },
+    {
+      "run_id": "E02-gb02-seed42",
+      "model": "E02",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 64,
+        "max_depth": 2,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 9.833942332999868,
+      "pid": 3003,
+      "peak_sampled_rss_bytes": 834465792,
+      "returncode": 0
+    },
+    {
+      "run_id": "E02-gb03-seed42",
+      "model": "E02",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 128,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 17.05612773100006,
+      "pid": 3065,
+      "peak_sampled_rss_bytes": 838524928,
+      "returncode": 0
+    },
+    {
+      "run_id": "E02-gb04-seed42",
+      "model": "E02",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 128,
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 24.483573763000095,
+      "pid": 3151,
+      "peak_sampled_rss_bytes": 839069696,
+      "returncode": 0
+    },
+    {
+      "run_id": "E02-gb05-seed42",
+      "model": "E02",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 64,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 16.856674023999858,
+      "pid": 3271,
+      "peak_sampled_rss_bytes": 837607424,
+      "returncode": 0
+    },
+    {
+      "run_id": "E02-gb06-seed42",
+      "model": "E02",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 128,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 31.912682067000105,
+      "pid": 3356,
+      "peak_sampled_rss_bytes": 836689920,
+      "returncode": 0
+    },
+    {
+      "run_id": "E03-mlp01-seed42",
+      "model": "E03",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 10.434437046000085,
+      "pid": 3498,
+      "peak_sampled_rss_bytes": 957157376,
+      "returncode": 0
+    },
+    {
+      "run_id": "E03-mlp02-seed42",
+      "model": "E03",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.001
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 9.030421358000012,
+      "pid": 3567,
+      "peak_sampled_rss_bytes": 959143936,
+      "returncode": 0
+    },
+    {
+      "run_id": "E03-mlp03-seed42",
+      "model": "E03",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.0
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 5.820303545000115,
+      "pid": 3630,
+      "peak_sampled_rss_bytes": 960118784,
+      "returncode": 0
+    },
+    {
+      "run_id": "E03-mlp04-seed42",
+      "model": "E03",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 10.233587833000001,
+      "pid": 3679,
+      "peak_sampled_rss_bytes": 954757120,
+      "returncode": 0
+    },
+    {
+      "run_id": "E03-mlp05-seed42",
+      "model": "E03",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.001
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 7.0242915880000965,
+      "pid": 3748,
+      "peak_sampled_rss_bytes": 953688064,
+      "returncode": 0
+    },
+    {
+      "run_id": "E03-mlp06-seed42",
+      "model": "E03",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 13.446513892999974,
+      "pid": 3805,
+      "peak_sampled_rss_bytes": 954843136,
+      "returncode": 0
+    },
+    {
+      "run_id": "E04-lr01-seed42",
+      "model": "E04",
+      "family": "lr",
+      "configuration": {
+        "C": 0.01
+      },
+      "seed": 42,
+      "timeout_seconds": 60,
+      "status": "completed",
+      "charged_seconds": 2.20798202900005,
+      "pid": 3882,
+      "peak_sampled_rss_bytes": 838942720,
+      "returncode": 0
+    },
+    {
+      "run_id": "E04-lr02-seed42",
+      "model": "E04",
+      "family": "lr",
+      "configuration": {
+        "C": 0.1
+      },
+      "seed": 42,
+      "timeout_seconds": 60,
+      "status": "completed",
+      "charged_seconds": 2.2075155360000736,
+      "pid": 3912,
+      "peak_sampled_rss_bytes": 845938688,
+      "returncode": 0
+    },
+    {
+      "run_id": "E04-lr03-seed42",
+      "model": "E04",
+      "family": "lr",
+      "configuration": {
+        "C": 10.0
+      },
+      "seed": 42,
+      "timeout_seconds": 60,
+      "status": "completed",
+      "charged_seconds": 2.2091758579999805,
+      "pid": 3942,
+      "peak_sampled_rss_bytes": 831279104,
+      "returncode": 0
+    },
+    {
+      "run_id": "E04-lr04-seed42",
+      "model": "E04",
+      "family": "lr",
+      "configuration": {
+        "C": 100.0
+      },
+      "seed": 42,
+      "timeout_seconds": 60,
+      "status": "completed",
+      "charged_seconds": 2.409952059000034,
+      "pid": 3972,
+      "peak_sampled_rss_bytes": 833437696,
+      "returncode": 0
+    },
+    {
+      "run_id": "E05-gb01-seed42",
+      "model": "E05",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 32,
+        "max_depth": 2,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 5.016791087999991,
+      "pid": 4006,
+      "peak_sampled_rss_bytes": 841773056,
+      "returncode": 0
+    },
+    {
+      "run_id": "E05-gb02-seed42",
+      "model": "E05",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 64,
+        "max_depth": 2,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 8.429977096999892,
+      "pid": 4044,
+      "peak_sampled_rss_bytes": 843284480,
+      "returncode": 0
+    },
+    {
+      "run_id": "E05-gb03-seed42",
+      "model": "E05",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 128,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 14.247265905999939,
+      "pid": 4098,
+      "peak_sampled_rss_bytes": 847437824,
+      "returncode": 0
+    },
+    {
+      "run_id": "E05-gb04-seed42",
+      "model": "E05",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 128,
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 20.872422756999867,
+      "pid": 4176,
+      "peak_sampled_rss_bytes": 843083776,
+      "returncode": 0
+    },
+    {
+      "run_id": "E05-gb05-seed42",
+      "model": "E05",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 64,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 14.85269180499995,
+      "pid": 4278,
+      "peak_sampled_rss_bytes": 849248256,
+      "returncode": 0
+    },
+    {
+      "run_id": "E05-gb06-seed42",
+      "model": "E05",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 128,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 26.289574227999992,
+      "pid": 4356,
+      "peak_sampled_rss_bytes": 854810624,
+      "returncode": 0
+    },
+    {
+      "run_id": "E06-mlp01-seed42",
+      "model": "E06",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 13.64569811399997,
+      "pid": 4474,
+      "peak_sampled_rss_bytes": 975593472,
+      "returncode": 0
+    },
+    {
+      "run_id": "E06-mlp02-seed42",
+      "model": "E06",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.001
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 12.449149023000018,
+      "pid": 4555,
+      "peak_sampled_rss_bytes": 972058624,
+      "returncode": 0
+    },
+    {
+      "run_id": "E06-mlp03-seed42",
+      "model": "E06",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.0
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 7.6264417769998545,
+      "pid": 4632,
+      "peak_sampled_rss_bytes": 975380480,
+      "returncode": 0
+    },
+    {
+      "run_id": "E06-mlp04-seed42",
+      "model": "E06",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 9.436440833000006,
+      "pid": 4725,
+      "peak_sampled_rss_bytes": 976478208,
+      "returncode": 0
+    },
+    {
+      "run_id": "E06-mlp05-seed42",
+      "model": "E06",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.001
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 7.225830912999982,
+      "pid": 4817,
+      "peak_sampled_rss_bytes": 997486592,
+      "returncode": 0
+    },
+    {
+      "run_id": "E06-mlp06-seed42",
+      "model": "E06",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 13.65160935599988,
+      "pid": 4874,
+      "peak_sampled_rss_bytes": 968998912,
+      "returncode": 0
+    },
+    {
+      "run_id": "E07-lr01-seed42",
+      "model": "E07",
+      "family": "lr",
+      "configuration": {
+        "C": 0.01
+      },
+      "seed": 42,
+      "timeout_seconds": 60,
+      "status": "completed",
+      "charged_seconds": 2.4099389759999212,
+      "pid": 4955,
+      "peak_sampled_rss_bytes": 836005888,
+      "returncode": 0
+    },
+    {
+      "run_id": "E07-lr02-seed42",
+      "model": "E07",
+      "family": "lr",
+      "configuration": {
+        "C": 0.1
+      },
+      "seed": 42,
+      "timeout_seconds": 60,
+      "status": "completed",
+      "charged_seconds": 2.8114535219999652,
+      "pid": 4978,
+      "peak_sampled_rss_bytes": 834678784,
+      "returncode": 0
+    },
+    {
+      "run_id": "E07-lr03-seed42",
+      "model": "E07",
+      "family": "lr",
+      "configuration": {
+        "C": 10.0
+      },
+      "seed": 42,
+      "timeout_seconds": 60,
+      "status": "completed",
+      "charged_seconds": 3.4165814210000462,
+      "pid": 5005,
+      "peak_sampled_rss_bytes": 833388544,
+      "returncode": 0
+    },
+    {
+      "run_id": "E07-lr04-seed42",
+      "model": "E07",
+      "family": "lr",
+      "configuration": {
+        "C": 100.0
+      },
+      "seed": 42,
+      "timeout_seconds": 60,
+      "status": "completed",
+      "charged_seconds": 3.414728139999852,
+      "pid": 5032,
+      "peak_sampled_rss_bytes": 833716224,
+      "returncode": 0
+    },
+    {
+      "run_id": "E08-gb01-seed42",
+      "model": "E08",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 32,
+        "max_depth": 2,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 9.63973126499991,
+      "pid": 5059,
+      "peak_sampled_rss_bytes": 848633856,
+      "returncode": 0
+    },
+    {
+      "run_id": "E08-gb02-seed42",
+      "model": "E08",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 64,
+        "max_depth": 2,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 17.064436431999866,
+      "pid": 5110,
+      "peak_sampled_rss_bytes": 846802944,
+      "returncode": 0
+    },
+    {
+      "run_id": "E08-gb03-seed42",
+      "model": "E08",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 128,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 32.12277902799997,
+      "pid": 5189,
+      "peak_sampled_rss_bytes": 855400448,
+      "returncode": 0
+    },
+    {
+      "run_id": "E08-gb04-seed42",
+      "model": "E08",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 128,
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 47.583744572000114,
+      "pid": 5324,
+      "peak_sampled_rss_bytes": 856088576,
+      "returncode": 0
+    },
+    {
+      "run_id": "E08-gb05-seed42",
+      "model": "E08",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 64,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 29.90737572199987,
+      "pid": 5548,
+      "peak_sampled_rss_bytes": 849260544,
+      "returncode": 0
+    },
+    {
+      "run_id": "E08-gb06-seed42",
+      "model": "E08",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 128,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 59.41050079700017,
+      "pid": 5675,
+      "peak_sampled_rss_bytes": 852713472,
+      "returncode": 0
+    },
+    {
+      "run_id": "E09-mlp01-seed42",
+      "model": "E09",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 8.432115804000205,
+      "pid": 5923,
+      "peak_sampled_rss_bytes": 971206656,
+      "returncode": 0
+    },
+    {
+      "run_id": "E09-mlp02-seed42",
+      "model": "E09",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.001
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 7.626028141000006,
+      "pid": 5983,
+      "peak_sampled_rss_bytes": 1009188864,
+      "returncode": 0
+    },
+    {
+      "run_id": "E09-mlp03-seed42",
+      "model": "E09",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.0
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 9.03043692600022,
+      "pid": 6033,
+      "peak_sampled_rss_bytes": 970354688,
+      "returncode": 0
+    },
+    {
+      "run_id": "E09-mlp04-seed42",
+      "model": "E09",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 7.627438182999867,
+      "pid": 6091,
+      "peak_sampled_rss_bytes": 971808768,
+      "returncode": 0
+    },
+    {
+      "run_id": "E09-mlp05-seed42",
+      "model": "E09",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.001
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 11.039153871000053,
+      "pid": 6141,
+      "peak_sampled_rss_bytes": 974602240,
+      "returncode": 0
+    },
+    {
+      "run_id": "E09-mlp06-seed42",
+      "model": "E09",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001
+      },
+      "seed": 42,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 9.03218776299991,
+      "pid": 6203,
+      "peak_sampled_rss_bytes": 979750912,
+      "returncode": 0
+    },
+    {
+      "run_id": "E10-cnn01-seed42",
+      "model": "E10",
+      "family": "cnn",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001
+      },
+      "seed": 42,
+      "timeout_seconds": 1800,
+      "status": "completed",
+      "charged_seconds": 133.75800764500036,
+      "pid": 6261,
+      "peak_sampled_rss_bytes": 2746118144,
+      "returncode": 0
+    },
+    {
+      "run_id": "E10-cnn02-seed42",
+      "model": "E10",
+      "family": "cnn",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.001
+      },
+      "seed": 42,
+      "timeout_seconds": 1800,
+      "status": "completed",
+      "charged_seconds": 177.68016253199994,
+      "pid": 7338,
+      "peak_sampled_rss_bytes": 2732404736,
+      "returncode": 0
+    },
+    {
+      "run_id": "E10-cnn03-seed42",
+      "model": "E10",
+      "family": "cnn",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.0
+      },
+      "seed": 42,
+      "timeout_seconds": 1800,
+      "status": "completed",
+      "charged_seconds": 84.35745359300017,
+      "pid": 8148,
+      "peak_sampled_rss_bytes": 2733187072,
+      "returncode": 0
+    },
+    {
+      "run_id": "E10-cnn04-seed42",
+      "model": "E10",
+      "family": "cnn",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001
+      },
+      "seed": 42,
+      "timeout_seconds": 1800,
+      "status": "completed",
+      "charged_seconds": 102.41216429499991,
+      "pid": 8498,
+      "peak_sampled_rss_bytes": 2734039040,
+      "returncode": 0
+    },
+    {
+      "run_id": "E10-cnn05-seed42",
+      "model": "E10",
+      "family": "cnn",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.001
+      },
+      "seed": 42,
+      "timeout_seconds": 1800,
+      "status": "completed",
+      "charged_seconds": 145.78895032300034,
+      "pid": 8924,
+      "peak_sampled_rss_bytes": 2757148672,
+      "returncode": 0
+    },
+    {
+      "run_id": "E10-cnn06-seed42",
+      "model": "E10",
+      "family": "cnn",
+      "configuration": {
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001
+      },
+      "seed": 42,
+      "timeout_seconds": 1800,
+      "status": "completed",
+      "charged_seconds": 198.0917047349999,
+      "pid": 9502,
+      "peak_sampled_rss_bytes": 2768891904,
+      "returncode": 0
+    },
+    {
+      "run_id": "E02-gb06-seed43",
+      "model": "E02",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 128,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 43,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 38.1601998039996,
+      "pid": 16366,
+      "peak_sampled_rss_bytes": 843653120,
+      "returncode": 0
+    },
+    {
+      "run_id": "E02-gb06-seed44",
+      "model": "E02",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 128,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 44,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 33.93857565600001,
+      "pid": 19240,
+      "peak_sampled_rss_bytes": 839802880,
+      "returncode": 0
+    },
+    {
+      "run_id": "E02-gb05-seed43",
+      "model": "E02",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 64,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 43,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 17.665064043000257,
+      "pid": 19932,
+      "peak_sampled_rss_bytes": 835342336,
+      "returncode": 0
+    },
+    {
+      "run_id": "E02-gb05-seed44",
+      "model": "E02",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 64,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 44,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 19.274570054999913,
+      "pid": 20021,
+      "peak_sampled_rss_bytes": 840060928,
+      "returncode": 0
+    },
+    {
+      "run_id": "E03-baseline-seed43",
+      "model": "E03",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.0
+      },
+      "seed": 43,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 6.826293088000057,
+      "pid": 20116,
+      "peak_sampled_rss_bytes": 963072000,
+      "returncode": 0
+    },
+    {
+      "run_id": "E03-baseline-seed44",
+      "model": "E03",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.0
+      },
+      "seed": 44,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 8.031471155999952,
+      "pid": 20169,
+      "peak_sampled_rss_bytes": 966598656,
+      "returncode": 0
+    },
+    {
+      "run_id": "E03-mlp05-seed43",
+      "model": "E03",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.001
+      },
+      "seed": 43,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 7.428382071999749,
+      "pid": 20230,
+      "peak_sampled_rss_bytes": 956776448,
+      "returncode": 0
+    },
+    {
+      "run_id": "E03-mlp05-seed44",
+      "model": "E03",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.001
+      },
+      "seed": 44,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 7.429467144000228,
+      "pid": 20287,
+      "peak_sampled_rss_bytes": 951812096,
+      "returncode": 0
+    },
+    {
+      "run_id": "E05-gb06-seed43",
+      "model": "E05",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 128,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 43,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 27.50174460700009,
+      "pid": 20344,
+      "peak_sampled_rss_bytes": 846057472,
+      "returncode": 0
+    },
+    {
+      "run_id": "E05-gb06-seed44",
+      "model": "E05",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 128,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 44,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 26.492407866999656,
+      "pid": 20470,
+      "peak_sampled_rss_bytes": 848367616,
+      "returncode": 0
+    },
+    {
+      "run_id": "E05-gb05-seed43",
+      "model": "E05",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 64,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 43,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 15.054111032000037,
+      "pid": 20592,
+      "peak_sampled_rss_bytes": 853692416,
+      "returncode": 0
+    },
+    {
+      "run_id": "E05-gb05-seed44",
+      "model": "E05",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 64,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 44,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 14.85406139099996,
+      "pid": 20670,
+      "peak_sampled_rss_bytes": 849137664,
+      "returncode": 0
+    },
+    {
+      "run_id": "E06-baseline-seed43",
+      "model": "E06",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.0
+      },
+      "seed": 43,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 6.223461092999969,
+      "pid": 20749,
+      "peak_sampled_rss_bytes": 969900032,
+      "returncode": 0
+    },
+    {
+      "run_id": "E06-baseline-seed44",
+      "model": "E06",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.0
+      },
+      "seed": 44,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 7.028872430999854,
+      "pid": 20802,
+      "peak_sampled_rss_bytes": 979673088,
+      "returncode": 0
+    },
+    {
+      "run_id": "E06-mlp01-seed43",
+      "model": "E06",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001
+      },
+      "seed": 43,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 6.626294004000101,
+      "pid": 20855,
+      "peak_sampled_rss_bytes": 975007744,
+      "returncode": 0
+    },
+    {
+      "run_id": "E06-mlp01-seed44",
+      "model": "E06",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001
+      },
+      "seed": 44,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 7.630283276999762,
+      "pid": 20912,
+      "peak_sampled_rss_bytes": 960606208,
+      "returncode": 0
+    },
+    {
+      "run_id": "E08-gb06-seed43",
+      "model": "E08",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 128,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 43,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 58.81183446900013,
+      "pid": 20969,
+      "peak_sampled_rss_bytes": 854380544,
+      "returncode": 0
+    },
+    {
+      "run_id": "E08-gb06-seed44",
+      "model": "E08",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 128,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 44,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 59.41783709299989,
+      "pid": 21204,
+      "peak_sampled_rss_bytes": 855179264,
+      "returncode": 0
+    },
+    {
+      "run_id": "E08-gb05-seed43",
+      "model": "E08",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 64,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 43,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 32.522976223000114,
+      "pid": 21447,
+      "peak_sampled_rss_bytes": 850870272,
+      "returncode": 0
+    },
+    {
+      "run_id": "E08-gb05-seed44",
+      "model": "E08",
+      "family": "gb",
+      "configuration": {
+        "n_estimators": 64,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "min_samples_leaf": 20
+      },
+      "seed": 44,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 32.125345522000316,
+      "pid": 21583,
+      "peak_sampled_rss_bytes": 850419712,
+      "returncode": 0
+    },
+    {
+      "run_id": "E09-mlp04-seed43",
+      "model": "E09",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001
+      },
+      "seed": 43,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 11.244230712999979,
+      "pid": 21722,
+      "peak_sampled_rss_bytes": 974430208,
+      "returncode": 0
+    },
+    {
+      "run_id": "E09-mlp04-seed44",
+      "model": "E09",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.0001
+      },
+      "seed": 44,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 10.640897119000329,
+      "pid": 21784,
+      "peak_sampled_rss_bytes": 972849152,
+      "returncode": 0
+    },
+    {
+      "run_id": "E09-mlp03-seed43",
+      "model": "E09",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.0
+      },
+      "seed": 43,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 11.842701217000013,
+      "pid": 21846,
+      "peak_sampled_rss_bytes": 976498688,
+      "returncode": 0
+    },
+    {
+      "run_id": "E09-mlp03-seed44",
+      "model": "E09",
+      "family": "mlp",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.0
+      },
+      "seed": 44,
+      "timeout_seconds": 300,
+      "status": "completed",
+      "charged_seconds": 9.235312981000334,
+      "pid": 21916,
+      "peak_sampled_rss_bytes": 978616320,
+      "returncode": 0
+    },
+    {
+      "run_id": "E10-cnn05-seed43",
+      "model": "E10",
+      "family": "cnn",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.001
+      },
+      "seed": 43,
+      "timeout_seconds": 1800,
+      "status": "completed",
+      "charged_seconds": 127.48942300299996,
+      "pid": 21970,
+      "peak_sampled_rss_bytes": 2728349696,
+      "returncode": 0
+    },
+    {
+      "run_id": "E10-cnn05-seed44",
+      "model": "E10",
+      "family": "cnn",
+      "configuration": {
+        "learning_rate": 0.003,
+        "weight_decay": 0.001
+      },
+      "seed": 44,
+      "timeout_seconds": 1800,
+      "status": "completed",
+      "charged_seconds": 139.69550126499962,
+      "pid": 22479,
+      "peak_sampled_rss_bytes": 2746925056,
+      "returncode": 0
+    },
+    {
+      "run_id": "E10-cnn02-seed43",
+      "model": "E10",
+      "family": "cnn",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.001
+      },
+      "seed": 43,
+      "timeout_seconds": 1800,
+      "status": "completed",
+      "charged_seconds": 101.39051260799988,
+      "pid": 23057,
+      "peak_sampled_rss_bytes": 2722152448,
+      "returncode": 0
+    },
+    {
+      "run_id": "E10-cnn02-seed44",
+      "model": "E10",
+      "family": "cnn",
+      "configuration": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.001
+      },
+      "seed": 44,
+      "timeout_seconds": 1800,
+      "status": "completed",
+      "charged_seconds": 165.29061720499976,
+      "pid": 23466,
+      "peak_sampled_rss_bytes": 2740953088,
+      "returncode": 0
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "experiment": "AIVORA-G4",
+    "development_deadline_hours": 48,
+    "target_compute_seconds": 21600,
+    "maximum_compute_seconds": 28800,
+    "reserved_finalization_seconds": 1800,
+    "maximum_planned_fits": 92,
+    "maximum_concurrent_training_jobs": 1,
+    "architecture_search": false,
+    "external_compute": false,
+    "test_access": false,
+    "training_cohort": "primary",
+    "training_partition": "train",
+    "selection_partition": "validation",
+    "selection_metric": "average_precision",
+    "exploration_seed": 42,
+    "confirmation_seeds": [42, 43, 44],
+    "maximum_finalists": 2,
+    "families": {
+        "lr": {
+            "models": ["E01", "E04", "E07"],
+            "maximum_configurations": 5,
+            "timeout_seconds": 60
+        },
+        "gb": {
+            "models": ["E02", "E05", "E08"],
+            "maximum_configurations": 7,
+            "timeout_seconds": 300
+        },
+        "mlp": {
+            "models": ["E03", "E06", "E09"],
+            "maximum_configurations": 7,
+            "timeout_seconds": 300,
+            "batch_size": 256,
+            "maximum_epochs": 60,
+            "patience": 8
+        },
+        "cnn": {
+            "models": ["E10"],
+            "maximum_configurations": 7,
+            "timeout_seconds": 1800,
+            "batch_size": 64,
+            "maximum_epochs": 30,
+            "patience": 5
+        }
+    },
+    "resources": {
+        "host_memory_target_bytes": 10737418240,
+        "gpu_memory_target_bytes": 6442450944,
+        "reserve_cpu_threads": 4
+    },
+    "parity": {
+        "lr": 1e-8,
+        "gb": 1e-8,
+        "mlp": 1e-5,
+        "cnn": 1e-5,
+        "classification_agreement": 1.0
+    }
+}
