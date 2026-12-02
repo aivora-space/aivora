@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "status": "pending_joint_approval",
+  "model": "E09",
+  "run_id": "E09-mlp04-seed43",
+  "split": "primary_validation",
+  "test_used": false,
+  "rows": 9579,
+  "original_threshold": 0.458985298871994,
+  "proposed_threshold": 0.4586002379655838,
+  "common_lower_bound_exclusive": 0.45821520686149597,
+  "common_upper_bound_inclusive": 0.45898526906967163,
+  "minimum_safety_margin": 0.0003850311040878296,
+  "source_bounds": {
+    "archived": {
+      "highest_negative": 0.45821520686149597,
+      "lowest_positive": 0.458985298871994
+    },
+    "reconstructed": {
+      "highest_negative": 0.45821520686149597,
+      "lowest_positive": 0.458985298871994
+    },
+    "native": {
+      "highest_negative": 0.4582150876522064,
+      "lowest_positive": 0.45898526906967163
+    }
+  },
+  "original_artifact_sha256": "7b071f24a979b59d85566e4e289e5eea1d9ee8555ceefe2950d5ed8726d4f618",
+  "proposed_artifact_sha256": "aa34d4fff4afd8c5f06572c6bb64feaca2104878df84168d0a9be84f2ccb3a54",
+  "baseline_parity_report_sha256": "6e5cbe9f64f1f19c08cba56a22de3e189617cc09ea20afc15de9c43e959d4486",
+  "binary_sha256": "9556234a874bc82a99646e400d86c108c4b20f2c5bea696262f33b75ba4fb260",
+  "historical_classification_changes": 0,
+  "weights_modified": false,
+  "confusion_matrix": {
+    "tp": 4176,
+    "tn": 4108,
+    "fp": 666,
+    "fn": 629
+  },
+  "reference_warnings": [],
+  "original_parity": {
+    "tolerance": 1e-05,
+    "errors": {
+      "logit": {
+        "max": 1.9073486328125e-06,
+        "mean": 2.4898737429427583e-07,
+        "p99": 9.5367431640625e-07,
+        "outside_tolerance": 0
+      },
+      "score": {
+        "max": 3.5762786865234375e-07,
+        "mean": 2.4692055570244204e-08,
+        "p99": 1.4901161193847656e-07,
+        "outside_tolerance": 0
+      },
+      "historical_score": {
+        "max": 3.5762786865234375e-07,
+        "mean": 2.4733279160560204e-08,
+        "p99": 1.4901161193847656e-07,
+        "outside_tolerance": 0
+      },
+      "reference_replay": {
+        "max": 1.1920928955078125e-07,
+        "mean": 1.353378248110185e-10,
+        "p99": 0.0,
+        "outside_tolerance": 0
+      }
+    },
+    "reference_class_mismatches": 1,
+    "historical_class_mismatches": 1,
+    "failing_row_indices": [
+      2993
+    ],
+    "passed": false
+  }
+}

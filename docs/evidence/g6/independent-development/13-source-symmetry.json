@@ -1,0 +1,819 @@
+{
+  "schema_version": 1,
+  "split": "primary_validation",
+  "test_used": false,
+  "freeze_sha256": "68f8eda17b4eed1f6726127a619dff0a586d0ce0aeaaf0ada86e9b6659926b84",
+  "status": "passed",
+  "models": {
+    "E01": {
+      "artifact_sha256": "069bfe365e834b45f2481428daa193e21a07c86514ae5a5bfb1ca7e4f03b29fd",
+      "threshold": 0.5125852218844525,
+      "symmetry": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "forward_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "reverse_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "passed": true
+    },
+    "E02": {
+      "artifact_sha256": "9fa29af6f6fcbf2cf1c70261b36e309b885d6e10403b3cc7adb0928d826e9757",
+      "threshold": 0.44874695434646633,
+      "symmetry": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "forward_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "reverse_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "passed": true
+    },
+    "E03": {
+      "artifact_sha256": "16561b87f0e045c398c3c640de2ff83dccfe3373c05d61b3bb246c6cadb3d26b",
+      "threshold": 0.419029176235199,
+      "symmetry": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "forward_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "reverse_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "passed": true
+    },
+    "E04": {
+      "artifact_sha256": "d3f42d781d2cb8b6c2cd6b2a9a430277e8a01e0f9e658a708044a64857c4014d",
+      "threshold": 0.504782728248901,
+      "symmetry": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "forward_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "reverse_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "passed": true
+    },
+    "E05": {
+      "artifact_sha256": "c33d58ae69c7e940ad5ba83d51971c3aec8aef036608fe76c2c352be20a6061b",
+      "threshold": 0.40556916628933143,
+      "symmetry": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "forward_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "reverse_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "passed": true
+    },
+    "E06": {
+      "artifact_sha256": "2bb4e96ef394117cba4dfa6f8523f7d8203a0b21d5c068009c349ccff5514e5b",
+      "threshold": 0.4065881073474884,
+      "symmetry": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "forward_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "reverse_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "passed": true
+    },
+    "E07": {
+      "artifact_sha256": "c59e40446bec8eb41672beb7913ffe133546ba95179a2c30e7bb68eb49bd87a8",
+      "threshold": 0.478221832352516,
+      "symmetry": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "forward_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "reverse_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "passed": true
+    },
+    "E08": {
+      "artifact_sha256": "2cf968ea552e02126432a26170ece7495efee2f0471a9da810927c4bba16f751",
+      "threshold": 0.4725056800692824,
+      "symmetry": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "forward_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "reverse_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "passed": true
+    },
+    "E09": {
+      "artifact_sha256": "aa34d4fff4afd8c5f06572c6bb64feaca2104878df84168d0a9be84f2ccb3a54",
+      "threshold": 0.4586002379655838,
+      "symmetry": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "forward_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "reverse_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "passed": true
+    },
+    "E10": {
+      "artifact_sha256": "18f03062ec7fcd6237c1d23f23f6a42666e4a4f1cb1587a8cf22915df5350549",
+      "threshold": 0.48151377759127,
+      "symmetry": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "forward_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "reverse_frozen_parity": {
+        "rows": 9579,
+        "logit": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "score": {
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "exact_values": 9579,
+          "compared_values": 9579,
+          "outside_tolerance": 0,
+          "tolerance": 1e-05,
+          "passed": true
+        },
+        "class_mismatches": 0,
+        "passed": true
+      },
+      "passed": true
+    }
+  },
+  "inputs": {
+    "cohort_sha256": "38594b6758c3db79a0d1d0dbdc23794714dde4037fa74e28bb9b73b57899c388",
+    "features_sha256": "a7325d2f8b34fb775bb8423064865ad13296a1c070cf791f50b769e9b8f39e09",
+    "sequences_sha256": "bbadca952afbaa9275a83cf7ece9e1b790c63c2fd30e0af30254b422c3bc2f73",
+    "vocabulary_sha256": "0aa71aa95d3ddeae44ad5ea83f36c2a52aab93b25f0acb7d01a70bf9a2b021f1",
+    "inventory_sha256": "96fbb2aba09acb07ed53a9890297b1de3cb5045aaea1b514c7a9a92e58ea5c94",
+    "manifest_sha256": "6f436124a6f2b036b9f64cd964f20e445f6e6125b858bbe1ebc5eaf150c33eb3",
+    "parity_report_sha256": "265e669b0547d5ae6e98767ff69defc64c506876c2e14cd0e3b7401e8eaaca83"
+  },
+  "binaries": {
+    "aivora-hybrid-extractor": "ca2a11d09825fd17737ea608a8f1d96f4542d0d0da0d8c8f5b7e91f0f92a1a4d",
+    "aivora-sequence-extractor": "422c833966db29bfdae21e88d7b50810b940d8a2d23e1d6c9920f74599a79f01",
+    "aivora-parity": "9556234a874bc82a99646e400d86c108c4b20f2c5bea696262f33b75ba4fb260"
+  },
+  "sequence_extraction_requests": 38316,
+  "pairs_verified": 9579,
+  "hybrid_extraction_requests": 19158,
+  "numerical_forward_parity": {
+    "max_absolute_error": 0.0,
+    "mean_absolute_error": 0.0,
+    "exact_values": 210738,
+    "compared_values": 210738,
+    "outside_tolerance": 0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  "numerical_reverse_parity": {
+    "max_absolute_error": 0.0,
+    "mean_absolute_error": 0.0,
+    "exact_values": 210738,
+    "compared_values": 210738,
+    "outside_tolerance": 0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  "numerical_symmetry": {
+    "max_absolute_error": 0.0,
+    "mean_absolute_error": 0.0,
+    "exact_values": 210738,
+    "compared_values": 210738,
+    "outside_tolerance": 0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  "sequence_forward_parity": {
+    "mismatches": {
+      "ids_a": 0,
+      "ids_b": 0,
+      "mask_a": 0,
+      "mask_b": 0,
+      "original_count_a": 0,
+      "original_count_b": 0
+    },
+    "passed": true
+  },
+  "sequence_reverse_parity": {
+    "mismatches": {
+      "ids_a": 0,
+      "ids_b": 0,
+      "mask_a": 0,
+      "mask_b": 0,
+      "original_count_a": 0,
+      "original_count_b": 0
+    },
+    "passed": true
+  },
+  "native_predictions": 287370,
+  "symmetry_comparisons": 95790,
+  "frozen_prediction_comparisons": 191580,
+  "elapsed_seconds": 31.280874277001203
+}

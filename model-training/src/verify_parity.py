@@ -28,7 +28,25 @@ def main():
     parser.add_argument("--deployment", type=Path, default=ROOT/"deployment-canonical")
     parser.add_argument("--output", type=Path, default=ROOT/"parity_report_canonical.json")
     parser.add_argument("--timeout", type=float, default=180)
+    parser.add_argument(
+        "--inventory-version",
+        choices=("original", "v2"),
+        default="original",
+    )
     args = parser.parse_args()
+    active_inventory = INVENTORY
+    if args.inventory_version == "v2":
+        inventory_path = ROOT / "src/g4_reference_inventory_v2.json"
+        active_inventory = json.loads(inventory_path.read_text())
+        expected = json.loads(json.dumps(INVENTORY))
+        expected["E09"]["threshold"] = 0.4586002379655838
+        expected["E09"]["canonical_sha256"] = (
+            "aa34d4fff4afd8c5f06572c6bb64feaca2104878df84168d0a9be84f2ccb3a54"
+        )
+        require(
+            active_inventory == expected,
+            "Unauthorized inventory amendment",
+        )
     require(not args.output.exists(), "Output already exists; choose a new report path")
     torch.set_num_threads(1)
     dataset = FrozenDataset()
@@ -53,7 +71,7 @@ def main():
               "environment": {"python": platform.python_version(), "platform": platform.platform(),
                               "numpy": np.__version__, "sklearn": sklearn.__version__,
                               "torch": torch.__version__}, "models": {}}
-    for model_id, entry in INVENTORY.items():
+    for model_id, entry in active_inventory.items():
         try:
             meta = manifest["models"][model_id]
             artifact = args.deployment/f"{model_id}.bin"
@@ -88,6 +106,14 @@ def main():
             result = {"passed": False, "rows": 0, "error": f"{type(error).__name__}: {error}"}
         report["models"][model_id] = result
         print(model_id, "PASS" if result["passed"] else "FAIL", result.get("error", ""), flush=True)
+    report["inventory_version"] = args.inventory_version
+    report["inventory_sha256"] = sha256_file(
+        ROOT / "src" / (
+            "g4_reference_inventory_v2.json"
+            if args.inventory_version == "v2"
+            else "g4_reference_inventory.json"
+        )
+    )
     report["compared_predictions"] = sum(v["rows"] for v in report["models"].values())
     report["passed"] = (report["compared_predictions"] == 95790 and
                         all(v["passed"] for v in report["models"].values()))
