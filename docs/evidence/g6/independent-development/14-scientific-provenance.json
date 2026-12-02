@@ -1,0 +1,450 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-12-02T06:05:09.327338+00:00",
+  "status": "technical_evidence_reconciled",
+  "review_status": "pending_team_review",
+  "test_used": false,
+  "dataset_freeze_sha256": "68f8eda17b4eed1f6726127a619dff0a586d0ce0aeaaf0ada86e9b6659926b84",
+  "original_g4_commit": "49850fa3a8bd8045a07870f806bf65ea8acf489d",
+  "canonical_integration_commit": "b046f3d75423465cbd30c71db1ab79ca2407f300",
+  "current_base_commit": "b046f3d75423465cbd30c71db1ab79ca2407f300",
+  "branch": "g6-scientific-evaluation",
+  "training": {
+    "historical_proposed_fits": 189,
+    "reduced_protocol_fits": 92,
+    "executed_fits": 92,
+    "exploratory_fits": 64,
+    "additional_confirmation_fits": 28,
+    "fit_statuses": {
+      "completed": 92
+    },
+    "families": {
+      "lr": {
+        "fits": 15,
+        "charged_seconds": 38.75583031700012,
+        "maximum_sampled_rss_bytes": 858300416
+      },
+      "gb": {
+        "fits": 33,
+        "charged_seconds": 815.1835046149997,
+        "maximum_sampled_rss_bytes": 856088576
+      },
+      "mlp": {
+        "fits": 33,
+        "charged_seconds": 306.3294239740005,
+        "maximum_sampled_rss_bytes": 1009188864
+      },
+      "cnn": {
+        "fits": 11,
+        "charged_seconds": 1503.0109770849997,
+        "maximum_sampled_rss_bytes": 2768891904
+      }
+    },
+    "initial_setup_estimate_seconds": 60.0,
+    "training_charged_seconds": 2723.279735991,
+    "finalization_charged_seconds": 14.042277550000108,
+    "total_charged_seconds": 2737.322013541,
+    "maximum_compute_seconds": 28800,
+    "budget_utilization": 0.0950459032479514,
+    "finalization_events": [
+      {
+        "stage": "selection",
+        "status": "completed",
+        "charged_seconds": 2.2696830810000392
+      },
+      {
+        "stage": "parity",
+        "status": "failed",
+        "charged_seconds": 3.772734658000445
+      },
+      {
+        "stage": "threshold_stabilization",
+        "status": "completed",
+        "charged_seconds": 3.925381238999762
+      },
+      {
+        "stage": "parity_revalidation",
+        "status": "completed",
+        "charged_seconds": 4.074478571999862
+      }
+    ]
+  },
+  "historical_protocol": {
+    "model-training/config/experiment_policy.json": {
+      "original_sha256": "bdd39c5931852a743f27d54438ba935fbb865308f8d71ee65e1b1be8a9135e06",
+      "current_sha256": "bdd39c5931852a743f27d54438ba935fbb865308f8d71ee65e1b1be8a9135e06",
+      "changed_since_training": false
+    },
+    "model-training/config/hpo_grid.json": {
+      "original_sha256": "7ce34997f0ca0c283e7df6728952536e0ec92c2f174a6900f148723781efe1c2",
+      "current_sha256": "7ce34997f0ca0c283e7df6728952536e0ec92c2f174a6900f148723781efe1c2",
+      "changed_since_training": false
+    },
+    "model-training/src/train.py": {
+      "original_sha256": "6aa63bf0d2b889c9cf0a18efb94dd31ccf26a975262ee2e072ca7ec7f4b23db8",
+      "current_sha256": "6aa63bf0d2b889c9cf0a18efb94dd31ccf26a975262ee2e072ca7ec7f4b23db8",
+      "changed_since_training": false
+    },
+    "model-training/src/models.py": {
+      "original_sha256": "522e5b4a34974bfb58929be2d02e6047ee4e18163efe6865356434baa1dca668",
+      "current_sha256": "522e5b4a34974bfb58929be2d02e6047ee4e18163efe6865356434baa1dca668",
+      "changed_since_training": false
+    },
+    "model-training/src/dataset.py": {
+      "original_sha256": "efde29c2ba5f6a765c1c5f01ccd16133a20536df5bf7e993c72d1a48dd328a15",
+      "current_sha256": "17ae25e724be21c85634781951d72925e55542e7dc4fb4922e77d76b375530fd",
+      "changed_since_training": true
+    },
+    "model-training/src/controller.py": {
+      "original_sha256": "9561bf3f3f13ad730857df9cb75069a4a62e559951cb7d86644a54b64bf2f0a2",
+      "current_sha256": "9561bf3f3f13ad730857df9cb75069a4a62e559951cb7d86644a54b64bf2f0a2",
+      "changed_since_training": false
+    },
+    "model-training/requirements.lock.txt": {
+      "original_sha256": "77052cfcd89bd00750d0fb5ea47a934b5011a77d5dbac7b5aed7c0589d33211a",
+      "current_sha256": "77052cfcd89bd00750d0fb5ea47a934b5011a77d5dbac7b5aed7c0589d33211a",
+      "changed_since_training": false
+    },
+    "model-training/src/hpo.py": {
+      "original_sha256": "04ddbb4897583a6e7df6874457d0467055e2e9f311e63471b8dbe4df6f05d85d",
+      "current_sha256": "04ddbb4897583a6e7df6874457d0467055e2e9f311e63471b8dbe4df6f05d85d",
+      "changed_since_training": false
+    }
+  },
+  "selected_references": {
+    "E01": {
+      "run_id": "E01-lr04-seed42",
+      "configuration_id": "lr04",
+      "representative_seed": 42,
+      "mean_validation_ap": 0.9270258293405227,
+      "sample_sd_validation_ap": null,
+      "representative_validation_ap": 0.9270258293405227,
+      "confirmation_seeds": [
+        42
+      ],
+      "original_reference_files": {
+        "validation_identity.json": "4e13a3be3e4fc1572b5e07ee816b49d7d54e3a2a47217dc797bb9c6c3f549b0f",
+        "validation_scores.npy": "01eb0aa152c4103abaa2778cb02ed8ec39869269df75dab25d7d839f4e1bd0f0",
+        "model.joblib": "bd2548a6f1ec2f9a0518c8df4cf57a34fb25aa69cbcb3cf0285d7dd06a3b258f",
+        "result.json": "20c6668dc08b18f38a9c30b3a2e1daddee512e1ec1351d388b42b9aee6e5dc3b"
+      },
+      "legacy_sha256": "a2671f9942493991cccddbc68c5b8523f3d6b6d826079507fb3b6d8de7ddd183",
+      "canonical_original_sha256": "069bfe365e834b45f2481428daa193e21a07c86514ae5a5bfb1ca7e4f03b29fd",
+      "canonical_revised_sha256": "069bfe365e834b45f2481428daa193e21a07c86514ae5a5bfb1ca7e4f03b29fd",
+      "original_canonical_threshold": 0.5125852218844525,
+      "revised_canonical_threshold": 0.5125852218844525
+    },
+    "E02": {
+      "run_id": "E02-gb06-seed42",
+      "configuration_id": "gb06",
+      "representative_seed": 42,
+      "mean_validation_ap": 0.931440377739761,
+      "sample_sd_validation_ap": 0.0,
+      "representative_validation_ap": 0.931440377739761,
+      "confirmation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "original_reference_files": {
+        "validation_identity.json": "4e13a3be3e4fc1572b5e07ee816b49d7d54e3a2a47217dc797bb9c6c3f549b0f",
+        "validation_scores.npy": "b90b8ed5c99986fa5dc9ca9132115635f41fe33cb85ed9c7366b2fbbb4a99e0d",
+        "model.joblib": "f1d8d686d762431c51b275cd3de8fc1260cd23d8b3a30df4f49281ad4063ef4e",
+        "result.json": "d14886bb34d7ecd8d6da87bee19f34a2b881f17487b970bbbbe8c580a4f568d7"
+      },
+      "legacy_sha256": "7853a425d0c1892e06b76430e70cb21b7716b486284d230fb6705b5007216ba8",
+      "canonical_original_sha256": "9fa29af6f6fcbf2cf1c70261b36e309b885d6e10403b3cc7adb0928d826e9757",
+      "canonical_revised_sha256": "9fa29af6f6fcbf2cf1c70261b36e309b885d6e10403b3cc7adb0928d826e9757",
+      "original_canonical_threshold": 0.44874695434646633,
+      "revised_canonical_threshold": 0.44874695434646633
+    },
+    "E03": {
+      "run_id": "E03-baseline-seed44",
+      "configuration_id": "baseline",
+      "representative_seed": 44,
+      "mean_validation_ap": 0.929718556223543,
+      "sample_sd_validation_ap": 0.0005008002763479606,
+      "representative_validation_ap": 0.9299246069212167,
+      "confirmation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "original_reference_files": {
+        "validation_identity.json": "4e13a3be3e4fc1572b5e07ee816b49d7d54e3a2a47217dc797bb9c6c3f549b0f",
+        "validation_scores.npy": "b75c06842adc9357f4bc7dc674cc588456f7b2393d5e7a34acb3fedcff967401",
+        "checkpoint.pt": "8fa2bcf1819f6f77c9bbf45a0ad0232f11ca12df380e2380ce066c36ab60aa84",
+        "result.json": "05b352fd1403f1987e65e715e1bd5a78f720a9591901f7ecfb7c25f4cb373593"
+      },
+      "legacy_sha256": "246a60135290f23919c7277f233e49939097b49e4d5ec4d423280579191ec49b",
+      "canonical_original_sha256": "16561b87f0e045c398c3c640de2ff83dccfe3373c05d61b3bb246c6cadb3d26b",
+      "canonical_revised_sha256": "16561b87f0e045c398c3c640de2ff83dccfe3373c05d61b3bb246c6cadb3d26b",
+      "original_canonical_threshold": 0.419029176235199,
+      "revised_canonical_threshold": 0.419029176235199
+    },
+    "E04": {
+      "run_id": "E04-lr04-seed42",
+      "configuration_id": "lr04",
+      "representative_seed": 42,
+      "mean_validation_ap": 0.9274398450646126,
+      "sample_sd_validation_ap": null,
+      "representative_validation_ap": 0.9274398450646126,
+      "confirmation_seeds": [
+        42
+      ],
+      "original_reference_files": {
+        "validation_identity.json": "4e13a3be3e4fc1572b5e07ee816b49d7d54e3a2a47217dc797bb9c6c3f549b0f",
+        "validation_scores.npy": "1a40a93ea81e7b451c19336bf631f5d03fae4aa03244e407675f3e341b744230",
+        "model.joblib": "e74be185b0bb71912a0886cd41dde159dd457fff4527ab022a6a2b1b201902d2",
+        "result.json": "6630b2c669a9221eca42609d2f2f136c01111353cefee93adbfcad67629612bf"
+      },
+      "legacy_sha256": "a5022380bcf6ffb680792e42200bd47d6a8a5589e621aa595cb9b2eb6bdd8f4b",
+      "canonical_original_sha256": "d3f42d781d2cb8b6c2cd6b2a9a430277e8a01e0f9e658a708044a64857c4014d",
+      "canonical_revised_sha256": "d3f42d781d2cb8b6c2cd6b2a9a430277e8a01e0f9e658a708044a64857c4014d",
+      "original_canonical_threshold": 0.504782728248901,
+      "revised_canonical_threshold": 0.504782728248901
+    },
+    "E05": {
+      "run_id": "E05-gb06-seed42",
+      "configuration_id": "gb06",
+      "representative_seed": 42,
+      "mean_validation_ap": 0.9378197541888776,
+      "sample_sd_validation_ap": 0.0,
+      "representative_validation_ap": 0.9378197541888776,
+      "confirmation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "original_reference_files": {
+        "validation_identity.json": "4e13a3be3e4fc1572b5e07ee816b49d7d54e3a2a47217dc797bb9c6c3f549b0f",
+        "validation_scores.npy": "42e568c283c87e12f850d6417d9583b96afe794949d0a146fbcf2d0afa3ec460",
+        "model.joblib": "8727e54a0b230c9161819ddc951c70a7e71c12d8eddba47154444df5bd1d030c",
+        "result.json": "49b5e9b9421de9e3301ccc42a68c89ed4c100cbb11173d9e124d4696aec6074d"
+      },
+      "legacy_sha256": "a57f7981fd80e97bc06305612351f5544cc9f811245d09e82ad6eaa173ba8b1d",
+      "canonical_original_sha256": "c33d58ae69c7e940ad5ba83d51971c3aec8aef036608fe76c2c352be20a6061b",
+      "canonical_revised_sha256": "c33d58ae69c7e940ad5ba83d51971c3aec8aef036608fe76c2c352be20a6061b",
+      "original_canonical_threshold": 0.40556916628933143,
+      "revised_canonical_threshold": 0.40556916628933143
+    },
+    "E06": {
+      "run_id": "E06-baseline-seed43",
+      "configuration_id": "baseline",
+      "representative_seed": 43,
+      "mean_validation_ap": 0.9331157518450437,
+      "sample_sd_validation_ap": 0.0006643320035392539,
+      "representative_validation_ap": 0.932928711469825,
+      "confirmation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "original_reference_files": {
+        "validation_identity.json": "4e13a3be3e4fc1572b5e07ee816b49d7d54e3a2a47217dc797bb9c6c3f549b0f",
+        "validation_scores.npy": "995490932da4d444787b6ce652b894bc3dc48f7401d7a51ed0edffd7cda802d7",
+        "checkpoint.pt": "a7bee9f53be4e0ae3fb3d39fa09ef8294e29f3c22f1b97a27dd4254a7be11363",
+        "result.json": "8e08a917bc4174c4d5bb255c40c23e595e23730d765d71016830a9d45552899b"
+      },
+      "legacy_sha256": "e79f0e0a814b3971ee2d9613436bb7724e362585ab0b7ce534374198880c16e0",
+      "canonical_original_sha256": "2bb4e96ef394117cba4dfa6f8523f7d8203a0b21d5c068009c349ccff5514e5b",
+      "canonical_revised_sha256": "2bb4e96ef394117cba4dfa6f8523f7d8203a0b21d5c068009c349ccff5514e5b",
+      "original_canonical_threshold": 0.4065881073474884,
+      "revised_canonical_threshold": 0.4065881073474884
+    },
+    "E07": {
+      "run_id": "E07-baseline-seed42",
+      "configuration_id": "baseline",
+      "representative_seed": 42,
+      "mean_validation_ap": 0.93895272055814,
+      "sample_sd_validation_ap": null,
+      "representative_validation_ap": 0.93895272055814,
+      "confirmation_seeds": [
+        42
+      ],
+      "original_reference_files": {
+        "validation_identity.json": "4e13a3be3e4fc1572b5e07ee816b49d7d54e3a2a47217dc797bb9c6c3f549b0f",
+        "validation_scores.npy": "a3b8b2fb121212c98370859784ca4e4002396b542dc2387a705cdb428d078b8b",
+        "model.joblib": "150a17e893063f072c6bc1e3675b9abb9820b4e2a3f51679b3c4557e39c9d83c",
+        "result.json": "deb17fcb6970186e3a775beb922e3ac5e31777ad40bbba9400eb05683ba4330c"
+      },
+      "legacy_sha256": "407f2c5d8abc2421e2bfe0f216d82c8c9df116f9bdc6be5116c83513a73c1a10",
+      "canonical_original_sha256": "c59e40446bec8eb41672beb7913ffe133546ba95179a2c30e7bb68eb49bd87a8",
+      "canonical_revised_sha256": "c59e40446bec8eb41672beb7913ffe133546ba95179a2c30e7bb68eb49bd87a8",
+      "original_canonical_threshold": 0.478221832352516,
+      "revised_canonical_threshold": 0.478221832352516
+    },
+    "E08": {
+      "run_id": "E08-gb06-seed42",
+      "configuration_id": "gb06",
+      "representative_seed": 42,
+      "mean_validation_ap": 0.9470959638852663,
+      "sample_sd_validation_ap": 0.0,
+      "representative_validation_ap": 0.9470959638852663,
+      "confirmation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "original_reference_files": {
+        "validation_identity.json": "4e13a3be3e4fc1572b5e07ee816b49d7d54e3a2a47217dc797bb9c6c3f549b0f",
+        "validation_scores.npy": "53474af6d0c4526b5665395cf15b6db92e9cedcdd6f3065c10e911e479dde4ad",
+        "model.joblib": "9d4494ee0bd6c6a3b7c717ba0f04ae25f1c9a9d338bc2f39a7f4dbc51a31fba8",
+        "result.json": "f92ed9327f409588cff8121091f8ab993682d42ce3a995dab265c83b9c349c67"
+      },
+      "legacy_sha256": "d8ac2e28329bcdfe58f4b687c418240ac88601bf4a41483f970ff97282a07b4a",
+      "canonical_original_sha256": "2cf968ea552e02126432a26170ece7495efee2f0471a9da810927c4bba16f751",
+      "canonical_revised_sha256": "2cf968ea552e02126432a26170ece7495efee2f0471a9da810927c4bba16f751",
+      "original_canonical_threshold": 0.4725056800692824,
+      "revised_canonical_threshold": 0.4725056800692824
+    },
+    "E09": {
+      "run_id": "E09-mlp04-seed43",
+      "configuration_id": "mlp04",
+      "representative_seed": 43,
+      "mean_validation_ap": 0.944366365553526,
+      "sample_sd_validation_ap": 0.0013184691676595096,
+      "representative_validation_ap": 0.9447993964074979,
+      "confirmation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "original_reference_files": {
+        "validation_identity.json": "4e13a3be3e4fc1572b5e07ee816b49d7d54e3a2a47217dc797bb9c6c3f549b0f",
+        "validation_scores.npy": "6a35c714747ce9de536dd4b8c8665714c14a98de7e62c5ca33ef01112d1301f2",
+        "checkpoint.pt": "57791a9335d67e9cf1647371c88de2f01aaf03b5f2b16f1549d7958fb3ac492e",
+        "result.json": "57d54c033ad05a53814dfde7e8d48f8db8d4cc84adc3b9f25ce84c3d09e8c44b"
+      },
+      "legacy_sha256": "8bcfa6fbd79d329c4e0e3973b4f30351d4785cbe129ba9f4d8609feab88b76c8",
+      "canonical_original_sha256": "7b071f24a979b59d85566e4e289e5eea1d9ee8555ceefe2950d5ed8726d4f618",
+      "canonical_revised_sha256": "aa34d4fff4afd8c5f06572c6bb64feaca2104878df84168d0a9be84f2ccb3a54",
+      "original_canonical_threshold": 0.458985298871994,
+      "revised_canonical_threshold": 0.4586002379655838
+    },
+    "E10": {
+      "run_id": "E10-cnn05-seed44",
+      "configuration_id": "cnn05",
+      "representative_seed": 44,
+      "mean_validation_ap": 0.9596914904852546,
+      "sample_sd_validation_ap": 0.002434562888344529,
+      "representative_validation_ap": 0.9595268188478185,
+      "confirmation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "original_reference_files": {
+        "validation_identity.json": "4e13a3be3e4fc1572b5e07ee816b49d7d54e3a2a47217dc797bb9c6c3f549b0f",
+        "validation_scores.npy": "277515284b7aed47a06b834d6d4b071023521d10f5e94023a9335af9fae5589e",
+        "checkpoint.pt": "89eeb7d133cfd90b40895cfe96dc0baa569428faafb0e4999d9d0b6351562bf5",
+        "result.json": "94c5a57b0b58a85c61da132e2284b183ee802bcf8af8e63b4d405fcd602bf696"
+      },
+      "legacy_sha256": "e5bab2e0513adaed051ded51e7722faf4283082dfd0d17dbedbf2d0b32a9a238",
+      "canonical_original_sha256": "18f03062ec7fcd6237c1d23f23f6a42666e4a4f1cb1587a8cf22915df5350549",
+      "canonical_revised_sha256": "18f03062ec7fcd6237c1d23f23f6a42666e4a4f1cb1587a8cf22915df5350549",
+      "original_canonical_threshold": 0.48151377759127,
+      "revised_canonical_threshold": 0.48151377759127
+    }
+  },
+  "amendments": {
+    "E10": {
+      "original_threshold": 0.4819321930408478,
+      "revised_threshold": 0.48151377759127,
+      "post_hoc_validation_stabilization": true
+    },
+    "E09": {
+      "schema_version": 1,
+      "amendment_id": "E09-CANONICAL-THRESHOLD-01",
+      "status": "approved_pending_revalidation",
+      "approval_recorded_at_utc": "2026-12-02T05:12:20.563409+00:00",
+      "approval_source": "Joint team approval communicated by the research owner",
+      "model": "E09",
+      "run_id": "E09-mlp04-seed43",
+      "split": "primary_validation",
+      "test_used": false,
+      "validation_rows": 9579,
+      "original_threshold": 0.458985298871994,
+      "revised_threshold": 0.4586002379655838,
+      "common_lower_bound_exclusive": 0.45821520686149597,
+      "common_upper_bound_inclusive": 0.45898526906967163,
+      "minimum_safety_margin": 0.0003850311040878296,
+      "original_artifact_sha256": "7b071f24a979b59d85566e4e289e5eea1d9ee8555ceefe2950d5ed8726d4f618",
+      "revised_artifact_sha256": "aa34d4fff4afd8c5f06572c6bb64feaca2104878df84168d0a9be84f2ccb3a54",
+      "original_manifest_sha256": "741e960edb807b75f58ba21cd11f5365957e36da8fc31d7d45771bda54ff7fe3",
+      "original_inventory_sha256": "83d91bb4fa07978d3d18d8dd912863482063931cc2a69bf71d855ee3aaa4e42a",
+      "proposal_sha256": "fa26809bfeb2db65f47054bcdfb12fcb620e044086e27fe1bc79831c8771175a",
+      "baseline_parity_report_sha256": "6e5cbe9f64f1f19c08cba56a22de3e189617cc09ea20afc15de9c43e959d4486",
+      "learned_parameters_sha256": "6067831cb5aaba2f798efa2fbcbb2a163baeaca97b29cb6e4b7038beb7aba54e",
+      "weights_modified": false,
+      "historical_classification_changes": 0,
+      "other_models_modified": false,
+      "unseen_classifications_may_change": true
+    }
+  },
+  "verification_environment": {
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "pyarrow": "26.0.1",
+    "sklearn": "1.9.1",
+    "torch": "2.11.0+cu128",
+    "torch_cuda": "12.8",
+    "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)\nbinary: rustc\ncommit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf\ncommit-date: 2026-11-25\nhost: x86_64-unknown-linux-gnu\nrelease: 1.100.1\nLLVM version: 23.1.5",
+    "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
+    "cpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           39 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  20\nOn-line CPU(s) list:                     0-19\nVendor ID:                               GenuineIntel\nModel name:                              13th Gen Intel(R) Core(TM) i7-13650HX\nCPU family:                              6\nModel:                                   183\nThread(s) per core:                      2\nCore(s) per socket:                      10\nSocket(s):                               1\nStepping:                                1\nBogoMIPS:                                5606.40\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid tsc_known_freq pni pclmulqdq vmx ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves avx_vnni vnmi umip waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize ibt flush_l1d arch_capabilities\nVirtualization:                          VT-x\nHypervisor vendor:                       Microsoft\nVirtualization type:                     full\nL1d cache:                               480 KiB (10 instances)\nL1i cache:                               320 KiB (10 instances)\nL2 cache:                                12.5 MiB (10 instances)\nL3 cache:                                24 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-19\nVulnerability Gather data sampling:      Not affected\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Mitigation; Clear Register File\nVulnerability Retbleed:                  Mitigation; Enhanced IBRS\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected",
+    "cargo_lock_sha256": "ab9d7221ed0f118d73dcc445c2757b43d4ebc65f5abda0e09e604f2ea72b7b4b",
+    "python_lock_sha256": "77052cfcd89bd00750d0fb5ea47a934b5011a77d5dbac7b5aed7c0589d33211a",
+    "parity_binary_sha256": "9556234a874bc82a99646e400d86c108c4b20f2c5bea696262f33b75ba4fb260"
+  },
+  "historical_macos_environment": {
+    "python": "3.12.11",
+    "platform": "macOS-15.7.4-arm64-arm-64bit",
+    "numpy": "2.5.5",
+    "sklearn": "1.9.1",
+    "torch": "2.15.0"
+  },
+  "evidence_sha256": {
+    "docs/evidence/g4/final/compute_ledger.json": "1df158c4a2e5b64661106757804791e53f7b4125c15c76418a93a444464dd47b",
+    "docs/evidence/g4/final/hpo_report.json": "dc9dc8680aefab6986bc678a3420e35d3d4b2c2b9c5fc69798948b88876a9b29",
+    "docs/evidence/g4/final/finalization_ledger.json": "ca14056f1f3f315dbe6911f89e33ca85450fe3e0dd771e63c026ec868ba1f89c",
+    "model-training/parity_report_canonical.json": "0687a40bd3c4f97bbd45afb9056f9a6a6425b6ae60fc4351707104f88cc2d9a0",
+    "model-training/src/g4_reference_inventory.json": "83d91bb4fa07978d3d18d8dd912863482063931cc2a69bf71d855ee3aaa4e42a",
+    "model-training/src/g4_reference_inventory_v2.json": "96fbb2aba09acb07ed53a9890297b1de3cb5045aaea1b514c7a9a92e58ea5c94",
+    "model-training/deployment-canonical/model_manifest.json": "741e960edb807b75f58ba21cd11f5365957e36da8fc31d7d45771bda54ff7fe3",
+    "model-training/deployment-canonical-v2/model_manifest.json": "6f436124a6f2b036b9f64cd964f20e445f6e6125b858bbe1ebc5eaf150c33eb3",
+    "model-training/deployment-canonical-v2/threshold_amendment.json": "a63e2a556c022a3cf50d7e1c604923c7870747c2528729f709dddee473b78a54",
+    "model-training/deployment-canonical-v2/artifacts.sha256": "dae12a53edb66e9c062a39d716c84e12303d164e279f4b081cf996a0e577e734",
+    "external_evidence/05-parity-wsl-original.json": "6e5cbe9f64f1f19c08cba56a22de3e189617cc09ea20afc15de9c43e959d4486",
+    "external_evidence/06-e09-stabilization-proposal.json": "fa26809bfeb2db65f47054bcdfb12fcb620e044086e27fe1bc79831c8771175a",
+    "external_evidence/09-parity-canonical-v2.json": "265e669b0547d5ae6e98767ff69defc64c506876c2e14cd0e3b7401e8eaaca83",
+    "external_evidence/10-boundaries-and-encoded-symmetry.json": "c88052aa455a8d739507f6c70b31a199e0c7b0429934abc12407544da3252af2",
+    "external_evidence/13-source-symmetry.json": "fd4f95144fe94dca12283e8d68634987184da3b2b28427775f628d7aff6aeeb0"
+  },
+  "limitations": [
+    "Four baseline fits preceded the complete HPO grid freeze.",
+    "The original larger research protocol was reduced to 92 fits.",
+    "Historical timing of protocol approval requires documentary reconciliation.",
+    "Gradient boosting tie-breaking used a maximum-node complexity proxy.",
+    "Logistic regression used one seed.",
+    "Neural stability was evaluated using only three confirmation seeds.",
+    "Family-specific compute allocations were not independently enforced.",
+    "The initial 60-second setup charge was estimated.",
+    "Engineering and compilation costs were not exhaustively charged.",
+    "Sampled host RSS was not a continuous memory measurement.",
+    "Allocated CUDA memory did not represent total device utilization.",
+    "The proposed GPU memory ceiling was not independently enforced.",
+    "E09 and E10 thresholds were stabilized after observing validation parity failures.",
+    "Equivalent validation decisions do not guarantee unchanged unseen decisions.",
+    "Validation metrics are subject to model-selection optimism.",
+    "Similarity scores are not established calibrated plagiarism probabilities.",
+    "Statistical superiority has not been established.",
+    "Operational latency, memory and distribution size remain unmeasured.",
+    "Current WSL verification environment is not independent proof of the historical training environment.",
+    "Canonical v2 parity on macOS remains pending.",
+    "Public distribution authorization remains pending."
+  ]
+}

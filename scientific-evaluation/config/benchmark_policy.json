@@ -1,0 +1,53 @@
+{
+    "schema_version": 1,
+    "status": "proposed_pending_joint_approval",
+    "selection_split": "primary_validation",
+    "test_access": false,
+    "validation_pairs": 9579,
+    "models": [
+        "E01", "E02", "E03", "E04", "E05",
+        "E06", "E07", "E08", "E09", "E10"
+    ],
+    "measured_repetitions": 3,
+    "warmup_training_pairs": 200,
+    "random_seed": 2026,
+    "threads": 1,
+    "cross_pair_cache": false,
+    "watchdog_seconds": 1,
+    "startup_trials": 10,
+    "isolated_rss_trials": 3,
+    "bootstrap_replicates": 2000,
+    "confidence_level": 0.95,
+    "stages": [
+        "validate", "represent", "infer", "total"
+    ],
+    "feasibility": {
+        "minimum_coverage": 1.0,
+        "minimum_f1": 0.80,
+        "minimum_recall": 0.80,
+        "maximum_model_package_bytes": 65536,
+        "maximum_distribution_bytes": 16777216,
+        "maximum_p95_ns": 10000000,
+        "maximum_peak_rss_bytes": 134217728,
+        "native_parity_required": true,
+        "offline_runtime_required": true
+    },
+    "selection": {
+        "primary_metric": "ap",
+        "ap_indifference_margin": 0.01,
+        "objectives": [
+            "maximize_ap",
+            "maximize_f1",
+            "minimize_distribution_bytes",
+            "minimize_p95_ns",
+            "minimize_peak_rss_bytes"
+        ],
+        "tie_breaking": [
+            "minimum_p95_ns",
+            "minimum_distribution_bytes",
+            "minimum_peak_rss_bytes",
+            "maximum_f1",
+            "experiment_id"
+        ]
+    }
+}
