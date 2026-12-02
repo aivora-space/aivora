@@ -1,301 +1,103 @@
+"""Compare the frozen primary validation cohort against original G4 models."""
 import argparse
-import hashlib
 import json
+import platform
 import struct
-import subprocess
-import time
 from pathlib import Path
 
 import numpy as np
+import pyarrow.parquet as pq
+import sklearn
+import torch
 
-from dataset import FrozenDataset
-from models import MODEL_REGISTRY
-from train import atomic_json
-
+from dataset import FrozenDataset, FREEZE_SHA
+from native_export import FORMAT
+from parity_protocol import (encode_numerical, encode_sequences, native_predict,
+                             sha256_file)
+from reference_predictions import INVENTORY, reference_predictions, require
 
 ROOT = Path(__file__).resolve().parents[1]
-SELECTED = ROOT / "artifacts/selected"
-
-POLICY = json.loads(
-    (ROOT / "config/experiment_policy.json").read_text()
-)
-
-VOCABULARY = (
-    "60d68c2a01c2f1f57ba5ca937af0d13a1ff445d19732688de964798d4e3852cc"
-)
 
 
-def require(condition, message):
-    if not condition:
-        raise RuntimeError(message)
-
-
-def make_request(model_id, dataset):
-    if model_id != "E10":
-        data = dataset.numerical(
-            model_id, "validation"
-        )
-
-        return (
-            struct.pack("<I", len(data.y))
-            + np.asarray(data.x, dtype="<f8").tobytes(),
-            data,
-        )
-
-    data = dataset.sequences("validation")
-
-    count = len(data.y)
-
-    packed = np.empty(
-        (count, 4092),
-        dtype=np.uint8,
-    )
-
-    packed[:, :1024] = data.a
-    packed[:, 1024:2048] = data.b
-    packed[:, 2048:3070] = data.mask_a
-    packed[:, 3070:4092] = data.mask_b
-
-    return (
-        struct.pack("<I", count)
-        + packed.tobytes(),
-        data,
-    )
-
-
-def native_predict(binary, artifact, metadata, request):
-    require(
-        hashlib.sha256(artifact.read_bytes()).hexdigest()
-        == metadata["sha256"],
-        "Artifact fingerprint mismatch",
-    )
-
-    vocabulary = (
-        VOCABULARY
-        if metadata["model"] == "E10"
-        else "0" * 64
-    )
-
-    process = subprocess.run(
-        [
-            str(binary),
-            str(artifact),
-            metadata["sha256"],
-            vocabulary,
-        ],
-        input=request,
-        capture_output=True,
-        timeout=180,
-        check=True,
-    )
-
-    response = process.stdout
-
-    require(len(response) >= 4, "Truncated native response")
-
-    count = struct.unpack_from("<I", response)[0]
-
-    require(
-        len(response) == 4 + count * 9,
-        "Invalid native response size",
-    )
-
-    records = np.frombuffer(
-        response,
-        dtype=np.dtype([
-            ("score", "<f8"),
-            ("label", "u1"),
-        ]),
-        offset=4,
-    )
-
-    require(
-        np.isfinite(records["score"]).all(),
-        "Nonfinite native score",
-    )
-
-    require(
-        ((records["score"] >= 0)
-         & (records["score"] <= 1)).all(),
-        "Invalid native score",
-    )
-
-    require(
-        np.isin(records["label"], [0, 1]).all(),
-        "Invalid native classification",
-    )
-
-    return records
+from parity_comparison import compare
 
 
 def main():
-    parser = argparse.ArgumentParser()
-
-    parser.add_argument(
-        "--binary",
-        required=True,
-        type=Path,
-    )
-
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--binary", required=True, type=Path)
+    parser.add_argument("--deployment", type=Path, default=ROOT/"deployment-canonical")
+    parser.add_argument("--output", type=Path, default=ROOT/"parity_report_canonical.json")
+    parser.add_argument("--timeout", type=float, default=180)
     args = parser.parse_args()
-
-    binary = args.binary.resolve()
-
-    require(binary.is_file(), "Missing parity binary")
-
-    manifest = json.loads(
-        (SELECTED / "model_manifest.json").read_text()
-    )
-
+    require(not args.output.exists(), "Output already exists; choose a new report path")
+    torch.set_num_threads(1)
     dataset = FrozenDataset()
-
-    report = {
-        "schema_version": 1,
-        "status": "running",
-        "partition": "primary_validation",
-        "binary_sha256": hashlib.sha256(
-            binary.read_bytes()
-        ).hexdigest(),
-        "models": {},
-    }
-
-    start = time.monotonic()
-
-    for model_id in sorted(MODEL_REGISTRY):
-        model_start = time.monotonic()
-
-        metadata = manifest["models"][model_id]
-        family, _ = MODEL_REGISTRY[model_id]
-
-        request, data = make_request(
-            model_id, dataset
-        )
-
-        reference = np.load(
-            SELECTED / f"{model_id}.validation.npy",
-            allow_pickle=False,
-        )
-
-        records = native_predict(
-            binary,
-            SELECTED / metadata["filename"],
-            metadata,
-            request,
-        )
-
-        require(
-            len(records) == len(reference) == len(data.y) == 9579,
-            "Prediction population mismatch",
-        )
-
-        scores = records["score"]
-
-        errors = np.abs(reference - scores)
-
-        tolerance = POLICY["parity"][family]
-
-        threshold = metadata["threshold"]
-
-        reference_classes = reference >= threshold
-        native_classes = records["label"].astype(bool)
-
-        require(
-            np.array_equal(
-                native_classes, scores >= threshold
-            ),
-            "Native threshold semantics mismatch",
-        )
-
-        numerical_failures = int(
-            np.count_nonzero(errors > tolerance)
-        )
-
-        mismatches = np.flatnonzero(
-            reference_classes != native_classes
-        )
-
-        result = {
-            "model": model_id,
-            "rows": len(reference),
-            "tolerance": tolerance,
-            "maximum_absolute_error": float(errors.max()),
-            "mean_absolute_error": float(errors.mean()),
-            "p99_absolute_error": float(
-                np.quantile(errors, 0.99)
-            ),
-            "numerical_failures": numerical_failures,
-            "classification_mismatches": len(mismatches),
-            "classification_agreement": (
-                1.0 - len(mismatches) / len(reference)
-            ),
-            "threshold": threshold,
-            "elapsed_seconds": time.monotonic() - model_start,
-            "mismatch_examples": [
-                {
-                    "pair_hash": data.hashes[int(index)],
-                    "python_score": float(reference[index]),
-                    "rust_score": float(scores[index]),
-                    "absolute_error": float(errors[index]),
-                }
-                for index in mismatches[:10]
-            ],
-        }
-
+    manifest_path = args.deployment/"model_manifest.json"
+    manifest = json.loads(manifest_path.read_text())
+    require(manifest["format"] == FORMAT and manifest["test_used"] is False and
+            manifest["selection_partition"] == "primary_validation" and
+            manifest["validation_rows"] == 9579 and
+            set(manifest["models"]) == set(INVENTORY), "Unexpected deployment manifest")
+    vocabulary = args.deployment/"vocabulary.json"
+    require(sha256_file(vocabulary) == dataset.manifest["artifacts"][
+        "native_vocabulary/vocabulary.json"]["sha256"], "Vocabulary file mismatch")
+    cohort = pq.read_table(dataset.verified_path("cohorts/primary_validation.parquet"),
+                           columns=["pair_hash", "similar"])
+    hashes = tuple(cohort["pair_hash"].to_pylist())
+    labels = cohort["similar"].to_numpy()
+    require(len(hashes) == len(set(hashes)) == 9579 and
+            np.isin(labels, [0, 1]).all(), "Invalid cohort")
+    report = {"schema_version": 1, "split": "primary_validation", "test_used": False,
+              "freeze_sha256": FREEZE_SHA, "binary_sha256": sha256_file(args.binary),
+              "manifest_sha256": sha256_file(manifest_path),
+              "environment": {"python": platform.python_version(), "platform": platform.platform(),
+                              "numpy": np.__version__, "sklearn": sklearn.__version__,
+                              "torch": torch.__version__}, "models": {}}
+    for model_id, entry in INVENTORY.items():
+        try:
+            meta = manifest["models"][model_id]
+            artifact = args.deployment/f"{model_id}.bin"
+            require(meta["sha256"] == entry["canonical_sha256"] and
+                    meta["run_id"] == entry["run_id"] and
+                    meta["threshold"] == entry["threshold"], "Deployment identity mismatch")
+            require(sha256_file(artifact) == entry["canonical_sha256"], "Artifact mismatch")
+            threshold = entry["threshold"]
+            require(struct.unpack_from("<d", artifact.read_bytes(), 48)[0] == threshold,
+                    "Artifact threshold mismatch")
+            if model_id == "E10":
+                data = dataset.sequences("validation")
+                request = encode_sequences(data.a, data.b, data.mask_a, data.mask_b,
+                                           data.original_count_a, data.original_count_b)
+            else:
+                data = dataset.numerical(model_id, "validation")
+                request = encode_numerical(model_id, data.x)
+            require(data.hashes == hashes and np.array_equal(data.y, labels),
+                    "Cohort alignment mismatch")
+            logits, scores, archived, warnings = reference_predictions(
+                model_id, ROOT/"runs", data)
+            native = native_predict(args.binary, artifact, model_id,
+                                    entry["canonical_sha256"], threshold, request,
+                                    vocabulary if model_id == "E10" else None, args.timeout)
+            tolerance = 1e-5 if model_id in ("E03", "E06", "E09", "E10") else 1e-8
+            result = compare(native, logits, scores, archived, threshold, tolerance)
+            result.update(rows=len(data.y), threshold=threshold,
+                          artifact_sha256=entry["canonical_sha256"],
+                          run_id=entry["run_id"], reference_warnings=warnings)
+            result["failing_pair_hashes"] = [hashes[i] for i in result["failing_row_indices"]]
+        except Exception as error:
+            result = {"passed": False, "rows": 0, "error": f"{type(error).__name__}: {error}"}
         report["models"][model_id] = result
-
-        print(
-            json.dumps(result, allow_nan=False),
-            flush=True,
-        )
-
-        atomic_json(
-            SELECTED / "parity_report.json",
-            report,
-        )
-
-        del request, data, records
-
-    report["total_predictions"] = sum(
-        item["rows"] for item in report["models"].values()
-    )
-
-    report["total_numerical_failures"] = sum(
-        item["numerical_failures"]
-        for item in report["models"].values()
-    )
-
-    report["total_classification_mismatches"] = sum(
-        item["classification_mismatches"]
-        for item in report["models"].values()
-    )
-
-    report["elapsed_seconds"] = time.monotonic() - start
-
-    passed = (
-        report["total_predictions"] == 95790
-        and report["total_numerical_failures"] == 0
-        and report["total_classification_mismatches"] == 0
-    )
-
-    report["status"] = "passed" if passed else "failed"
-
-    atomic_json(
-        SELECTED / "parity_report.json",
-        report,
-    )
-
-    print("TOTAL_PREDICTIONS", report["total_predictions"])
-    print("NUMERICAL_FAILURES", report["total_numerical_failures"])
-    print(
-        "CLASSIFICATION_MISMATCHES",
-        report["total_classification_mismatches"],
-    )
-    print("PARITY_SECONDS", report["elapsed_seconds"])
-
-    require(passed, "Native prediction parity failed")
-
-    print("G4_FULL_NATIVE_PARITY=PASS")
+        print(model_id, "PASS" if result["passed"] else "FAIL", result.get("error", ""), flush=True)
+    report["compared_predictions"] = sum(v["rows"] for v in report["models"].values())
+    report["passed"] = (report["compared_predictions"] == 95790 and
+                        all(v["passed"] for v in report["models"].values()))
+    with args.output.open("x") as stream:
+        json.dump(report, stream, indent=2, allow_nan=False)
+        stream.write("\n")
+    print("VALIDATION_PARITY=" + ("PASS" if report["passed"] else "FAIL"))
+    print("REPORT:", args.output)
+    return 0 if report["passed"] else 1
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

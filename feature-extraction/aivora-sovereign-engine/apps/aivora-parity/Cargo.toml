@@ -1,0 +1,18 @@
+[package]
+name = "aivora-parity"
+version.workspace = true
+edition.workspace = true
+description = "Native cross-language inference parity verification for Aivora Sovereign Engine."
+publish = false
+
+[dependencies]
+aivora-inference = { workspace = true, features = ["all"] }
+aivora-representation = { workspace = true, features = ["all"] }
+
+[lib]
+name = "aivora_parity"
+path = "src/lib.rs"
+
+[[bin]]
+name = "aivora-parity"
+path = "src/main.rs"
