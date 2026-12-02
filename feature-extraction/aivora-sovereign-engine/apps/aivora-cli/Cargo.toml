@@ -1,6 +1,84 @@
+
 [package]
 name = "aivora-cli"
-version.workspace = true
-edition.workspace = true
+version = "0.1.0"
+edition = "2024"
+description = """
+Native command-line interface for sovereign
+source-code similarity analysis.
+"""
+readme = "README.md"
+publish = false
 
-[dependencies]
+[lib]
+name = "aivora_cli"
+path = "src/lib.rs"
+
+[[bin]]
+name = "aivora"
+path = "src/main.rs"
+
+# ==========================================================
+# Native Execution
+# ==========================================================
+
+[dependencies.aivora-engine]
+workspace = true
+default-features = false
+
+# ==========================================================
+# Structured Output
+# ==========================================================
+
+[dependencies.serde]
+workspace = true
+features = ["derive"]
+
+[dependencies.serde_json]
+workspace = true
+
+# ==========================================================
+# Experimental Configurations
+# ==========================================================
+
+[features]
+default = ["all"]
+
+# Lexical representation
+
+e01 = ["aivora-engine/e01"]
+e02 = ["aivora-engine/e02"]
+e03 = ["aivora-engine/e03"]
+
+# Structural representation
+
+e04 = ["aivora-engine/e04"]
+e05 = ["aivora-engine/e05"]
+e06 = ["aivora-engine/e06"]
+
+# Hybrid representation
+
+e07 = ["aivora-engine/e07"]
+e08 = ["aivora-engine/e08"]
+e09 = ["aivora-engine/e09"]
+
+# Learned sequence representation
+
+e10 = ["aivora-engine/e10"]
+
+# ==========================================================
+# Complete Development Configuration
+# ==========================================================
+
+all = [
+    "e01",
+    "e02",
+    "e03",
+    "e04",
+    "e05",
+    "e06",
+    "e07",
+    "e08",
+    "e09",
+    "e10",
+]

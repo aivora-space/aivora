@@ -37,6 +37,11 @@ dependencies = [
 [[package]]
 name = "aivora-cli"
 version = "0.1.0"
+dependencies = [
+ "aivora-engine",
+ "serde",
+ "serde_json",
+]
 
 [[package]]
 name = "aivora-engine"
