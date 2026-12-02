@@ -66,6 +66,14 @@ name = "aivora-math"
 version = "0.1.0"
 
 [[package]]
+name = "aivora-parity"
+version = "0.1.0"
+dependencies = [
+ "aivora-inference",
+ "aivora-representation",
+]
+
+[[package]]
 name = "aivora-representation"
 version = "0.1.0"
 dependencies = [

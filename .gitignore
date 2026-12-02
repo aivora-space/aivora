@@ -19,3 +19,6 @@ __pycache__/
 *.zip
 
 /data-cleaning/data/
+
+# macOS metadata
+.DS_Store

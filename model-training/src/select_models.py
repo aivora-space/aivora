@@ -9,7 +9,7 @@ import torch
 
 from dataset import FrozenDataset
 from models import MODEL_REGISTRY
-from native_export import write_artifact
+from native_export import FORMAT, write_artifact
 from train import atomic_json, metrics
 
 
@@ -175,7 +175,7 @@ def main():
 
     manifest = {
         "schema_version": 1,
-        "format": "AIVORA-MODEL-01",
+        "format": FORMAT,
         "selection_partition": "primary_validation",
         "validation_rows": len(validation.y),
         "test_used": False,

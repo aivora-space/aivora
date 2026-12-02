@@ -59,6 +59,8 @@ class SequenceData:
     mask_b: np.ndarray
     y: np.ndarray
     hashes: tuple
+    original_count_a: np.ndarray
+    original_count_b: np.ndarray
 
 
 class FrozenDataset:
@@ -158,7 +160,7 @@ class FrozenDataset:
         ]
 
         table, y, hashes = self.read(
-            "sequences", split, cohort, IDENTITY + names
+            "sequences", split, cohort, IDENTITY + names + ["code1_original_tokens", "code2_original_tokens"]
         )
 
         arrays = []
@@ -186,7 +188,14 @@ class FrozenDataset:
 
             arrays.append(values)
 
-        return SequenceData(*arrays, y, hashes)
+        counts = []
+        for name in ("code1_original_tokens", "code2_original_tokens"):
+            values = table[name].to_numpy()
+            require(values.dtype == np.uint32, "Invalid original count dtype")
+            require((values <= 65536).all(), "Original count exceeds limit")
+            counts.append(np.array(values, copy=True))
+
+        return SequenceData(*arrays, y, hashes, *counts)
 
 
 if __name__ == "__main__":
