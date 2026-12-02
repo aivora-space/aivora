@@ -1,0 +1,112 @@
+
+[package]
+name = "aivora-engine"
+version = "0.1.0"
+edition = "2024"
+description = """
+Unified native execution engine for resource-constrained
+source-code similarity inference.
+"""
+readme = "README.md"
+publish = false
+
+[lib]
+name = "aivora_engine"
+path = "src/lib.rs"
+
+[dependencies]
+aivora-representation = {
+    path = "../aivora-representation",
+    default-features = false
+}
+aivora-inference = {
+    path = "../aivora-inference",
+    default-features = false,
+    features = ["artifact"]
+}
+
+[features]
+default = ["all"]
+
+# ----------------------------------------------------------
+# Representation pipelines
+# ----------------------------------------------------------
+
+lexical = [
+    "aivora-representation/lexical",
+    "aivora-inference/lexical",
+]
+
+structural = [
+    "aivora-representation/structural",
+    "aivora-inference/structural",
+]
+
+hybrid = [
+    "lexical",
+    "structural",
+    "aivora-representation/hybrid",
+    "aivora-inference/hybrid",
+]
+
+sequence = [
+    "aivora-representation/sequence",
+]
+
+# ----------------------------------------------------------
+# Native model families
+# ----------------------------------------------------------
+
+logistic = [
+    "aivora-inference/logistic",
+]
+
+boosting = [
+    "aivora-inference/boosting",
+]
+
+mlp = [
+    "aivora-inference/mlp",
+]
+
+cnn = [
+    "sequence",
+    "aivora-inference/cnn",
+]
+
+# ----------------------------------------------------------
+# Experimental configurations
+# ----------------------------------------------------------
+
+e01 = ["lexical", "logistic"]
+e02 = ["lexical", "boosting"]
+e03 = ["lexical", "mlp"]
+
+e04 = ["structural", "logistic"]
+e05 = ["structural", "boosting"]
+e06 = ["structural", "mlp"]
+
+e07 = ["hybrid", "logistic"]
+e08 = ["hybrid", "boosting"]
+e09 = ["hybrid", "mlp"]
+
+e10 = ["sequence", "cnn"]
+
+# ----------------------------------------------------------
+# Complete research configuration
+# ----------------------------------------------------------
+
+all = [
+    "e01",
+    "e02",
+    "e03",
+    "e04",
+    "e05",
+    "e06",
+    "e07",
+    "e08",
+    "e09",
+    "e10",
+]
+[dependencies.aivora-lexer]
+path = "../aivora-lexer"

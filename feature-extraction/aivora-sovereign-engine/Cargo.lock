@@ -26,6 +26,28 @@ dependencies = [
 ]
 
 [[package]]
+name = "aivora-benchmark"
+version = "0.1.0"
+dependencies = [
+ "aivora-engine",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "aivora-cli"
+version = "0.1.0"
+
+[[package]]
+name = "aivora-engine"
+version = "0.1.0"
+dependencies = [
+ "aivora-inference",
+ "aivora-lexer",
+ "aivora-representation",
+]
+
+[[package]]
 name = "aivora-extractor"
 version = "0.1.0"
 dependencies = [

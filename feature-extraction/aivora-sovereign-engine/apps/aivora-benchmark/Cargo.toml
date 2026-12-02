@@ -1,0 +1,68 @@
+
+[package]
+name = "aivora-benchmark"
+version = "0.1.0"
+edition = "2024"
+description = """
+Native scientific benchmarking application for the
+Aivora Sovereign Engine.
+"""
+readme = "README.md"
+publish = false
+
+[lib]
+name = "aivora_benchmark"
+path = "src/lib.rs"
+
+[[bin]]
+name = "aivora-benchmark"
+path = "src/main.rs"
+
+[dependencies.aivora-engine]
+workspace = true
+default-features = false
+
+[dependencies.serde]
+workspace = true
+features = ["derive"]
+
+[dependencies.serde_json]
+workspace = true
+
+[features]
+default = ["all"]
+
+# ----------------------------------------------------------
+# Independent experimental configurations
+# ----------------------------------------------------------
+
+e01 = ["aivora-engine/e01"]
+e02 = ["aivora-engine/e02"]
+e03 = ["aivora-engine/e03"]
+
+e04 = ["aivora-engine/e04"]
+e05 = ["aivora-engine/e05"]
+e06 = ["aivora-engine/e06"]
+
+e07 = ["aivora-engine/e07"]
+e08 = ["aivora-engine/e08"]
+e09 = ["aivora-engine/e09"]
+
+e10 = ["aivora-engine/e10"]
+
+# ----------------------------------------------------------
+# Complete research configuration
+# ----------------------------------------------------------
+
+all = [
+    "e01",
+    "e02",
+    "e03",
+    "e04",
+    "e05",
+    "e06",
+    "e07",
+    "e08",
+    "e09",
+    "e10",
+]
