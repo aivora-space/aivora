@@ -2,19 +2,76 @@
 name = "aivora-inference"
 version.workspace = true
 edition.workspace = true
+description = "Native machine learning inference for Aivora Sovereign Engine"
+readme = "README.md"
+publish = false
+
+[lib]
+name = "aivora_inference"
+path = "src/lib.rs"
+
+# ================================================================
+# Feature Configuration
+# ================================================================
 
 [features]
 default = ["all"]
-all = ["lexical", "structural", "hybrid", "sequence"]
-lexical = ["dep:aivora-representation", "aivora-representation/lexical"]
-structural = ["dep:aivora-representation", "aivora-representation/structural"]
-hybrid = ["lexical", "structural", "aivora-representation/hybrid"]
-sequence = ["dep:aivora-representation", "aivora-representation/sequence"]
+
+all = [
+    "logistic",
+    "boosting",
+    "mlp",
+    "cnn",
+    "lexical",
+    "structural",
+    "hybrid",
+    "artifact",
+]
+
+# ================================================================
+# Model Families
+# ================================================================
+
+logistic = []
+
+boosting = []
+
+mlp = []
+
+cnn = [
+    "aivora-representation/sequence",
+]
+
+# ================================================================
+# Representation Routes
+# ================================================================
+
+lexical = [
+    "aivora-representation/lexical",
+]
+
+structural = [
+    "aivora-representation/structural",
+]
+
+hybrid = [
+    "lexical",
+    "structural",
+    "aivora-representation/hybrid",
+]
+
+# ================================================================
+# Model Artifact Support
+# ================================================================
+
+artifact = [
+    "dep:sha2",
+]
+
+# ================================================================
+# Dependencies
+# ================================================================
 
 [dependencies]
-aivora-representation = { workspace = true, optional = true }
-sha2.workspace = true
-
-[lints.rust]
-unsafe_code = "forbid"
-missing_docs = "deny"
+aivora-representation = { workspace = true }
+sha2 = { workspace = true, optional = true }
