@@ -1,0 +1,10 @@
+
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Main local workspace; file dialogs are mediated by Rust.",
+  "windows": ["main"],
+  "permissions": [
+    "core:default"
+  ]
+}

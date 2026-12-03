@@ -1,0 +1,11 @@
+{
+  "experiment_id": "E10",
+  "status": "provisional_development",
+  "source": "Aivora_Scientific_Handover_L1_L2.zip / deployment-canonical-v2",
+  "model_sha256": "18f03062ec7fcd6237c1d23f23f6a42666e4a4f1cb1587a8cf22915df5350549",
+  "vocabulary_file_sha256": "0aa71aa95d3ddeae44ad5ea83f36c2a52aab93b25f0acb7d01a70bf9a2b021f1",
+  "model_bytes": 14756,
+  "vocabulary_bytes": 4107,
+  "source_manifest_sha256": "6f436124a6f2b036b9f64cd964f20e445f6e6125b858bbe1ebc5eaf150c33eb3",
+  "scientific_selection_authorized": false
+}
