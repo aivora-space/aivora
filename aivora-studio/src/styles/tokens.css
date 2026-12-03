@@ -1,0 +1,43 @@
+/* Aivora Studio — canonical design tokens. */
+:root {
+    color-scheme: light;
+    --brand-primary: #fe0a62;
+    --brand-hover: #df0052;
+    --brand-active: #bf0046;
+    --brand-accent: #7a1c54;
+    --background: #f8f8fa;
+    --surface: #fff;
+    --surface-secondary: #e9e9ed;
+    --surface-inverse: #111111;
+    --text-primary: #111111;
+    --text-secondary: #656570;
+    --text-inverse: #fff;
+    --border: #d9dce3;
+    --focus: #fe0a62;
+    --success: #16a34a;
+    --warning: #d97706;
+    --error: #dc2626;
+    --font-display: "Space Grotesk", sans-serif;
+    --font-body: Inter, sans-serif;
+    --font-mono: "IBM Plex Mono", monospace;
+    --radius-sm: 2px;
+    --radius-md: 4px;
+    --radius-lg: 8px;
+    --transition-fast: 150ms ease;
+}
+
+/* Analytical extension: same palette, additional semantic aliases. */
+:root {
+    --carbon: #111111;
+    --graphite: #656570;
+    --dark-surface: #1c1c20;
+    --brand-tint: #fce4ee;
+    --unknown-color: #7a1c54;
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-6: 24px;
+    --space-8: 32px;
+    --transition-reveal: 200ms ease;
+}
