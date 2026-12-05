@@ -1,3 +1,46 @@
+//! Aivora Token Extractor — native lexical token extraction.
+//!
+//! Part of the Aivora Sovereign Engine V2 research ecosystem.
+//!
+//! # Overview
+//!
+//! This executable provides a command-line transport boundary
+//! for extracting source-code tokens using the native Aivora
+//! lexical analysis implementation.
+//!
+//! It supports research workflows that require consistent
+//! token extraction across dataset preparation, vocabulary
+//! construction, and canonical representation development.
+//!
+//! # Responsibilities
+//!
+//! - Accept source-code extraction requests.
+//! - Delegate lexical processing to native Aivora components.
+//! - Preserve the applicable token representation contracts.
+//! - Return structured extraction results.
+//! - Report processing and transport failures.
+//!
+//! # Architectural Boundary
+//!
+//! This executable is an application adapter. Lexical analysis
+//! and token representation logic belong to the underlying
+//! Sovereign Engine libraries.
+//!
+//! It does not train machine-learning models or perform
+//! source-code similarity classification.
+//!
+//! # Scientific Reproducibility
+//!
+//! Token extraction must remain consistent with the
+//! representation and vocabulary contracts associated with
+//! the corresponding experimental checkpoint.
+//!
+//! # Security
+//!
+//! Submitted source code is treated as analytical input.
+//! The extractor is not an operating-system sandbox.
+
+
 #![doc = include_str!("../README.md")]
 #![forbid(unsafe_code)]
 #![deny(missing_docs)]

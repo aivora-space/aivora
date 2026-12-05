@@ -909,32 +909,7 @@ not established by these historical test results.
 
 ---
 
-## Implementation Status
 
-| Component | Status |
-|-----------|--------|
-| Crate manifest | Implemented |
-| Public API | Implemented |
-| Schema | Implemented |
-| Error contract | Implemented |
-| Lexical adapter | Implemented |
-| AST adapter | Implemented |
-| Hybrid vector | Implemented |
-| Vocabulary | Implemented |
-| Window mask | Implemented |
-| Sequence encoder | Implemented |
-| Route dispatch | Implemented |
-| Final regression on corrected revision | Pending evidence |
-| G3 artifact integration and cross-language parity | Pending |
-
-Representation schema: `aivora-representation-2026-11-29`,
-version 1. Implementation completion does not imply that the
-scientific artifact contract or trained models have been frozen.
-The dataset's usage permission, common eligible cohort, training-only
-vocabulary and artifact manifests require independent approval
-before research training proceeds.
-
----
 
 ## Scientific Boundaries
 
