@@ -1,0 +1,1 @@
+0d24b664c620e60a86f6999d46f87cefaf130a56baec9b8446eb433a1efcab9c  aivora-studio-v0.1.0-macos-arm64.dmg
