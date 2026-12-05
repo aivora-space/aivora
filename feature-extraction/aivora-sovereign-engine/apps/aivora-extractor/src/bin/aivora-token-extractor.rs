@@ -1,3 +1,7 @@
+//! Aivora Token Extractor — native lexical token extraction.
+//!
+#![doc = include_str!("../../README.md")]
+
 #![forbid(unsafe_code)]
 
 use std::io::{self, BufRead, Write};

@@ -29,7 +29,7 @@
 //! All multibyte numerical fields use little-endian encoding.
 //! Neural logits and scores are widened from their native precision
 //! without additional numerical computation.
-
+#![doc = include_str!("../README.md")]
 #![forbid(unsafe_code)]
 #![deny(missing_docs)]
 

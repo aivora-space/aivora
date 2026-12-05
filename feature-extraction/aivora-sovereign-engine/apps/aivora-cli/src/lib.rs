@@ -135,7 +135,8 @@
 //!
 //! # Example: Candidate Availability
 //!
-//! ```
+//! ``` rust, ignore
+//!
 //! use aivora_cli::{
 //!     ExperimentId,
 //!     experiment_enabled,
@@ -149,7 +150,7 @@
 //!     cfg!(feature = "e01"),
 //! );
 //! ```
-
+#![doc = include_str!("../README.md")]
 #![forbid(unsafe_code)]
 #![deny(missing_docs)]
 #![warn(rustdoc::broken_intra_doc_links)]

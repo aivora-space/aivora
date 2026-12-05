@@ -187,7 +187,7 @@
 //!
 //! The timing values above are synthetic documentation fixtures,
 //! not observed scientific performance measurements.
-
+#![doc = include_str!("../README.md")]
 #![forbid(unsafe_code)]
 #![deny(missing_docs)]
 #![warn(rustdoc::broken_intra_doc_links)]
