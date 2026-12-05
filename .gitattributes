@@ -1,0 +1,16 @@
+
+aivora-studio/src-tauri/resources/models/** -text
+
+model-training/deployment-canonical/** -text
+
+aivora-studio/release/*.exe -text
+
+aivora-studio/release/*.msi -text
+
+aivora-studio/release/*.deb -text
+
+aivora-studio/release/*.AppImage -text
+
+aivora-studio/release/*.dmg -text
+
+aivora-studio/release/SHA256SUMS text eol=lf
