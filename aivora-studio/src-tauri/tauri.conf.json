@@ -1,3 +1,4 @@
+
 {
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "Aivora Studio",
@@ -30,6 +31,7 @@
       ]
     }
   },
+
   "bundle": {
     "active": true,
     "targets": "all",
@@ -43,6 +45,10 @@
     "resources": [
       "resources/models/E10.bin",
       "resources/models/vocabulary.json"
-    ]
+    ],
+    "macOS": {
+      "signingIdentity": "-"
+    }
   }
+
 }
